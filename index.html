@@ -83,9 +83,9 @@
     <div class="kicker"><span class="dot"></span>LINGQ 연습장 · 3호</div>
     <h1>드라마 대본 <span class="plus">INSIDE-ACTOR</span></h1>
     <p>BBC 드라마·시트콤 대본만 모아 둔 3호 연습장입니다. <b>작품 → 시즌 → 화</b> 순서로 들어가고, 화마다 핵심 정리 · 영국식 RP 발음 표현 · 확인 퀴즈 · 문장별 대본이 붙습니다.</p>
-    <div class="badges">
-      <span class="badge">🎬 스테이지드 S01E01~E06</span>
-      <span class="badge">🎭 셰익스피어 &amp; 해서웨이 S01E01</span>
+    <div class="badges" id="workBadges">
+      <span class="badge">🎬 스테이지드 시즌 1~2 · 7화</span>
+      <span class="badge">🎭 셰익스피어 &amp; 해서웨이 시즌 1 · 1화</span>
       <span class="badge">📝 화마다 📝 메모</span>
     </div>
   </div>
@@ -97,7 +97,7 @@
     <a class="part" href="drama/">
       <span class="ic gold" aria-hidden="true">🎬</span>
       <span class="bd">
-        <span class="nm"><b>드라마 대본</b><span class="cnt">2작품 · 7화</span></span>
+        <span class="nm"><b>드라마 대본</b><span class="cnt" id="workCount">작품 · 화</span></span>
         <span class="ds">작품 → 시즌 → 화 순서로. 《스테이지드》 시즌 1 S01E01~06 · 《셰익스피어 &amp; 해서웨이》 시즌 1 S01E01. 대사 전체를 영국식 RP 한국어 발음과 뜻으로, 파트별 이어 듣기와 확인 퀴즈까지.</span>
         <span class="go">열기</span>
       </span>
@@ -124,5 +124,25 @@
   <footer>3호 연습장 · 검색엔진에는 노출하지 않는 개인 학습용 사이트입니다.</footer>
 </main>
 <script src="assets/fixnotes.js?v=1"></script>
+<script>
+(function(){
+  /* 작품·화 수는 자료 목록(drama/data/index.json)에서 읽어 늘 최신으로 보여 준다 */
+  fetch('drama/data/index.json', { cache: 'no-cache' }).then(function(r){ return r.json(); }).then(function(m){
+    var total = 0;
+    m.works.forEach(function(w){ w.seasons.forEach(function(s){ total += s.eps.length; }); });
+    var c = document.getElementById('workCount');
+    if (c) c.textContent = m.works.length + '작품 · ' + total + '화';
+    var bd = document.getElementById('workBadges');
+    if (bd && bd.children.length) {
+      var html = m.works.map(function(w){
+        var n = 0; w.seasons.forEach(function(s){ n += s.eps.length; });
+        return '<span class="badge">' + w.ico + ' ' + w.name + ' ' +
+          (w.seasons.length > 1 ? '시즌 1~' + w.seasons.length : '시즌 1') + ' · ' + n + '화</span>';
+      }).join('') + '<span class="badge">📝 화마다 📝 메모</span>';
+      bd.innerHTML = html;
+    }
+  }).catch(function(){});
+})();
+</script>
 </body>
 </html>
