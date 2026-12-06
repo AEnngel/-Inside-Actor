@@ -278,25 +278,25 @@
    "엄청 가까이 붙어 있다가 멀어지는 거지."
   ],
   [
-   "leverage",
-   "[강]레v어리지",
-   "지렛대, (협상) 수단.",
-   "You're using your daughter as leverage?!",
-   "딸을 협상 카드로 쓰는 거야?!"
+   "argue the toss",
+   "아-규- 더 토스",
+   "(구) 사소한 걸로 티격태격하다.",
+   "Let's not argue the toss.",
+   "그걸로 티격태격하자는 게 아니야."
   ],
   [
-   "shtick",
-   "쉬틱",
-   "(속) 상투적인 개그, 장기.",
-   "It's a tired old bit of shtick that they do.",
-   "걔네가 하는 건 진부한 옛날 개그야."
+   "hidey",
+   "[강]하이디",
+   "(아이들 말) 숨기는 것 — hidey ball은 숨기는 공.",
+   "Throw a hidey ball thing.",
+   "숨기는 공 같은 걸 던져 주잖아."
   ],
   [
-   "originator",
-   "어[강]리저네이터",
-   "창시자, 원조.",
-   "We're the originators and your clients.",
-   "우리가 원조고, 당신 고객이잖아요."
+   "spot on",
+   "스팟 온",
+   "(구) 정확한, 딱 맞는.",
+   "Spot on.",
+   "정확해."
   ],
   [
    "pairing",
@@ -411,13 +411,13 @@
    [
     "마이클이 사이먼에게 ‘틀린 발음’으로 알려 준 웨일스어는?",
     [
-     "Cachu hwch",
      "Cachu hwich",
+     "Cachu hwch",
      "Bara brith",
      "Port Talbot"
     ],
     0,
-    "마이클은 “Cachu hwch”를 “Cachu hwich”로 잘못 알려 준다. (데이비드가 나중에 폭로한다)"
+    "마이클은 사이먼에게 ‘카후 후이크(Cachu hwich)’를 제대로 된 발음인 양 알려 줬다. 실제 웨일스어는 ‘카후 후크(Cachu hwch)’. 4화에서 메리가 “Michael actually gave Simon the mispronunciation of a Welsh phrase”라고 폭로한다."
    ],
    [
     "마이클이 아버지의 ‘사보타주’를 설명하며 든 놀이는?",
@@ -512,8 +512,8 @@
   ],
   [
    "12",
-   "Cachu hwch",
-   "마이클은 “Cachu hwch”를 “Cachu hwich”로 잘못 알려 준다. (데이비드가 나중에 폭로한다)"
+   "Cachu hwich",
+   "마이클은 사이먼에게 ‘카후 후이크(Cachu hwich)’를 제대로 된 발음인 양 알려 줬다. 실제 웨일스어는 ‘카후 후크(Cachu hwch)’. 4화에서 메리가 “Michael actually gave Simon the mispronunciation of a Welsh phrase”라고 폭로한다."
   ],
   [
    "13",
