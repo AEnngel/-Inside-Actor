@@ -197,22 +197,22 @@
    "downsize",
    "[강]다운사이즈",
    "규모를 줄이다, 감원하다. 이 화의 제목이자 회의의 핵심 동사.",
-   "Either downsizing the Swindon branch or this branch.",
-   "스윈던 지점이나 이 지점을 줄이는 것."
+   "Jennifer is talking of either downsizing the Swindon branch or this branch.",
+   "제니퍼는 스윈던 지점이나 이 지점 중 하나를 줄이는 얘기를 하고 있고요."
   ],
   [
    "branch",
    "브랜치",
    "지점. 워넘 호그의 슬라우 지점과 스윈던 지점이 회의의 대상이다.",
-   "We can't justify a Swindon branch and a Slough branch.",
+   "we can't justify a Swindon branch and a Slough branch.",
    "스윈던 지점과 슬라우 지점을 둘 다 유지하는 건 정당화할 수 없어요."
   ],
   [
    "redundancy",
    "리[강]던던시",
    "정리해고. 영국식 표현으로, 미국식 layoff에 해당한다.",
-   "There will be redundancies.",
-   "정리해고가 있을 거예요."
+   "So what does redundancy actually mean?",
+   "그래서 정리해고가 실제로 무슨 뜻이에요?"
   ],
   [
    "forklift",
@@ -281,7 +281,7 @@
    "practical joke",
    "[강]프랙티컬 조우크",
    "실없는 장난. 데이비드가 '언제 멈출지'를 두고 설교한다.",
-   "The thing about practical jokes, you've got to know when to stop.",
+   "The thing about practical jokes, you've got to know when to stop",
    "장난이라는 건 언제 멈출지 알아야 하는 거야."
   ],
   [
@@ -295,35 +295,35 @@
    "windpipe",
    "[강]윈드파이프",
    "기관(숨길). 개러스가 '목 긋는 법'을 설명하며 쓴다.",
-   "You get the knife in behind the windpipe.",
+   "You get the knife in behind the windpipe",
    "칼을 기관 뒤에 넣고."
   ],
   [
    "confidentiality agreement",
    "[강]콘f피[강]덴셜리티 어[강]그리먼트",
    "비밀 유지 협약. 데이비드가 돈을 다그칠 때 쓴다.",
-   "You should adhere to the ongoing confidentiality agreement of meetings.",
+   "maybe you should adhere to the ongoing confidentiality agreement of meetings.",
    "회의의 비밀 유지 협약을 지키는 게 좋겠어."
   ],
   [
    "ultimatum",
    "얼티[강]메이텀",
    "최후통첩. 본사가 데이비드에게 내린 통보를 그는 이렇게 부른다.",
-   "Head Office have deemed it appropriate to enforce an ultimatum upon me.",
+   "Head Office have deemed it appropriate to enforce an ultimatum upon me",
    "본사가 저에게 최후통첩을 내리는 게 적절하다고 판단했어요."
   ],
   [
    "cull",
    "컬",
    "도태·솎아내기. 개러스가 감원을 '자연선택'이라 부르며 쓴다.",
-   "If there does have to be a cull, then so be it.",
+   "if there does have to be a cull, then so be it.",
    "정말 구조조정을 해야 한다면 어쩔 수 없지."
   ],
   [
    "natural selection",
    "[강]내추럴 셀[강]렉션",
    "자연선택. 개러스가 감원을 정당화하는 논리.",
-   "That's just natural selection.",
+   "I mean, that's just natural selection.",
    "그게 자연선택 아니겠어?"
   ],
   [
@@ -344,14 +344,14 @@
    "severance pay",
    "[강]서v버런스 페이",
    "퇴직금. 데이비드는 '중대 비위'라 안 줘도 된다고 말한다.",
-   "I don't need to give you severance pay.",
+   "I don't need to give you severance pay",
    "퇴직금도 줄 필요 없어."
   ],
   [
    "gross misconduct",
    "그로우스 미스[강]콘덕트",
    "중대한 비위. 정당 해고 사유가 되는 표현.",
-   "Because it's gross misconduct.",
+   "because it's gross misconduct.",
    "중대한 비위니까."
   ],
   [
@@ -365,8 +365,8 @@
    "godfather",
    "[강]갓f아더",
    "대부. 데이비드가 '가장 자랑스러운 순간'으로 꼽는 일화의 핵심.",
-   "Will you be godfather to my child?",
-   "제 아이의 대부가 되어 주시겠어요?"
+   "Mr Brent, will you be godfather to my child?",
+   "브렌트 씨, 제 아이의 대부가 되어 주시겠어요?"
   ]
  ],
  "quiz": {
