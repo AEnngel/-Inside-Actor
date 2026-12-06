@@ -183,12 +183,59 @@
      ]
     }
    ]
+  },
+  {
+   "id": "black_mirror",
+   "name": "《블랙 미러》",
+   "en": "Black Mirror",
+   "ico": "🪞",
+   "meta": "Netflix · 2016~2025",
+   "desc": "한 편마다 다른 배우와 설정으로 미래 기술의 어두운 면을 그리는 앤솔러지. 시즌 3 ‘San Junipero’와 시즌 6 ‘Loch Henry’를 실었습니다.",
+   "seasons": [
+    {
+     "id": "s03",
+     "name": "시즌 3",
+     "meta": "2016",
+     "eps": [
+      {
+       "id": "black_mirror/s03/e04",
+       "season": "s03",
+       "seasonNo": 3,
+       "ep": 4,
+       "code": "S03E04",
+       "en": "San Junipero",
+       "path": "black_mirror/s03/e04.json",
+       "sents": 622,
+       "vocab": 27,
+       "quiz": 15,
+       "parts": 6,
+       "one_line": "1987년의 파티 타운 샌 주니페로에서 만난 두 여자, 켈리와 요키. 그곳은 실제로는 죽음을 앞둔 사람들이 잠시 머무는 가상 세계였다."
+      }
+     ]
+    },
+    {
+     "id": "s06",
+     "name": "시즌 6",
+     "meta": "2023",
+     "eps": [
+      {
+       "id": "black_mirror/s06/e02",
+       "season": "s06",
+       "seasonNo": 6,
+       "ep": 2,
+       "code": "S06E02",
+       "en": "Loch Henry",
+       "path": "black_mirror/s06/e02.json",
+       "sents": 723,
+       "vocab": 26,
+       "quiz": 15,
+       "parts": 7,
+       "one_line": "영화를 찍으러 고향 로크 헨리에 내려온 데이비스와 피아. 진짜 범죄 다큐를 만들려고 파고든 그 마을의 비밀은, 데이비스 자신의 가족에게서 나온다."
+      }
+     ]
+    }
+   ]
   }
  ],
- "soon": [
-  {
-   "name": "《블랙 미러》",
-   "ico": "🪞"
-  }
- ]
+ "soon": []
 }
