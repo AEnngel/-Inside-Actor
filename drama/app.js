@@ -393,7 +393,7 @@
           '<span class="ttl">' + esc(s.ico || '🎬') + ' ' + esc(s.name) + '</span></span>' +
           '<span class="soon-tag">준비 중</span></div>';
       }).join('') + '</div></section>';
-    h2 += '<p class="note">대사 원문과 한국어 발음·뜻은 2호 <a href="https://aenngel.github.io/LingQ-PRactice_Plus/video-lectures/" target="_blank" rel="noopener">영상·강의</a>에 있던 자료를 그대로 옮긴 것입니다. 임의 창작은 없습니다.</p>';
+    h2 += '<p class="note">작품별 대사 원문과 한국어 발음·뜻의 출처는 각 화면 아래에 적었습니다. 임의 창작은 없습니다.</p>';
     return h + h2;
   }
 
