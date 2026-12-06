@@ -1,0 +1,146 @@
+{
+ "works": [
+  {
+   "id": "staged",
+   "name": "《스테이지드》",
+   "en": "Staged",
+   "ico": "🎬",
+   "meta": "BBC One · 2020",
+   "desc": "연극이 취소된 두 배우가 락다운 속 화상 통화로 리허설을 이어 가는 시트콤. 데이비드 테넌트·마이클 쉰.",
+   "seasons": [
+    {
+     "id": "s01",
+     "name": "시즌 1",
+     "meta": "2020",
+     "eps": [
+      {
+       "id": "staged/s01/e01",
+       "season": "s01",
+       "seasonNo": 1,
+       "ep": 1,
+       "code": "S01E01",
+       "en": "Cachu Hwch",
+       "path": "staged/s01/e01.json",
+       "sents": 114,
+       "vocab": 28,
+       "quiz": 15,
+       "parts": 5,
+       "one_line": "연극이 취소된 두 배우가 락다운 속에서 화상 통화로 리허설을 이어 가려 하고, 그 과정에서 서로의 자존심과 이름 순서까지 드러나는 1화."
+      },
+      {
+       "id": "staged/s01/e02",
+       "season": "s01",
+       "seasonNo": 1,
+       "ep": 2,
+       "code": "S01E02",
+       "en": "나쁜 짓",
+       "path": "staged/s01/e02.json",
+       "sents": 340,
+       "vocab": 28,
+       "quiz": 15,
+       "parts": 4,
+       "one_line": "첫 리허설 날, 사이먼은 얼음 깨기 놀이로 분위기를 풀려다 두 배우의 자존심 대결을 불러오고, 캐스팅 문제와 집안일이 뒤엉킨 하루가 아기 모니터까지 동원된다."
+      },
+      {
+       "id": "staged/s01/e03",
+       "season": "s01",
+       "seasonNo": 1,
+       "ep": 3,
+       "code": "S01E03",
+       "en": "울음소리",
+       "path": "staged/s01/e03.json",
+       "sents": 275,
+       "vocab": 26,
+       "quiz": 15,
+       "parts": 5,
+       "one_line": "사이먼이 캐스팅 도표를 들고 나타나 주디 덴치와 새뮤얼 L. 잭슨을 제안하고, 아드리언이 대문 앞까지 찾아오는 사이 리허설 중 들린 아기 울음소리의 정체가 밝혀진다."
+      },
+      {
+       "id": "staged/s01/e04",
+       "season": "s01",
+       "seasonNo": 1,
+       "ep": 4,
+       "code": "S01E04",
+       "en": "Bara Brith",
+       "path": "staged/s01/e04.json",
+       "sents": 110,
+       "vocab": 28,
+       "quiz": 14,
+       "parts": 4,
+       "one_line": "조가 첫 리허설을 보러 오는 날, 마이클은 자기가 2순위였다는 사실에 폭발하고 “만화 같다”는 말이 서로의 급소를 찌른다. 배우 둘의 싸움은 결국 배틀십 한 판으로 정리된다."
+      },
+      {
+       "id": "staged/s01/e05",
+       "season": "s01",
+       "seasonNo": 1,
+       "ep": 5,
+       "code": "S01E05",
+       "en": "Ulysses",
+       "path": "staged/s01/e05.json",
+       "sents": 140,
+       "vocab": 28,
+       "quiz": 15,
+       "parts": 4,
+       "one_line": "연극 리허설을 화상으로 이어 가던 사이, 새 배우가 합류하고 두 사람의 꿈과 자존심, 그리고 포스터에 올릴 이름 순서까지 드러나는 5화."
+      },
+      {
+       "id": "staged/s01/e06",
+       "season": "s01",
+       "seasonNo": 1,
+       "ep": 6,
+       "code": "S01E06",
+       "en": "The Cookie Jar",
+       "path": "staged/s01/e06.json",
+       "sents": 97,
+       "vocab": 28,
+       "quiz": 15,
+       "parts": 4,
+       "one_line": "화상 리허설을 BBC 텔레비전 시리즈로 만들자는 제안이 6화 수주까지 이어지고, 정작 그 아이디어를 낸 연출가가 자기 배역을 빼앗길 위기에 놓이는 6화."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shakespeare",
+   "name": "《셰익스피어 & 해서웨이》",
+   "en": "Shakespeare & Hathaway: Private Investigators",
+   "ico": "🎭",
+   "meta": "BBC One · 2018",
+   "desc": "빚더미 사설 탐정과 결혼식 날 도망친 신부가 함께 사건을 푸는 코미디 드라마.",
+   "seasons": [
+    {
+     "id": "s01",
+     "name": "시즌 1",
+     "meta": "2018",
+     "eps": [
+      {
+       "id": "shakespeare/s01/e01",
+       "season": "s01",
+       "seasonNo": 1,
+       "ep": 1,
+       "code": "S01E01",
+       "en": "O Brave New World",
+       "path": "shakespeare/s01/e01.json",
+       "sents": 429,
+       "vocab": 28,
+       "quiz": 15,
+       "parts": 8,
+       "one_line": "빚더미 사설 탐정 프랭크와, 결혼식 날 남편이 될 사기꾼을 쫓게 된 신부 루엘라가 살인 사건을 함께 풀며 파트너가 되는 1화."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "soon": [
+  {
+   "name": "《더 페이퍼》",
+   "ico": "📰"
+  },
+  {
+   "name": "《블랙 미러》",
+   "ico": "🪞"
+  }
+ ]
+}
