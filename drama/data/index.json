@@ -196,10 +196,10 @@
        "code": "S02E07",
        "en": "The Loo Recluse",
        "path": "staged/s02/e07.json",
-       "sents": 462,
-       "vocab": 31,
+       "sents": 586,
+       "vocab": 34,
        "quiz": 15,
-       "parts": 3,
+       "parts": 4,
        "one_line": "미국판 리딩에 케이트 블란쳇과 피비 월러브리지가 합류한 날, 데이비드의 브로드처치 화장실 이야기가 마이클의 커리어 상처를 건드려 판이 엎어지고, 마지막에는 크로스워드 한 칸이 두 사람의 이름을 갈라 놓는다."
       },
       {
@@ -210,10 +210,10 @@
        "code": "S02E08",
        "en": "Until They Get Home",
        "path": "staged/s02/e08.json",
-       "sents": 496,
-       "vocab": 28,
+       "sents": 643,
+       "vocab": 31,
        "quiz": 15,
-       "parts": 3,
+       "parts": 4,
        "one_line": "출국을 앞둔 두 사람이 마지막 리허설을 하다 세상이 끝나면 뭘 할지, 책 이야기를 할 수 있는지까지 따지고, 카디프 촬영장 앞 차창 너머로 짧게 작별한다."
       },
       {
