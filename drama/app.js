@@ -366,7 +366,7 @@
       '<span class="ic">' + esc(w.ico) + '</span>' +
       '<span class="bd"><b>' + esc(w.name) + '</b>' +
       '<span class="m">' + esc(w.en) + ' · ' + esc(w.meta) + '</span>' +
-      '<span class="m" style="color:var(--purple);font-weight:800">' + (w.seasons.length > 1 ? '시즌 ' + w.seasons.length + '개' : '시즌 1') + ' · ' + countEps(w) + '화</span>' +
+      '<span class="m" style="color:var(--purple);font-weight:800">' + (w.seasons.length > 1 ? '시즌 ' + (w.seasons.every(function(x){ return x.seasonNo; }) ? w.seasons.map(function(x){ return x.seasonNo; }).join('·') : w.seasons.length + '개') : '시즌 1') + ' · ' + countEps(w) + '화</span>' +
       '<span class="ds">' + esc(w.desc) + '</span></span>' +
       '<span class="go">›</span></a>';
   }

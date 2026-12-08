@@ -144,8 +144,11 @@
     if (bd && bd.children.length) {
       var html = m.works.map(function(w){
         var n = 0; w.seasons.forEach(function(s){ n += s.eps.length; });
-        return '<span class="badge">' + w.ico + ' ' + w.name + ' ' +
-          (w.seasons.length > 1 ? '시즌 1~' + w.seasons.length : '시즌 1') + ' · ' + n + '화</span>';
+        var snos = w.seasons.map(function(s){ return s.seasonNo; });
+        var slab = w.seasons.length > 1
+          ? '시즌 ' + (snos.every(function(x){ return x; }) ? snos.join('·') : '1~' + w.seasons.length)
+          : '시즌 1';
+        return '<span class="badge">' + w.ico + ' ' + w.name + ' ' + slab + ' · ' + n + '화</span>';
       }).join('') + '<span class="badge">📝 화마다 📝 메모</span>';
       bd.innerHTML = html;
     }
