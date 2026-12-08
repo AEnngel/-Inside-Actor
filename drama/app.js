@@ -585,7 +585,7 @@
     var title = d.script_title || ('1화 대본' + (d.sub && d.sub.split(' · ')[1] ? ' · ' + d.sub.split(' · ')[1] : ''));
     var h = '<div class="card"><h2>' + esc(title) + '</h2>' +
       '<p class="desc">문장마다 영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻이 있습니다. ' +
-      '파트 탭으로 나눠 실었고, 문장을 누르면 그 문장을 읽어 줍니다(기기 음성).</p>' +
+      '파트 탭으로 나눠 실었고, 문장을 누르면 그 문장을 읽어 줍니다(원어 MP3, 없으면 기기 음성).</p>' +
       '<div class="tabs" style="padding-bottom:4px">' + d.script.map(function (s) {
         return '<button class="tab' + (s.part === part.part ? ' on' : '') + '" data-spart="' + s.part + '">' +
           (s.tab ? esc(s.tab) : '장면 ' + s.part) + ' · ' + s.sents.length + '</button>';
