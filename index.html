@@ -144,7 +144,10 @@
     if (bd && bd.children.length) {
       var html = m.works.map(function(w){
         var n = 0; w.seasons.forEach(function(s){ n += s.eps.length; });
-        var snos = w.seasons.map(function(s){ return s.seasonNo; });
+        var snos = w.seasons.map(function(x){
+          var m = String(x.id || '').match(/[0-9]+/);
+          return m ? String(parseInt(m[0], 10)) : '';
+        });
         var slab = w.seasons.length > 1
           ? '시즌 ' + (snos.every(function(x){ return x; }) ? snos.join('·') : '1~' + w.seasons.length)
           : '시즌 1';
