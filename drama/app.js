@@ -549,7 +549,8 @@
       h += '<div class="card"><h2>빈칸 채우기</h2>' + qz.blanks.map(function (q, i) {
         var id = 'bl' + i, st = state.q[id] || {};
         return quizCard(id, i, q[0],
-          '<div class="row"><input type="text" data-blank="' + id + '" value="' + esc(st.val || '') + '" placeholder="' + esc(q[1]) + '" autocomplete="off" spellcheck="false">' +
+          '<div class="note" style="margin:0 0 6px">' + stressHtml(q[1]) + '</div>' +
+          '<div class="row"><input type="text" data-blank="' + id + '" value="' + esc(st.val || '') + '" placeholder="빈칸에 들어갈 말" autocomplete="off" spellcheck="false">' +
           '<button class="btn sm primary" data-check="' + id + '">확인</button>' +
           (st.pick ? '<span class="chip' + (st.ok ? '' : ' warn') + '">' + (st.ok ? '정답' : '다시') + '</span>' : '') + '</div>',
           esc(q[2]), '정답');
@@ -568,7 +569,7 @@
     if (d.answers && d.answers.length) {
       h += '<details class="part"><summary><b>정답 · 해설 전체 보기</b><span class="t">' + d.answers.length + '문항</span></summary>' +
         '<div class="pbody"><div class="map">' + d.answers.map(function (a) {
-          return '<div class="mapline"><div><b>' + esc(a[0]) + '</b><span>' + esc(a[1]) + '</span></div><div><span>' + mdInline(a[2]) + '</span></div></div>';
+          return '<div class="mapline"><div><b>' + esc(a[0]) + '</b><span>' + esc(a[1]) + '</span></div><div><span>' + stressHtml(a[2]) + '</span></div></div>';
         }).join('') + '</div></div></details>';
     }
     return h;
