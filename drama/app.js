@@ -519,7 +519,7 @@
   /* ---------------- 표현 ---------------- */
   function renderVocab(d) {
     return '<div class="card"><h2>주요 표현 ' + d.vocab.length + '</h2>' +
-      '<p class="desc">한국어 발음은 100% 순수 한글 · 영어는 영국식 RP 기준입니다. 🔊 를 누르면 원어를 읽어 줍니다.</p>' +
+      '<p class="desc">발음은 순수 한글 영국식 RP로 적고, 강세는 해당 음절에 보라색 굵은 밑줄, 장음은 그 음절 뒤에 ‘-’, v/f 소리는 소리 앞에 v/f로 표기합니다. 🔊 를 누르면 원어를 읽어 줍니다.</p>' +
       rateBar() + d.vocab.map(function (w, i) {
         var en = w[0], pron = w[1], mean = w[2], ex = w[3] || '', exKo = w[4] || '';
         return '<div class="word"><div class="row" style="justify-content:space-between"><div class="en">' + esc(en) + '</div>' +
@@ -590,7 +590,7 @@
     if (!part) part = d.script[0];
     var title = d.script_title || ('1화 대본' + (d.sub && d.sub.split(' · ')[1] ? ' · ' + d.sub.split(' · ')[1] : ''));
     var h = '<div class="card"><h2>' + esc(title) + '</h2>' +
-      '<p class="desc">문장마다 영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻이 있습니다. ' +
+      '<p class="desc">문장마다 영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻이 있습니다. 발음은 순수 한글 영국식 RP로 적고, 강세는 해당 음절에 보라색 굵은 밑줄, 장음은 그 음절 뒤에 ‘-’, v/f 소리는 소리 앞에 v/f로 표기합니다. ' +
       '파트 탭으로 나눠 실었고, 문장을 누르면 그 문장을 읽어 줍니다(원어 MP3, 없으면 기기 음성).</p>' +
       '<div class="tabs" style="padding-bottom:4px">' + d.script.map(function (s) {
         return '<button class="tab' + (s.part === part.part ? ' on' : '') + '" data-spart="' + s.part + '">' +
