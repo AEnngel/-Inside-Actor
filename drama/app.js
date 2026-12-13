@@ -505,7 +505,8 @@
       return '<div class="blk"><b>' + esc(p[0]) + '. ' + esc(p[1]) + '</b><p>' + mdInline(p[2]) + '</p></div>';
     }).join('') + '</div>';
     if (d.scenes && d.scenes.length) h += '<div class="card"><h2>장면 안내</h2>' + d.scenes.map(function (s) {
-      return '<div class="blk"><b>' + esc(s[0]) + ' · ' + esc(s[1]) + '</b><p>' + esc(s[2]) + '</p></div>';
+      var sub = (s[2] == null ? '' : String(s[2])).trim();
+      return '<div class="blk"><b>' + esc(s[0]) + ' · ' + esc(s[1]) + '</b>' + (sub ? '<p>' + esc(sub) + '</p>' : '') + '</div>';
     }).join('') + '</div>';
     h += '<div class="card"><h2>명대사</h2>' + d.quotes.map(function (q, i) {
       return '<div class="quote"><div class="en">' + esc(q[0]) + '</div>' +
@@ -590,7 +591,7 @@
     if (!part) part = d.script[0];
     var title = d.script_title || ('1화 대본' + (d.sub && d.sub.split(' · ')[1] ? ' · ' + d.sub.split(' · ')[1] : ''));
     var h = '<div class="card"><h2>' + esc(title) + '</h2>' +
-      '<p class="desc">문장마다 영어 원문 · 영국식 RP 한국어 발음 · 한국어 뜻이 있습니다. 발음은 순수 한글 영국식 RP로 적고, 강세는 해당 음절에 보라색 굵은 밑줄, 장음은 그 음절 뒤에 ‘-’, v/f 소리는 소리 앞에 v/f로 표기합니다. ' +
+      '<p class="desc">문장마다 영어 원문 · 한국어 발음 · 한국어 뜻이 있습니다. 발음은 순수 한글 영국식 RP로 적고, 강세는 해당 음절에 보라색 굵은 밑줄, 장음은 그 음절 뒤에 ‘-’, v/f 소리는 소리 앞에 v/f로 표기합니다. ' +
       '파트 탭으로 나눠 실었고, 문장을 누르면 그 문장을 읽어 줍니다(원어 MP3, 없으면 기기 음성).</p>' +
       '<div class="tabs" style="padding-bottom:4px">' + d.script.map(function (s) {
         return '<button class="tab' + (s.part === part.part ? ' on' : '') + '" data-spart="' + s.part + '">' +
