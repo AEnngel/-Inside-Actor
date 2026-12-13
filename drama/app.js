@@ -386,13 +386,18 @@
       '<p class="desc" style="margin:5px 0 0">작품 → 시즌 → 화 순서로 들어갑니다. 화를 열면 📌 정리 · 🔤 표현 · ✅ 퀴즈 · 🎬 대본이 나오고, 오른쪽 위 <b>📝 메모</b>로 고칠 점을 그 자리에서 적어 둘 수 있어요.</p>' +
       '</div>';
     h += '<div class="works">' + MAN.works.map(workCard).join('') + '</div>';
-    var h2 = '<section class="work"><div class="work-head"><span class="ic">➕</span><div class="bd">' +
-      '<h2>다음에 올릴 작품</h2><div class="ds">새 대본을 받으면 작품 묶음을 하나 더 만들어 이어 붙입니다.</div>' +
-      '</div></div><div class="eps">' + (MAN.soon || []).map(function (s) {
-        return '<div class="ep soon"><span class="code">예정</span><span class="bd">' +
-          '<span class="ttl">' + esc(s.ico || '🎬') + ' ' + esc(s.name) + '</span></span>' +
-          '<span class="soon-tag">준비 중</span></div>';
-      }).join('') + '</div></section>';
+    /* 예정 작품(MAN.soon)이 있을 때만 "다음에 올릴 작품" 묶음을 그린다 — 비어 있으면 빈 카드가 남지 않게 */
+    var soon = MAN.soon || [];
+    var h2 = '';
+    if (soon.length) {
+      h2 += '<section class="work"><div class="work-head"><span class="ic">➕</span><div class="bd">' +
+        '<h2>다음에 올릴 작품</h2><div class="ds">새 대본을 받으면 작품 묶음을 하나 더 만들어 이어 붙입니다.</div>' +
+        '</div></div><div class="eps">' + soon.map(function (s) {
+          return '<div class="ep soon"><span class="code">예정</span><span class="bd">' +
+            '<span class="ttl">' + esc(s.ico || '🎬') + ' ' + esc(s.name) + '</span></span>' +
+            '<span class="soon-tag">준비 중</span></div>';
+        }).join('') + '</div></section>';
+    }
     h2 += '<p class="note">작품별 대사 원문과 한국어 발음·뜻의 출처는 각 화면 아래에 적었습니다. 임의 창작은 없습니다.</p>';
     return h + h2;
   }
