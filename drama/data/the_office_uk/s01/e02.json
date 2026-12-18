@@ -1,0 +1,3454 @@
+{
+ "id": "the_office_uk/s01/e02",
+ "title": "오피스 UK: 시즌 1 2화",
+ "sub": "S01E02 · Work Experience · BBC Two (2001)",
+ "source": "https://scrapsfromtheloft.com/tv-series/the-office-uk-s01e02-work-experience-transcript/",
+ "source_label": "Scraps from the Loft S01E02 대본 열기",
+ "note": "대사 원문: Scraps from the Loft의 《The Office (UK)》 S01E02 ‘Work Experience’ 공개 대본(2026-12-07 게시)을 그대로 옮기고, 같은 화의 Springfield! Springfield! 자막 대본과 줄 순서를 대조했습니다. 자막에 없는 지문은 넣지 않았고, 장면별 화자는 문맥으로 표시했습니다. 임의 창작은 없습니다. 발음은 순수 한글 영국식 RP로 적고, 강세는 해당 음절에 보라색 굵은 밑줄, 장음은 그 음절 뒤에 ‘-’, v/f 소리는 소리 앞에 v/f로 표기합니다.",
+ "info": [
+  [
+   "원제",
+   "The Office (UK) — S01E02 ‘Work Experience’"
+  ],
+  [
+   "방송",
+   "BBC Two · 2001년 7월 16일 · 시즌 1 전 6화 · 약 29분"
+  ],
+  [
+   "각본·연출",
+   "리키 저베이스(Ricky Gervais) · 스티븐 머천트(Stephen Merchant)"
+  ],
+  [
+   "출연",
+   "리키 저베이스(데이비드 브렌트), 마틴 프리먼(팀 캔터베리), 루시 데이비스(던 틴즐리), 매켄지 크룩(개러스 키넌), 스털링 갤러처(제니퍼 테일러-클라크), 샐리 브래턴(도나), 이완 매킨토시(키스), 데이비드 샤알(글린)"
+  ],
+  [
+   "배경",
+   "버크셔주 슬라우 — 제지 도매상 워넘 호그의 지역 지점. 모큐멘터리 형식"
+  ],
+  [
+   "이 대본",
+   "장면 12개 파트 · 대사 463줄 · 표현 25개 · 퀴즈 15문항"
+  ]
+ ],
+ "one_line": "워크 익스피리언스 학생 도나의 첫 출근 날, 데이비드는 컴퓨터에서 자기 얼굴을 합성한 음란 사진을 발견한다. 여성 비하라며 분노한 그는 개러스에게 비밀 조사를 맡기고, 제니퍼의 감원 압박에는 없는 직원 '줄리 앤더턴'을 지어내며 상황은 걷잡을 수 없이 꼬인다.",
+ "characters": [
+  [
+   "데이비드 브렌트 (David Brent)",
+   "지역 매니저. 워크 익스피리언스 학생 도나를 소개하고, 합성 음란 사진을 두고 여성 비하라며 분노하다가 제니퍼 앞에서 없는 직원을 지어낸다."
+  ],
+  [
+   "도나 (Donna)",
+   "워크 익스피리언스 학생. 데이비드 친구의 딸로 그의 집에 묵는다. 첫날부터 남자 직원들의 외설적인 농담에 시달린다."
+  ],
+  [
+   "개러스 키넌 (Gareth Keenan)",
+   "팀 리더이자 '특별 조사관'. 합성 사진 범인을 찾겠다며 회의실 문에 표지판을 붙이고 키스와 팀을 심문한다."
+  ],
+  [
+   "팀 캔터베리 (Tim Canterbury)",
+   "영업사원. 개러스와 티격태격하고, 끝내 사진은 크리스 핀치가 자기 컴퓨터로 만든 것이라고 밝힌다."
+  ],
+  [
+   "던 틴즐리 (Dawn Tinsley)",
+   "접수 담당. 도나에게 '가랑이를 걷어차라'고 조언하고, 팀과 함께 개러스에게 호되게 받아친다."
+  ],
+  [
+   "제니퍼 테일러-클라크 (Jennifer Taylor-Clark)",
+   "본사 임원. 감원 실적을 압박하고, 데이비드가 지어낸 '줄리 앤더턴'을 추궁해 망신을 준다."
+  ],
+  [
+   "키스 (Keith)",
+   "창고 직원. 개러스의 심문에서 '네'라고 답했다가 '아니요'라고 정정한다."
+  ],
+  [
+   "글린 (Glynn)",
+   "창고 반장('태피'). 제니퍼에게 막말을 퍼붓고, '줄리 앤더턴'이라는 직원이 없다는 사실을 드러낸다."
+  ],
+  [
+   "크리스 핀치 (Chris Finch)",
+   "데이비드의 절친한 친구. 팀의 컴퓨터로 문제의 사진을 만들어 퍼뜨린 장본인."
+  ],
+  [
+   "리키 (Ricky)",
+   "새 직원. 도나와 더 긴 악수를 건넨다."
+  ]
+ ],
+ "plot": [
+  [
+   "1",
+   "워크 익스피리언스 첫날",
+   "데이비드가 자동응답기에 걸린 지인들의 전화를 피하고, 친구 딸 도나를 워크 익스피리언스 학생으로 맞는다."
+  ],
+  [
+   "2",
+   "사무실 소개와 외설 농담",
+   "데이비드가 도나를 직원들에게 소개하자 남자 직원들이 외설적인 농담을 던지고, 데이비드는 '손대지 마라'고 경고한다."
+  ],
+  [
+   "3",
+   "개러스의 포터블 폰",
+   "개러스가 '팀 리더'라며 팀에게 자리를 바꾸라 하고, 휴대용 전화기를 권총집처럼 차고 클린트 이스트우드 흉내를 낸다."
+  ],
+  [
+   "4",
+   "합성 사진 발견",
+   "이메일 사용법을 가르쳐 주던 데이비드가 자기 얼굴을 합성한 음란 사진을 발견하고 경악한다."
+  ],
+  [
+   "5",
+   "여성 비하와 크리스 핀치",
+   "데이비드는 사진이 여성을 비하한다며 분노하면서도, IQ 142인 친구 크리스 핀치 자랑으로 화제를 돌린다."
+  ],
+  [
+   "6",
+   "비밀 조사 임무",
+   "데이비드가 개러스에게 조사를 맡기자 개러스는 회의실을 '조사실'로 꾸미고 표지판을 만든다."
+  ],
+  [
+   "7",
+   "마이클 잭슨과 문워크",
+   "데이비드와 팀이 마이클 잭슨·조지 마이클 농담을 주고받고 문워크를 추다가, 던에게 '사기 관리' 중이라고 둘러댄다."
+  ],
+  [
+   "8",
+   "키스 심문과 제니퍼의 압박",
+   "개러스가 키스를 심문하고, 본사에서 온 제니퍼는 데이비드에게 감원 실적을 요구한다."
+  ],
+  [
+   "9",
+   "없는 직원 줄리 앤더턴",
+   "제니퍼가 실제 감원을 캐묻자 데이비드가 '창고의 줄리 앤더턴'을 지어내고, 창고로 내려간 제니퍼 앞에서 글린이 이를 들춘다."
+  ],
+  [
+   "10",
+   "범인 지목과 진실",
+   "개러스가 팀을 범인으로 몰아세우자 팀은 사진이 크리스 핀치의 소행이라고 밝힌다. 데이비드는 끝내 핀치에게 해고 전화를 걸지만 수화기 너머로는 말하는 시계만 흐른다."
+  ]
+ ],
+ "scenes": [
+  [
+   1,
+   "자동응답기 · 감원 없음 선언"
+  ],
+  [
+   2,
+   "도나 소개 · 사무실의 환대"
+  ],
+  [
+   3,
+   "정식 소개 · 개러스와 팀의 설전"
+  ],
+  [
+   4,
+   "이메일 교육 · 합성 사진 발견"
+  ],
+  [
+   5,
+   "도나 경계령 · 개러스의 조사 임무"
+  ],
+  [
+   6,
+   "마이클 잭슨과 문워크 · 키스 심문"
+  ],
+  [
+   7,
+   "제니퍼의 감원 압박 · 줄리 앤더턴"
+  ],
+  [
+   8,
+   "개러스 표지판 · 창고의 글린"
+  ],
+  [
+   9,
+   "개러스의 연애론 · 창고 현장"
+  ],
+  [
+   10,
+   "던과 팀 심문 · 제니퍼 앞에서의 고발"
+  ],
+  [
+   11,
+   "보이즈 클럽 · 팀과의 대면"
+  ],
+  [
+   12,
+   "사과 · 크리스 핀치 해고 전화"
+  ]
+ ],
+ "quotes": [
+  [
+   "No one is going to lose their jobs.",
+   "노우 원 이즈 [강]고잉 투 루-즈 데어 잡즈.",
+   "아무도 일자리를 잃지 않을 겁니다."
+  ],
+  [
+   "I've said there's not going to be any redundancies, so that becomes gospel.",
+   "아이v 세드 데어즈 낫 [강]고잉 투 비 [강]에니 리[강]던던시즈, 소우 댓 비[강]컴즈 [강]가스펄.",
+   "감원은 없을 거라고 제가 말했으니 그게 복음이 됐어요."
+  ],
+  [
+   "It's like shitting on your own doorstep.",
+   "잇츠 라이크 [강]싯팅 온 유어 오운 [강]도어스텝.",
+   "자기 집 문간에 똥 싸는 것 같거든요."
+  ],
+  [
+   "It's a form of acting.",
+   "잇츠 어 f포-름 어v [강]액팅.",
+   "그것도 일종의 연기죠."
+  ],
+  [
+   "This is just one big boys' club!",
+   "디스 이즈 저스트 원 빅 보이즈' 클럽!",
+   "여기는 그냥 큰 남자들 클럽이네요!"
+  ],
+  [
+   "You're on very thin ice as it is.",
+   "유어 온 [강]v베리 씬 [강]아이스 애즈 잇 이즈.",
+   "지금 이미 아슬아슬한 빙판 위에 서 계세요."
+  ],
+  [
+   "Porno laughs are not funny, okay?",
+   "[강]포-노우 래f스 아 낫 [강]f퍼니, 오우[강]케이?",
+   "포르노 농담은 웃긴 게 아니야, 알겠어?"
+  ],
+  [
+   "Let's have a laugh with them, not at them.",
+   "렛츠 해v 어 라f 위드 뎀, 낫 앳 뎀.",
+   "여자들과 함께 웃읍시다, 여자들을 비웃지 말고요."
+  ]
+ ],
+ "vocab": [
+  [
+   "redundancies",
+   "리[강]던던시즈",
+   "감원(명사 복수형). 데이비드가 직원들에게 없다고 장담하는 것.",
+   "I've said there's not going to be any redundancies, so that becomes gospel.",
+   "감원은 없을 거라고 제가 말했으니 그게 복음이 됐어요."
+  ],
+  [
+   "downsizing",
+   "[강]다운사이징",
+   "감원·조직 축소. 본사가 논의 중이라고 데이비드가 말한다.",
+   "Yes, Head Office are talking of downsizing",
+   "네, 본사에서 감원 얘기가 나오고 있지만"
+  ],
+  [
+   "efficient",
+   "이[강]f피션트",
+   "효율적인. '우리가 가장 효율적인 지점'이라며 데이비드가 자신한다.",
+   "We are the most efficient branch.",
+   "우리가 가장 효율적인 지점입니다."
+  ],
+  [
+   "implicitly",
+   "임[강]f플리시틀리",
+   "암묵적으로·무조건. 직원들이 자기를 절대적으로 신뢰한다는 데이비드의 주장.",
+   "They trust me implicitly",
+   "절 절대적으로 신뢰한단 말이죠."
+  ],
+  [
+   "gospel",
+   "[강]가스펄",
+   "복음·절대적 진리. 자기 말이 곧 진리가 됐다고 데이비드가 말한다.",
+   "that becomes gospel.",
+   "그게 복음이 됐어요."
+  ],
+  [
+   "reciprocated",
+   "리[강]시f프러케이티드",
+   "주고받는·상호적인. '무조건적 신뢰'를 이어 붙이는 말.",
+   "Mutual. Likewise. Reciprocated.",
+   "상호적이고. 마찬가지고. 주고받는 거죠."
+  ],
+  [
+   "lodging",
+   "[강]로징",
+   "하숙·임시 거주. 도나가 데이비드 집에 묵고 있다.",
+   "She's lodging with me, so she's my responsibility",
+   "저희 집에 묵고 있어서 제 책임이에요."
+  ],
+  [
+   "feminist",
+   "[강]f페미니스트",
+   "페미니스트. 던의 '가랑이를 걷어차라'는 말에 데이비드가 붙이는 꼬리표.",
+   "Oh! Feminist.",
+   "오! 페미니스트네."
+  ],
+  [
+   "handshake",
+   "[강]핸드셰이크",
+   "악수. 도나에게 '악수면 된다'며 정식 소개를 마친다.",
+   "Just a handshake is fine.",
+   "악수만 하면 돼요."
+  ],
+  [
+   "immature",
+   "이머[강]튜어",
+   "유치한. 팀과 개러스가 서로에게 퍼붓는 말.",
+   "You're so immature.",
+   "넌 정말 유치해."
+  ],
+  [
+   "holster",
+   "[강]호울스터",
+   "권총집. 개러스가 휴대용 전화기를 차고 다니며 '권총 홀스터' 같다는 놀림을 받는다.",
+   "Gun holster.",
+   "권총 홀스터요."
+  ],
+  [
+   "covert",
+   "[강]커v버트",
+   "비밀의·은밀한. 개러스가 자신이 '비밀 작전' 훈련을 받았다고 말한다.",
+   "I am trained in covert operations.",
+   "비밀 작전 훈련도 받았기 때문입니다."
+  ],
+  [
+   "discreetly",
+   "디[강]스크리-틀리",
+   "눈치채지 못하게·신중히. 사진 범인을 '조용히' 찾으라는 데이비드의 지시.",
+   "Find out who did the picture, yes, discreetly.",
+   "누가 그 사진을 만들었는지 찾아내, 알겠어? 눈치채지 못하게."
+  ],
+  [
+   "interrogation",
+   "인[강]테러게이션",
+   "심문. 개러스가 회의실 문에 붙인 표지판 이름.",
+   "He started off with \"interrogation room.\"",
+   "'심문실'로 시작했거든요."
+  ],
+  [
+   "deputy",
+   "[강]데퓨티",
+   "부관·대리. 데이비드가 개러스에게 부관이 필요하냐고 묻는다.",
+   "Do you need a deputy at all?",
+   "부관 같은 사람 필요해?"
+  ],
+  [
+   "foreman",
+   "[강]f포-먼",
+   "현장 반장. 제니퍼가 창고 반장이 누구냐고 묻는다.",
+   "Who's the foreman?",
+   "현장 반장이 누구죠?"
+  ],
+  [
+   "dispensable",
+   "디[강]스펜서블",
+   "없어도 되는. 글린은 '내 기준에선 아무도 없어선 안 될 사람이 아니다'라고 말한다.",
+   "no one's dispensable in my book.",
+   "제 기준에선 아무도 없어선 안 될 사람이 아니에요."
+  ],
+  [
+   "loyalty",
+   "[강]로이얼티",
+   "충성심. 없는 직원을 지어낸 데이비드를 제니퍼가 비꼬는 말.",
+   "Oh, loyalty.",
+   "아, 충성심."
+  ],
+  [
+   "personnel",
+   "퍼-서[강]넬",
+   "직원들·인사. 글린이 창고에서 사람을 줄일 거라며 제니퍼가 하는 말.",
+   "you'll be losing personnel.",
+   "사람을 줄일 거라고"
+  ],
+  [
+   "cutbacks",
+   "[강]컷백스",
+   "감축. 제니퍼가 데이비드에게 요구하는 것.",
+   "there have got to be cutbacks.",
+   "감축은 있어야 해요."
+  ],
+  [
+   "morale",
+   "모[강]랠",
+   "사기. 데이비드가 경영에서 중요한 단어라며 꼽는 말.",
+   "A little word that I think is important in management called \"morale.\"",
+   "경영에서 중요하다고 생각하는 작은 단어인데, '사기'라는 겁니다."
+  ],
+  [
+   "streamlining",
+   "[강]스트리-믈라이닝",
+   "간소화·슬림화. 데이비드가 '사업 전체를 간소화하는 중'이라고 말하는 경영자 말투.",
+   "streamlining the whole ongoing enterprise of it.",
+   "계속 돌아가는 사업 전체를 간소화하는 쪽으로요."
+  ],
+  [
+   "instigate",
+   "[강]인스티게이트",
+   "착수하다·시작하다. 제니퍼가 '직접 변화를 만들겠다고 하셨죠'라며 쓰는 동사.",
+   "you said you were going to instigate some changes of your own.",
+   "데이비드 씨도 직접 변화를 좀 만들겠다고 하셨죠."
+  ],
+  [
+   "sexist",
+   "[강]섹시스트",
+   "성차별적인. 데이비드가 사진을 두고 '성차별이라 싫다'고 말한다.",
+   "It's sexist, and I hate that.",
+   "성차별이에요, 난 그게 싫어요."
+  ],
+  [
+   "tolerate",
+   "[강]톨러레이트",
+   "참다·용인하다. 핀치에게 해고를 통보하며 '그건 못 참겠다'고 말하는 장면.",
+   "that was offensive towards women, and I can't tolerate that.",
+   "그건 여성한테 모욕적이었어요. 그리고 난 그건 못 참아요."
+  ]
+ ],
+ "quiz": {
+  "ox": [
+   [
+    "데이비드는 워크 익스피리언스 학생 도나를 친구 딸이라며 직원들에게 '손대지 마라'고 경고한다.",
+    "O",
+    "“Daughter of my best friends Ron and Elaine… So, hands off.”"
+   ],
+   [
+    "도나는 데이비드의 사무실이 아니라 그의 집에 묵고 있다.",
+    "O",
+    "“She's lodging with me, so she's my responsibility.”"
+   ],
+   [
+    "개러스는 회의실 문에 'Gareth Keenan investigates!' 같은 표지판을 계속 바꿔 붙인다.",
+    "O",
+    "“That's the one he's gone for. ‘Investigation and meeting room.’ … ‘Gareth Keenan investigates!’” — 팀이 웃으며 설명한다."
+   ],
+   [
+    "제니퍼가 추궁했을 때 데이비드가 댄 해고 직원 '줄리 앤더턴'은 실제로 창고에서 일하고 있었다.",
+    "X",
+    "글린이 “Never heard of her.”라고 하고, 제니퍼가 “You made her up.”이라고 못 박는다."
+   ],
+   [
+    "팀의 컴퓨터로 문제의 사진을 만들어 퍼뜨린 사람은 팀 본인이다.",
+    "X",
+    "“David, it wasn't me, okay? It was your good friend Chris Finch.” — 팀이 진실을 밝힌다."
+   ]
+  ],
+  "blanks": [
+   [
+    "Yes, Head Office are talking of ______, but they've said clearly that the most efficient branch will incorporate the other one.",
+    "발음 힌트: [강]다운사이징",
+    "downsizing"
+   ],
+   [
+    "She's ______ with me, so she's my responsibility.",
+    "발음 힌트: [강]로징",
+    "lodging"
+   ],
+   [
+    "I am trained in ______ operations.",
+    "발음 힌트: [강]커v버트",
+    "covert"
+   ],
+   [
+    "Find out who did the picture, yes, ______.",
+    "발음 힌트: 디[강]스크리-틀리",
+    "discreetly"
+   ],
+   [
+    "It's like ______ on your own doorstep.",
+    "발음 힌트: [강]싯팅",
+    "shitting"
+   ]
+  ],
+  "choice": [
+   [
+    "데이비드가 도나를 직원들에게 소개하며 강조한 말은?",
+    [
+     "손대지 마라",
+     "잘 챙겨 주라",
+     "주말마다 데려와라",
+     "전화기는 쓰지 마라"
+    ],
+    0,
+    "“So, hands off.” — 친구의 딸이라는 점과 아버지가 덩치 큰 경찰이라는 점을 앞세운다."
+   ],
+   [
+    "개러스가 사진 조사 임무를 받고 회의실 문에 마지막으로 붙인 표지판은?",
+    [
+     "Investigation and meeting room",
+     "Interrogation room",
+     "Quiet, please!",
+     "Gareth Keenan investigates!"
+    ],
+    0,
+    "“That's the one he's gone for. ‘Investigation and meeting room.’” — 팀은 ‘Gareth Keenan investigates!’를 개인 최애로 꼽는다."
+   ],
+   [
+    "제니퍼가 감원 실적을 캐묻자 데이비드가 지어낸 직원의 이름은?",
+    [
+     "줄리 앤더턴",
+     "도나 셰퍼드",
+     "헬렌 글린",
+     "사라 케인"
+    ],
+    0,
+    "“Julie.” “What's her surname?” “Anderton.” — 하지만 창고에는 그런 직원이 없다."
+   ],
+   [
+    "데이비드와 팀이 문워크를 이야기하며 homage한 가수는?",
+    [
+     "마이클 잭슨",
+     "조지 마이클",
+     "엘튼 존",
+     "프린스"
+    ],
+    0,
+    "“You go left, you go right, kick… That was straight from ‘Thriller,’ though.” — 웨스트햄 유나이티드와 ‘I'm Forever Blowing Bubbles’ 농담도 나온다."
+   ],
+   [
+    "데이비드가 “윗선에서 나온 거다”라며 핀치에게 전화를 걸었지만 실제로 연결된 것은?",
+    [
+     "크리스 핀치",
+     "말하는 시계(시보)",
+     "본사 닐",
+     "도나의 아버지"
+    ],
+    1,
+    "“The time sponsored by Accurist will be 4:21 and 40 seconds.” — 제니퍼가 스피커폰을 켜자 시보가 흘러나온다."
+   ]
+  ]
+ },
+ "answers": [
+  [
+   "1",
+   "O",
+   "“Daughter of my best friends Ron and Elaine… So, hands off.”"
+  ],
+  [
+   "2",
+   "O",
+   "“She's lodging with me, so she's my responsibility.”"
+  ],
+  [
+   "3",
+   "O",
+   "“That's the one he's gone for. ‘Investigation and meeting room.’ … ‘Gareth Keenan investigates!’” — 팀이 웃으며 설명한다."
+  ],
+  [
+   "4",
+   "X",
+   "글린이 “Never heard of her.”라고 하고, 제니퍼가 “You made her up.”이라고 못 박는다."
+  ],
+  [
+   "5",
+   "X",
+   "“David, it wasn't me, okay? It was your good friend Chris Finch.” — 팀이 진실을 밝힌다."
+  ],
+  [
+   "6",
+   "downsizing",
+   "“Yes, Head Office are talking of downsizing, but they've said clearly that the most efficient branch will incorporate the other one.”"
+  ],
+  [
+   "7",
+   "lodging",
+   "“She's lodging with me, so she's my responsibility.”"
+  ],
+  [
+   "8",
+   "covert",
+   "“I am trained in covert operations.”"
+  ],
+  [
+   "9",
+   "discreetly",
+   "“Find out who did the picture, yes, discreetly.”"
+  ],
+  [
+   "10",
+   "shitting",
+   "“It's like shitting on your own doorstep.”"
+  ],
+  [
+   "11",
+   "손대지 마라",
+   "“So, hands off.” — 친구의 딸이라는 점과 아버지가 덩치 큰 경찰이라는 점을 앞세운다."
+  ],
+  [
+   "12",
+   "Investigation and meeting room",
+   "“That's the one he's gone for. ‘Investigation and meeting room.’” — 팀은 ‘Gareth Keenan investigates!’를 개인 최애로 꼽는다."
+  ],
+  [
+   "13",
+   "줄리 앤더턴",
+   "“Julie.” “What's her surname?” “Anderton.” — 하지만 창고에는 그런 직원이 없다."
+  ],
+  [
+   "14",
+   "마이클 잭슨",
+   "“You go left, you go right, kick… That was straight from ‘Thriller,’ though.” — 웨스트햄 유나이티드와 ‘I'm Forever Blowing Bubbles’ 농담도 나온다."
+  ],
+  [
+   "15",
+   "말하는 시계(시보)",
+   "“The time sponsored by Accurist will be 4:21 and 40 seconds.” — 제니퍼가 스피커폰을 켜자 시보가 흘러나온다."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "title": "자동응답기 · 감원 없음 선언",
+   "tab": "① 자동응답기",
+   "sents": [
+    [
+     "데이비드",
+     "What do you want to know? Um… See that? A clock, calculator in one. So… That's free. Thank you. Oh, here we go.",
+     "왓 두 유 원트 투 노우? 엄… 시 댓? 어 클록, [강]캘큘레이터 인 원. 소우… 댓츠 f프리. 쌩크 유. 오우, 히어 위 고우.",
+     "뭘 알고 싶어요? 음…. 저거 보여요? 시계랑 계산기가 하나로. 그러니까… 공짜예요. 고마워요. 아, 시작이다."
+    ],
+    [
+     "데이비드",
+     "[ANSWER MACHINE BEEPS] Three.",
+     "쓰리.",
+     "[자동응답기 삐 소리] 셋."
+    ],
+    [
+     "메시지",
+     "Hello, David, it's Paul Shepherd here. Can you give us a call, mate? Cheers.",
+     "헬[강]로우, [강]데이v이드, 잇츠 포-얼 [강]셰퍼드 히어. 캔 유 기v 어스 어 콜, 메이트? 치어즈.",
+     "안녕하세요, 데이비드, 폴 셰퍼드입니다. 전화 좀 주세요, 친구. 고마워요."
+    ],
+    [
+     "데이비드",
+     "No!",
+     "노우!",
+     "안 돼!"
+    ],
+    [
+     "메시지",
+     "Dave, it's Julian. Can you give us a ring, please?",
+     "데이v, 잇츠 [강]줄리언. 캔 유 기v 어스 어 링, 플리-즈?",
+     "데이브, 줄리언이야. 전화 좀 해 줘."
+    ],
+    [
+     "데이비드",
+     "Go away!",
+     "고우 어[강]웨이!",
+     "저리 가!"
+    ],
+    [
+     "데이비드",
+     "[ANSWER MACHINE BEEPS] Good bloke. Good laugh.",
+     "굿 블로우크. 굿 라f.",
+     "[자동응답기 삐 소리] 좋은 친구야. 웃기는 놈이고."
+    ],
+    [
+     "메시지",
+     "David, it's Paul again, I think…",
+     "[강]데이v이드, 잇츠 포-얼 어[강]겐, 아이 씽크…",
+     "데이비드, 나 폴인데, 내 생각엔…"
+    ],
+    [
+     "데이비드",
+     "Leave me alone!",
+     "리-v 미 어[강]로운!",
+     "나 좀 내버려 둬!"
+    ],
+    [
+     "메시지",
+     "[MESSAGE CONTINUES, INDISTINCT]",
+     "",
+     "[메시지 계속, 알아들을 수 없음]"
+    ],
+    [
+     "데이비드",
+     "It's fine. It is fine, that one. That's okay. It doesn't matter. Take that there… That's the old office. So… Let's get you started. Ohh.",
+     "잇츠 f파인. 잇 이즈 f파인, 댓 원. 댓츠 오우[강]케이. 잇 [강]더즌트 [강]매터. 테이크 댓 데어… 댓츠 더 오울드 [강]오f피스. 소우… 렛츠 겟 유 [강]스타-티드. 오우.",
+     "괜찮아. 그거 괜찮아. 그래, 괜찮아. 상관없어. 저걸 가져가… 저건 옛날 사무실이야. 그래서… 시작해 볼까. 오."
+    ],
+    [
+     "데이비드",
+     "No one is going to lose their jobs. Yes, Head Office are talking of downsizing, but they've said clearly that the most efficient branch will incorporate the other one. We are the most efficient branch. Cogito, ergo sum, we'll be fine.",
+     "노우 원 이즈 [강]고잉 투 루-즈 데어 잡즈. 예스, 헤드 [강]오f피스 아 [강]토-킹 어v [강]다운사이징, 벗 데이v 세드 [강]클리어리 댓 더 모우스트 이[강]f피션트 브랜치 윌 인[강]코-퍼레이트 더 [강]아더 원. 위 아 더 모우스트 이[강]f피션트 브랜치. [강]코기토우, [강]어-고우 섬, 윌 비 f파인.",
+     "아무도 일자리를 잃지 않을 겁니다. 네, 본사에서 감원 얘기가 나오고 있지만, 가장 효율적인 지점이 다른 지점을 흡수한다고 분명히 밝혔어요. 우리가 가장 효율적인 지점입니다. 코기토 에르고 숨, 우린 괜찮을 겁니다."
+    ],
+    [
+     "데이비드",
+     "Why should they be worried, yeah? They trust me implicitly I've said there's not going to be any redundancies, so that becomes gospel. Unconditional trust. It's nice. Mutual. Likewise. Reciprocated.",
+     "와이 슈드 데이 비 [강]워리드, 예아? 데이 트러스트 미 임[강]f플리시틀리 아이v 세드 데어즈 낫 [강]고잉 투 비 [강]에니 리[강]던던시즈, 소우 댓 비[강]컴즈 [강]가스펄. 언컨[강]디셔널 트러스트. 잇츠 나이스. [강]뮤-추얼. [강]라이크와이즈. 리[강]시f프러케이티드.",
+     "그분들이 왜 걱정해야 해요, 그렇죠? 절 절대적으로 신뢰한단 말이죠. 감원은 없을 거라고 제가 말했으니 그게 복음이 됐어요. 무조건적인 신뢰. 좋은 일이지요. 상호적이고. 마찬가지고. 주고받는 거죠."
+    ],
+    [
+     "데이비드",
+     "My only worry is that the powers that be don't come down here and pop their head round the door with their rule book and go, “Oh, hold on, what's going on here? These people are mucking around.” Right? “Whilst getting the job done, they're having a laugh at work with the Sword of Damocles hanging over them.” Right? “This isn't in the rule book. Who's in charge here?” Guilty! Get a new rule book! All right? It works with the turtle.",
+     "마이 [강]오운리 [강]워리 이즈 댓 더 [강]파우어즈 댓 비 도운트 컴 다운 히어 앤 팝 데어 헤드 라운드 더 [강]도어 위드 데어 룰 북 앤 고우, \"오우, 호울드 온, 왓츠 [강]고잉 온 히어? 디-즈 [강]피-플 아 [강]머킹 어[강]라운드.\" 라이트? \"와일스트 [강]게팅 더 잡 던, 데어 [강]해v잉 어 라f 앳 워-크 위드 더 [강]소-드 어v [강]대머클리-즈 [강]행잉 [강]오v어 뎀.\" 라이트? \"디스 [강]이즌트 인 더 룰 북. 후-즈 인 [강]차-지 히어?\" [강]길티! 겟 어 뉴 룰 북! 올 라이트? 잇 워-크스 위드 더 [강]터-틀.",
+     "제 유일한 걱정은 윗선에서 규칙 책을 들고 내려와 문을 톡톡 두드리며 “잠깐, 여기서 뭐 하는 거야? 이런 사람들이 빈둥거리고 있잖아”라고 하실까 봐요. 그렇죠? “일은 하면서, 머리 위에 다모클레스의 검을 매단 채 웃고 떠드는 거야.” 그렇죠? “이건 규칙 책에 없어. 여기 책임자가 누구야?” 유죄! 새 규칙 책을 가져와! 좋아요? 거북이한테도 통하는 수법이죠."
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "title": "도나 소개 · 사무실의 환대",
+   "tab": "② 도나 소개",
+   "sents": [
+    [
+     "데이비드",
+     "[ALL LAUGH] Okay. Good. Um… Finally, this young lady is Donna.",
+     "오우[강]케이. 굿. 엄… [강]f파이널리, 디스 영 [강]레이디 이즈 [강]도나.",
+     "[모두 웃음] 좋아요. 좋습니다. 음… 마지막으로, 이 젊은 숙녀는 도나입니다."
+    ],
+    [
+     "도나",
+     "Hello.",
+     "헬[강]로우.",
+     "안녕하세요."
+    ],
+    [
+     "모두",
+     "Hello.",
+     "헬[강]로우.",
+     "안녕하세요."
+    ],
+    [
+     "데이비드",
+     "Daughter of my best friends Ron and Elaine. She's lodging with me, so she's my responsibility, and her dad's not only a copper but he's a bloody big bugger, isn't he? So, hands off.",
+     "[강]도-터 어v 마이 베스트 f프렌즈 론 앤 이[강]레인. 쉬즈 [강]로징 위드 미, 소우 쉬즈 마이 리스판서[강]빌리티, 앤 허 [강]대드즈 낫 [강]오운리 어 [강]코퍼 벗 히즈 어 [강]블러디 빅 [강]버거, [강]이즌트 히? 소우, 핸즈 오f.",
+     "제 가장 친한 친구인 론과 일레인의 딸이죠. 저희 집에 묵고 있어서 제 책임이에요. 그리고 애 아빠는 경찰일 뿐 아니라 덩치도 아주 큰 친구거든요, 그렇죠? 그러니 손대지 마세요."
+    ],
+    [
+     "직원",
+     "I've got something she could take down in evidence!",
+     "아이v 갓 [강]섬씽 쉬 쿠드 테이크 다운 인 [강]에v이던스!",
+     "증거로 채록할 게 하나 있겠는데요!"
+    ],
+    [
+     "데이비드",
+     "Oh, don't worry about this lot.",
+     "오우, 도운트 [강]워리 어[강]바웃 디스 랏.",
+     "아, 이 사람들 걱정 마세요."
+    ],
+    [
+     "직원",
+     "Do you want to receive some swollen goods?",
+     "두 유 원트 투 리[강]시-v 섬 스[강]월런 굿즈?",
+     "부풀어 오른 물건 좀 받아 볼래요?"
+    ],
+    [
+     "직원",
+     "[ALL LAUGH] Wouldn't mind escaping up her tunnel!",
+     "[강]우든트 마인드 이[강]스케이핑 업 허 [강]터널!",
+     "[모두 웃음] 저 여자 터널로 빠져나가고 싶네요!"
+    ],
+    [
+     "데이비드",
+     "Get out. Get out. I mean it.",
+     "겟 아웃. 겟 아웃. 아이 민 잇.",
+     "나가. 나가. 진심이야."
+    ],
+    [
+     "데이비드",
+     "[SIGHS] It's a shame. I will not have her tunnel bandied around this office willy-nilly.",
+     "잇츠 어 [강]셰임. 아이 윌 낫 해v 허 [강]터널 [강]밴디드 어[강]라운드 디스 [강]오f피스 [강]윌리닐리.",
+     "[한숨] 아쉽군. 이 사무실에서 제멋대로 ‘터널’ 타령을 하고 다니게 둘 수는 없어."
+    ],
+    [
+     "데이비드",
+     "Right. Okay. Help her to settle in.",
+     "라이트. 오우[강]케이. 헬프 허 투 [강]세틀 인.",
+     "자. 좋아. 자리 잡도록 도와줘."
+    ],
+    [
+     "데이비드",
+     "If you do have any trouble from the men…",
+     "이f 유 두 해v [강]에니 [강]트러블 f프롬 더 멘…",
+     "남자들한테서 무슨 문제가 생기면…"
+    ],
+    [
+     "데이비드",
+     "What does she do, Dawn?",
+     "왓 더즈 쉬 두, 돈?",
+     "어떻게 하라고, 던?"
+    ],
+    [
+     "던",
+     "Kick them in the balls.",
+     "킥 뎀 인 더 볼즈.",
+     "가랑이를 걷어차세요."
+    ],
+    [
+     "데이비드",
+     "Oh! Feminist. Get your bra off. Do you want to go out as well? Sorry. Burn your bra but… Feminists.",
+     "오우! [강]f페미니스트. 겟 유어 브라 오f. 두 유 원트 투 고우 아웃 애즈 웰? [강]소리. 번 유어 브라 벗… [강]f페미니스트스.",
+     "오! 페미니스트네. 브래지어 벗어. 너도 나갈래? 미안. 브래지어를 태우든가… 페미니스트들."
+    ],
+    [
+     "직원",
+     "Good point.",
+     "굿 [강]포인트.",
+     "좋은 지적이네요."
+    ],
+    [
+     "데이비드",
+     "Yeah. Right. Obviously keep a T-shirt on, like Charlie Dimmock.",
+     "예아. 라이트. [강]오v비어슬리 키-프 어 [강]티-셔트 온, 라이크 [강]차-리 [강]디목.",
+     "그래. 맞아. 물론 티셔츠는 입고 있어야지, 찰리 디목처럼."
+    ],
+    [
+     "데이비드",
+     "Okay. Women's libbers. That's it.",
+     "오우[강]케이. [강]위민즈 [강]리버즈. 댓츠 잇.",
+     "좋아. 여성해방론자들이군. 그거야."
+    ],
+    [
+     "데이비드",
+     "[TAPPING] What are you doing? What are you doing? That's ridiculous.",
+     "왓 아 유 [강]두잉? 왓 아 유 [강]두잉? 댓츠 리[강]디큘러스.",
+     "[두드리는 소리] 뭐 하는 거야? 뭐 하는 거야? 말도 안 돼."
+    ],
+    [
+     "던",
+     "[PHONE RINGING] Hello. Wernham Hogg. Yeah, hang on a minute. I'll just put you through.",
+     "헬[강]로우. [강]워넘 [강]호그. 예아, 행 온 어 [강]미닛. 아일 저스트 풋 유 쓰루.",
+     "[전화 벨] 여보세요. 웬햄 호그입니다. 네, 잠깐만요. 바로 연결해 드릴게요."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "title": "정식 소개 · 개러스와 팀의 설전",
+   "tab": "③ 소개",
+   "sents": [
+    [
+     "데이비드",
+     "That is… You won't need to use that. You've met this lot. Um, this is Gareth, who you saw in the meeting. Formal introductions.",
+     "댓 이즈… 유 원트 니-드 투 유-즈 댓. 유v 멧 디스 랏. 엄, 디스 이즈 [강]개러스, 후 유 소 인 더 [강]미-팅. [강]f포-멀 인트러[강]덕션즈.",
+     "저건… 그건 쓸 필요 없어요. 이 사람들은 만나 봤죠. 음, 회의에서 보신 개러스입니다. 정식으로 소개할게요."
+    ],
+    [
+     "개러스",
+     "Hi. Gareth. Welcome.",
+     "하이. [강]개러스. [강]웰컴.",
+     "안녕하세요. 개러스입니다. 환영합니다."
+    ],
+    [
+     "데이비드",
+     "Just a handshake is fine.",
+     "저스트 어 [강]핸드셰이크 이즈 f파인.",
+     "악수만 하면 돼요."
+    ],
+    [
+     "데이비드",
+     "And Ricky.",
+     "앤 [강]리키.",
+     "그리고 리키."
+    ],
+    [
+     "리키",
+     "Hi. Nice to meet you.",
+     "하이. 나이스 투 미-트 유.",
+     "안녕하세요. 만나서 반갑습니다."
+    ],
+    [
+     "리키",
+     "Even longer.",
+     "[강]이v븐 [강]롱거.",
+     "더 길게요."
+    ],
+    [
+     "데이비드",
+     "And Tim.",
+     "앤 [강]팀.",
+     "그리고 팀."
+    ],
+    [
+     "팀",
+     "Hello.",
+     "헬[강]로우.",
+     "안녕하세요."
+    ],
+    [
+     "데이비드",
+     "Good. Okay. Settle her in. Get her started. Show her the phones and everything.",
+     "굿. 오우[강]케이. [강]세틀 허 인. 겟 허 [강]스타-티드. 쇼우 허 더 f포운즈 앤 [강]에v리씽.",
+     "좋아. 자리 잡아 줘. 일 시작하게 해 주고. 전화기랑 이런저런 것도 가르쳐 주고."
+    ],
+    [
+     "데이비드",
+     "But first, me think the lady dost need a chair. To sit down on.",
+     "벗 f퍼-스트, 미 씽크 더 [강]레이디 더스트 니-드 어 체어. 투 싯 다운 온.",
+     "하지만 먼저, 이 lady께는 의자가 필요하겠군. 앉을 자리가."
+    ],
+    [
+     "개러스",
+     "Maybe she should sit down here then I could teach her the ropes, seeing that's my responsibility as team leader.",
+     "[강]메이비 쉬 슈드 싯 다운 히어 덴 아이 쿠드 티치 허 더 로우프스, [강]시-잉 댓츠 마이 리스판서[강]빌리티 애즈 팀 [강]리-더.",
+     "어쩌면 여기 앉으면 제가 일을 가르쳐 드릴 수 있을 것 같아요. 팀 리더로서 그게 제 책임이니까요."
+    ],
+    [
+     "개러스",
+     "David? I'm just saying, maybe…",
+     "[강]데이v이드? 아임 저스트 [강]세잉, [강]메이비…",
+     "데이비드? 그냥 하는 말이에요, 아마…"
+    ],
+    [
+     "데이비드",
+     "When people say, “Oh, would you rather be thought of as a funny man or a great boss?” My answer's always the same. To me, they're not mutually exclusive. There's a weight of intellect behind my comedy. Yeah? If you were to ask me to name three geniuses, I probably wouldn't say, um, Einstein, Newton… You know. I'd go Milligan, Cleese, Everett. Sessions.",
+     "웬 [강]피-플 세이, \"오우, 우드 유 [강]라-더 비 쏫 어v 애즈 어 [강]f퍼니 맨 오어 어 그레이트 보스?\" 마이 [강]앤서즈 [강]올웨이즈 더 세임. 투 미, 데어 낫 [강]뮤-추얼리 익[강]스클루-시v. 데어즈 어 웨이트 어v [강]인텔렉트 비[강]하인드 마이 [강]코미디. 예아? 이f 유 워 투 아-스크 미 투 네임 쓰리 [강]지-니어시즈, 아이 [강]프로버블리 [강]우든트 세이, 엄, [강]아인슈타인, [강]뉴-턴… 유 노우. 아이드 고우 [강]밀리건, 클리-즈, [강]에v버렛. [강]세션즈.",
+     "사람들이 묻곤 해요. “재미있는 사람으로 보이고 싶어요, 아니면 훌륭한 상사로 보이고 싶어요?” 제 대답은 늘 같습니다. 저에게 둘은 배타적이지 않아요. 제 코미디 뒤에는 지성의 무게가 있거든요. 그렇죠? 저에게 천재 세 명을 꼽으라고 하면, 어, 아인슈타인, 뉴턴은 아마 안 댈 거예요. 밀리건, 클리즈, 에버렛. 세션스."
+    ],
+    [
+     "팀",
+     "[TIM LAUGHS] Gareth, have you got a license to carry that?",
+     "[강]개러스, 해v 유 갓 어 [강]라이선스 투 [강]캐리 댓?",
+     "[팀 웃음] 개러스, 그거 가지고 다닐 면허증 있어요?"
+    ],
+    [
+     "개러스",
+     "[CHUCKLES SARCASTICALLY] Portable phone. All right?",
+     "[강]포-터블 f포운. 올 라이트?",
+     "[빈정대며 웃음] 휴대용 전화기입니다. 알겠어요?"
+    ],
+    [
+     "개러스",
+     "Can you swap places with Donna, please?",
+     "캔 유 스왑 [강]플레이시즈 위드 [강]도나, 플리-즈?",
+     "도나 씨랑 자리 좀 바꿔 줘요."
+    ],
+    [
+     "팀",
+     "No… I'm not moving.",
+     "노우… 아임 낫 [강]무-v잉.",
+     "싫어… 안 옮겨."
+    ],
+    [
+     "개러스",
+     "Do as you're told.",
+     "두 애즈 유어 토울드.",
+     "시키는 대로 해."
+    ],
+    [
+     "팀",
+     "Why, what are you going to do, phone me?",
+     "와이, 왓 아 유 [강]고잉 투 두, f포운 미?",
+     "왜, 뭐 하려고, 전화라도 걸어?"
+    ],
+    [
+     "개러스",
+     "I am team leader.",
+     "아이 앰 팀 [강]리-더.",
+     "나는 팀 리더야."
+    ],
+    [
+     "팀",
+     "I don't give a monkey's.",
+     "아이 도운트 기v 어 [강]멍키즈.",
+     "내가 아무래도 상관없어."
+    ],
+    [
+     "개러스",
+     "You're so immature.",
+     "유어 소우 이머[강]튜어.",
+     "넌 정말 유치해."
+    ],
+    [
+     "개러스",
+     "Gareth, if there's one thing that I am not, it is immature.",
+     "[강]개러스, 이f 데어즈 원 씽 댓 아이 앰 낫, 잇 이즈 이머[강]튜어.",
+     "개러스, 내가 아닌 단 한 가지가 있다면, 그건 유치함이야."
+    ],
+    [
+     "팀",
+     "You're an immature little tosser.",
+     "유어 언 이머[강]튜어 [강]리틀 [강]토서.",
+     "넌 유치한 까불이야."
+    ],
+    [
+     "개러스",
+     "[MOBILE RINGS] Gareth Keenan. Cock.",
+     "[강]개러스 [강]키넌. 콕.",
+     "[휴대폰 벨] 개러스 키넌. 병신."
+    ],
+    [
+     "개러스",
+     "So… David, I was just saying to Tim… Looks like a… Doesn't it? Gun holster. It's just my portable telephone. I was just saying to Tim maybe…",
+     "소우… [강]데이v이드, 아이 워즈 저스트 [강]세잉 투 [강]팀… 룩스 라이크 어… [강]더즌트 잇? 건 [강]호울스터. 잇츠 저스트 마이 [강]포-터블 [강]텔레f포운. 아이 워즈 저스트 [강]세잉 투 [강]팀 [강]메이비…",
+     "그래서… 데이비드, 제가 팀한테 말하던 중이었어요… 뭐 같지 않아요? 권총 홀스터요. 그냥 제 휴대용 전화기예요. 제가 팀한테 말하기를 어쩌면…"
+    ],
+    [
+     "개러스",
+     "Sorry, I just thought of something. [IMITATING CLINT EASTWOOD] I know what you're thinking, did I make five or six calls? The question is, do you feel lucky, punk? Well, do ya?",
+     "[강]소리, 아이 저스트 쏫 어v [강]섬씽. 아이 노우 왓 유어 [강]씽킹, 디드 아이 메이크 f파이v 오어 식스 콜즈? 더 [강]퀘스천 이즈, 두 유 f필 [강]러키, 펑크트? 웰, 두 야?",
+     "죄송합니다, 갑자기 생각났어요. [클린트 이스트우드 흉내로] 무슨 생각을 하는지 알아, 내가 다섯 통을 걸었을까, 여섯 통을 걸었을까? 문제는 이거야, 운이 좋다고 느껴지나, 펑크? 응?"
+    ],
+    [
+     "데이비드",
+     "Clint Eastwood.",
+     "클린트 [강]이-스트우드.",
+     "클린트 이스트우드."
+    ],
+    [
+     "개러스",
+     "Spot on.",
+     "스팟 온.",
+     "정확해요."
+    ],
+    [
+     "데이비드",
+     "Let's let them get on with it. Okay.",
+     "렛츠 렛 뎀 겟 온 위드 잇. 오우[강]케이.",
+     "얘네들끼리 하게 둡시다. 좋아."
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "title": "이메일 교육 · 합성 사진 발견",
+   "tab": "④ 합성 사진",
+   "sents": [
+    [
+     "데이비드",
+     "We're all online here. Hooked up to the world wide web. Internet. No shopping. All right? Um, everyone's got email. Have you used email before?",
+     "위어 올 [강]온라인 히어. 훅트 업 투 더 월드 와이드 웹. [강]인터넷. 노우 [강]쇼핑. 올 라이트? 엄, [강]에v리원즈 갓 [강]이-메일. 해v 유 유-즈드 [강]이-메일 비[강]f포?",
+     "우리 모두 여기 온라인에 연결돼 있습니다. 월드 와이드 웹에 연결된 거죠. 인터넷. 쇼핑은 안 됩니다, 알겠어요? 음, 다들 이메일이 있어요. 이메일 써 본 적 있어요?"
+    ],
+    [
+     "도나",
+     "Yeah.",
+     "예아.",
+     "네."
+    ],
+    [
+     "데이비드",
+     "Yeah. It's easy, isn't it?",
+     "예아. 잇츠 [강]이-지, [강]이즌트 잇?",
+     "그래요. 쉽죠, 그렇죠?"
+    ],
+    [
+     "데이비드",
+     "I'll just show her on here.",
+     "아일 저스트 쇼우 허 온 히어.",
+     "여기서 보여 줄게요."
+    ],
+    [
+     "도나",
+     "Yeah.",
+     "예아.",
+     "네."
+    ],
+    [
+     "데이비드",
+     "Oh, you got a new one. See where it says “new mail”? Just go to that. Just click on that.",
+     "오우, 유 갓 어 뉴 원. 시 웨어 잇 세즈 \"뉴 메일\"? 저스트 고우 투 댓. 저스트 클릭 온 댓.",
+     "아, 새 게 왔네요. ‘새 메일’이라고 써 있는 곳 보여요? 거기로 가서. 그냥 클릭하면 돼요."
+    ],
+    [
+     "데이비드",
+     "[GASPS] No. No, it's not… Yeah. It's not funny because Donna should not have to see me as a woman with two men doing that all over me.",
+     "노우. 노우, 잇츠 낫… 예아. 잇츠 낫 [강]f퍼니 비[강]코즈 [강]도나 슈드 낫 해v 투 시 미 애즈 어 [강]우먼 위드 투 멘 [강]두잉 댓 올 [강]오v어 미.",
+     "[숨 들이쉼] 아니. 아니, 이건… 그래. 이건 웃긴 게 아니야. 도나가 보기에는 두 남자가 내 위에다 그걸 하는 여자로 보일 테니까."
+    ],
+    [
+     "직원",
+     "You've got nice boobs.",
+     "유v 갓 나이스 부-브즈.",
+     "가슴 예쁘시네요."
+    ],
+    [
+     "데이비드",
+     "No. It's just not, it's just my head. They've put it on there to…",
+     "노우. 잇츠 저스트 낫, 잇츠 저스트 마이 헤드. 데이v 풋 잇 온 데어 투…",
+     "아니. 그냥, 그냥 내 머리일 뿐이야. 누가 거기에 얹어 놓은 거야…"
+    ],
+    [
+     "데이비드",
+     "Who else has seen this filth? You know what I'm talking about. Who else has seen this filth?",
+     "후 엘스 해즈 신 디스 f필쓰? 유 노우 왓 아임 [강]토-킹 어[강]바웃. 후 엘스 해즈 신 디스 f필쓰?",
+     "누가 또 이 음란물 봤어? 무슨 얘기인지 알 거야. 누가 또 이 음란물 봤어?"
+    ],
+    [
+     "데이비드",
+     "You haven't even got email, Joan.",
+     "유 [강]해v언트 [강]이v븐 갓 [강]이-메일, 조운.",
+     "조앤, 당신은 이메일도 없잖아."
+    ],
+    [
+     "조앤",
+     "Someone printed it out for me.",
+     "[강]섬원 [강]프린티드 잇 아웃 f포 미.",
+     "누가 나 대신 뽑아 줬어."
+    ],
+    [
+     "데이비드",
+     "Who printed this out for Joan?",
+     "후 [강]프린티드 디스 아웃 f포 조운?",
+     "누가 조앤한테 이걸 뽑아 줬지?"
+    ],
+    [
+     "데이비드",
+     "Wow. I'm angry. And not because I'm in it, but because it degrades women, which I hate. And the culprit, whoever he is, is in this room.",
+     "와우. 아임 [강]앵그리. 앤 낫 비[강]코즈 아임 인 잇, 벗 비[강]코즈 잇 디[강]그레이즈 [강]위민, 위치 아이 헤이트. 앤 더 [강]컬f프릿, 후-[강]에v어 히 이즈, 이즈 인 디스 룸.",
+     "와. 화난다. 내가 거기 있다는 게 아니고, 여성을 비하하기 때문이야. 그게 너무 싫어. 그리고 그 범인은, 누가 됐든, 이 방에 있어."
+    ],
+    [
+     "데이비드",
+     "Or she. It could be a woman.",
+     "오어 쉬. 잇 쿠드 비 어 [강]우먼.",
+     "아니면 여자일 수도. 여자일 수도 있어."
+    ],
+    [
+     "데이비드",
+     "Women are as filthy as men.",
+     "[강]위민 아 애즈 [강]f필씨 애즈 멘.",
+     "여자들도 남자만큼 음란해."
+    ],
+    [
+     "데이비드",
+     "Naming no names. I don't know any.",
+     "[강]네이밍 노우 네임즈. 아이 도운트 노우 [강]에니.",
+     "이름은 안 대겠어. 아는 사람도 없고."
+    ],
+    [
+     "데이비드",
+     "But women are dirty.",
+     "벗 [강]위민 아 [강]더-티.",
+     "하지만 여자들은 더러워."
+    ],
+    [
+     "데이비드",
+     "Good friend of mine and a bloody good rep, Chris Finch, IQ of 142, one of the cleverest blokes I know.",
+     "굿 f프렌드 어v 마인 앤 어 [강]블러디 굿 렙, 크리스 f핀치, 아이[강]큐- 어v 원 [강]헌드러드 앤 f포-티투-, 원 어v 더 [강]클레v버레스트 블로우크스 아이 노우.",
+     "제 좋은 친구이자 아주 훌륭한 영업사원인 크리스 핀치는 IQ가 142예요, 제가 아는 가장 똑똑한 친구 중 하나죠."
+    ],
+    [
+     "팀",
+     "Certainly the cleverest bloke you know, isn't he?",
+     "[강]서튼리 더 [강]클레v버레스트 블로우크 유 노우, [강]이즌트 히?",
+     "당신이 아는 가장 똑똑한 친구겠네요, 그렇죠?"
+    ],
+    [
+     "데이비드",
+     "Chris Finch, yeah.",
+     "크리스 f핀치, 예아.",
+     "크리스 핀치, 그래."
+    ],
+    [
+     "데이비드",
+     "He was in an argument once and he went, “How can I hate women? My mum's one.”",
+     "히 워즈 인 언 [강]아규먼트 원스 앤 히 웬트, \"하우 캔 아이 헤이트 [강]위민? 마이 멈즈 원.\"",
+     "걔가 언젠가 누군가랑 말싸움을 하다가 이랬어요. “내가 어떻게 여자를 미워하겠어? 우리 엄마도 여잔데.”"
+    ],
+    [
+     "데이비드",
+     "Yeah? There's a lot of truth in that.",
+     "예아? 데어즈 어 랏 어v 트루-쓰 인 댓.",
+     "그래요? 일리 있는 말이에요."
+    ],
+    [
+     "데이비드",
+     "And that's why when I see rubbish, all right? I'm not annoyed 'cause I'm in it or I'm a prude. It offends women.",
+     "앤 댓츠 와이 웬 아이 시 [강]러비시, 올 라이트? 아임 낫 어[강]노이드 '코즈 아임 인 잇 오어 아임 어 프루-드. 잇 어[강]f펜즈 [강]위민.",
+     "그래서 제가 이런 쓰레기를 볼 때, 알겠어요? 제가 거기 나와서 화난 게 아니고 꼬질꼬질해서 그러는 것도 아니에요. 여성들을 모욕하잖아요."
+    ],
+    [
+     "데이비드",
+     "And our mums.",
+     "앤 아워 멈즈.",
+     "우리 엄마들도요."
+    ],
+    [
+     "데이비드",
+     "In a way. It's sexist, and I hate that.",
+     "인 어 웨이. 잇츠 [강]섹시스트, 앤 아이 헤이트 댓.",
+     "어떻게 보면요. 성차별이에요, 난 그게 싫어요."
+    ],
+    [
+     "던",
+     "So do I.",
+     "소우 두 아이.",
+     "저도요."
+    ],
+    [
+     "데이비드",
+     "Yeah, but I've said it, haven't I? We've both said it. We've had meetings where we've both said it.",
+     "예아, 벗 아이v 세드 잇, [강]해v언트 아이? 위v 보우쓰 세드 잇. 위v 해드 [강]미-팅즈 웨어 위v 보우쓰 세드 잇.",
+     "그래, 하지만 내가 말했잖아, 그렇죠? 우리 둘 다 말했어. 우리 둘 다 말한 회의도 있었다고."
+    ],
+    [
+     "던",
+     "Yeah, but I really hate it.",
+     "예아, 벗 아이 [강]리얼리 헤이트 잇.",
+     "네, 하지만 전 정말 싫어요."
+    ],
+    [
+     "데이비드",
+     "I've always… The point is this, yeah? We've got access to the internet, yeah? But it is not censored. Is that a good or a bad thing?",
+     "아이v [강]올웨이즈… 더 [강]포인트 이즈 디스, 예아? 위v 갓 [강]액세스 투 더 [강]인터넷, 예아? 벗 잇 이즈 낫 [강]센서드. 이즈 댓 어 굿 오어 어 배드 씽?",
+     "나는 늘… 요점은 이거야. 우리 인터넷에 접속할 수 있죠? 그런데 검열이 안 돼요. 그게 좋은 일이에요, 나쁜 일이에요?"
+    ],
+    [
+     "던",
+     "Bad.",
+     "배드.",
+     "나쁜 거죠."
+    ],
+    [
+     "데이비드",
+     "Well, it's not for us to say.",
+     "웰, 잇츠 낫 f포 어스 투 세이.",
+     "뭐, 우리가 정할 일은 아니지."
+    ],
+    [
+     "데이비드",
+     "All I know is I can type in “sex…fetish.” Yeah? It takes a little while. 2,230 matches. Yeah? Just click on one at random.",
+     "올 아이 노우 이즈 아이 캔 타입 인 \"[강]섹스… [강]f페티시.\" 예아? 잇 테익스 어 [강]리틀 와일. [강]투- [강]싸우즌드 [강]투- [강]헌드러드 앤 [강]써-티 [강]매치즈. 예아? 저스트 클릭 온 원 앳 [강]랜덤.",
+     "내가 아는 건, ‘sex… fetish’라고 칠 수 있다는 거야. 그렇죠? 좀 걸리긴 해. 2,230개가 나와요. 그렇죠? 아무거나 하나 눌러 봐."
+    ],
+    [
+     "데이비드",
+     "Oh… “Dutch girls must be punished for having big boobs.” Now, you do not punish someone, Dutch or otherwise, for having big boobs.",
+     "오우… \"더치 걸즈 머스트 비 [강]퍼니쉬트 f포 [강]해v잉 빅 부-브즈.\" 나우, 유 두 낫 [강]퍼니쉬 [강]섬원, 더치 오어 [강]아더와이즈, f포 [강]해v잉 빅 부-브즈.",
+     "오… “네덜란드 여자들은 큰 가슴을 가졌다는 이유로 벌을 받아야 한다.” 네덜란드든 어디든, 큰 가슴을 가졌다고 벌을 주는 건 아니에요."
+    ],
+    [
+     "데이비드",
+     "If anything, they should be rewarded. They should be equal. Women are equal. I've always said that, so…",
+     "이f [강]에니씽, 데이 슈드 비 리[강]워-디드. 데이 슈드 비 [강]이-쿼얼. [강]위민 아 [강]이-쿼얼. 아이v [강]올웨이즈 세드 댓, 소우…",
+     "굳이 말하면 상을 줘야죠. 동등해야 해요. 여성은 동등합니다. 전 늘 그렇게 말했어요, 그러니까…"
+    ],
+    [
+     "도나",
+     "Do you want to play with my hair? Huh? Do you want to play with my hair.",
+     "두 유 원트 투 플레이 위드 마이 헤어? 허? 두 유 원트 투 플레이 위드 마이 헤어.",
+     "머리 만져 볼래요? 어? 내 머리 만져 볼래요?"
+    ],
+    [
+     "데이비드",
+     "Play with your hair? All right, then.",
+     "플레이 위드 유어 헤어? 올 라이트, 덴.",
+     "머리를 만져? 좋아, 뭐."
+    ],
+    [
+     "팀",
+     "I've got kind of hot hands. Sorry.",
+     "아이v 갓 카인드 어v [강]핫 핸즈. [강]소리.",
+     "손이 좀 뜨거워서요. 미안해요."
+    ],
+    [
+     "도나",
+     "That's all right. Just don't touch my head.",
+     "댓츠 올 라이트. 저스트 도운트 터치 마이 헤드.",
+     "괜찮아요. 그냥 제 머리는 만지지 마세요."
+    ]
+   ]
+  },
+  {
+   "part": 5,
+   "title": "도나 경계령 · 개러스의 조사 임무",
+   "tab": "⑤ 조사 임무",
+   "sents": [
+    [
+     "데이비드",
+     "All it is… Well… Donna.",
+     "올 잇 이즈… 웰… [강]도나.",
+     "그냥… 뭐… 도나."
+    ],
+    [
+     "데이비드",
+     "Yeah? My responsibility.",
+     "예아? 마이 리스판서[강]빌리티.",
+     "그래? 내 책임이야."
+    ],
+    [
+     "데이비드",
+     "Away from home. I know boys will be boys.",
+     "어[강]웨이 f프롬 호움. 아이 노우 보이즈 윌 비 보이즈.",
+     "집을 떠나 왔으니. 남자애들이란 법 없이 그러는 거 알지."
+    ],
+    [
+     "데이비드",
+     "Word from the top is… Hands off.",
+     "워-드 f프롬 더 [강]탑 이즈… 핸즈 오f.",
+     "윗선의 지시는… 손대지 마라."
+    ],
+    [
+     "팀",
+     "Yeah.",
+     "예아.",
+     "네."
+    ],
+    [
+     "데이비드",
+     "Out of bounds.",
+     "아웃 어v 바운즈.",
+     "출입 금지 구역이야."
+    ],
+    [
+     "팀",
+     "Yeah.",
+     "예아.",
+     "네."
+    ],
+    [
+     "데이비드",
+     "Look, but don't touch.",
+     "룩, 벗 도운트 터치.",
+     "보기는 하되, 만지지 마."
+    ],
+    [
+     "팀",
+     "What do you mean by look?",
+     "왓 두 유 민 바이 룩?",
+     "보라는 건 무슨 뜻이에요?"
+    ],
+    [
+     "데이비드",
+     "Talk to her, be friendly, don't get any ideas.",
+     "토-크 투 허, 비 [강]f프렌들리, 도운트 겟 [강]에니 아이[강]디어즈.",
+     "얘기하고 친절하게 대하되, 엉뚱한 생각은 하지 마."
+    ],
+    [
+     "팀",
+     "Yeah. Good.",
+     "예아. 굿.",
+     "네. 좋아요."
+    ],
+    [
+     "팀",
+     "Fine.",
+     "f파인.",
+     "알겠어요."
+    ],
+    [
+     "팀",
+     "What if she's up for it?",
+     "왓 이f 쉬즈 업 f포 잇?",
+     "본인이 적극적이면요?"
+    ],
+    [
+     "데이비드",
+     "You want to get some of this sorted out, mate.",
+     "유 원트 투 겟 섬 어v 디스 [강]소-티드 아웃, 메이트.",
+     "이 일 좀 정리해야겠어, 친구."
+    ],
+    [
+     "팀",
+     "What can we play now?",
+     "왓 캔 위 플레이 나우?",
+     "이제 뭐 하고 놀지?"
+    ],
+    [
+     "데이비드",
+     "I don't know. Ask around. Find out who did the picture, yes, discreetly. Undercover. Well, don't go steaming in, accusing people. Mmm-hmm. Okay?",
+     "아이 도운트 노우. 아-스크 어[강]라운드. f파인드 아웃 후 디드 더 [강]픽처, 예스, 디[강]스크리-틀리. [강]언더커v버. 웰, 도운트 고우 [강]스티-밍 인, 어[강]큐-징 [강]피-플. 음-흠. 오우[강]케이?",
+     "몰라. 주변에 물어봐. 누가 그 사진을 만들었는지 찾아내, 알겠어? 눈치채지 못하게. 잠복으로. 그냥 들이닥쳐서 사람들 의심하지 말고. 음-흠. 알겠어?"
+    ],
+    [
+     "개러스",
+     "No, I'm trained in this. When I was in the army.",
+     "노우, 아임 [강]트레인드 인 디스. 웬 아이 워즈 인 더 [강]아-미.",
+     "아니요, 저 이 일 훈련받았어요. 군대 있을 때요."
+    ],
+    [
+     "데이비드",
+     "Territorial.",
+     "테리[강]토-리얼.",
+     "향토군이었지."
+    ],
+    [
+     "개러스",
+     "Territorial Army. Yeah, whatever. Okay?",
+     "테리[강]토-리얼 [강]아-미. 예아, 왓[강]에v버. 오우[강]케이?",
+     "향토군. 그래, 뭐 어때. 알겠어요?"
+    ],
+    [
+     "개러스",
+     "Okay. I will need some stuff.",
+     "오우[강]케이. 아이 윌 니-드 섬 스터f.",
+     "좋아요. 물건이 좀 필요해요."
+    ],
+    [
+     "데이비드",
+     "Like what?",
+     "라이크 왓?",
+     "뭐 같은 거?"
+    ],
+    [
+     "개러스",
+     "An office.",
+     "언 [강]오f피스.",
+     "사무실이요."
+    ],
+    [
+     "데이비드",
+     "Well, use the meeting room for now.",
+     "웰, 유-즈 더 [강]미-팅 룸 f포 나우.",
+     "뭐, 우선 회의실 써."
+    ],
+    [
+     "개러스",
+     "Right. I can say it's my office, can I?",
+     "라이트. 아이 캔 세이 잇츠 마이 [강]오f피스, 캔 아이?",
+     "좋아요. 제 사무실이라고 말해도 돼요?"
+    ],
+    [
+     "데이비드",
+     "What?",
+     "왓?",
+     "뭐?"
+    ],
+    [
+     "개러스",
+     "I can say to people, “Come into my office”?",
+     "아이 캔 세이 투 [강]피-플, \"컴 [강]인투 마이 [강]오f피스\"?",
+     "사람들한테 “제 사무실로 들어와요”라고 해도 되냐고요?"
+    ],
+    [
+     "데이비드",
+     "Well, while you're doing this, yeah.",
+     "웰, 와일 유어 [강]두잉 디스, 예아.",
+     "뭐, 이 일 하는 동안은, 그래."
+    ],
+    [
+     "개러스",
+     "Right. I'll make a sign.",
+     "라이트. 아일 메이크 어 사인.",
+     "좋아요. 표지판을 만들게요."
+    ],
+    [
+     "데이비드",
+     "You don't need to make a sign.",
+     "유 도운트 니-드 투 메이크 어 사인.",
+     "표지판 만들 필요 없어."
+    ],
+    [
+     "데이비드",
+     "And if I need the meeting room for a meeting, it's the meeting room again, so…",
+     "앤 이f 아이 니-드 더 [강]미-팅 룸 f포 어 [강]미-팅, 잇츠 더 [강]미-팅 룸 어[강]겐, 소우…",
+     "그리고 내가 회의하느라 회의실이 필요하면, 다시 회의실이 되는 거니까…"
+    ],
+    [
+     "개러스",
+     "Right. I'll take the sign down.",
+     "라이트. 아일 테이크 더 사인 다운.",
+     "알겠어요. 표지판 치울게요."
+    ],
+    [
+     "데이비드",
+     "Don't need to make a sign. [CELL PHONE RINGS] Don't make a sign.",
+     "도운트 니-드 투 메이크 어 사인. 도운트 메이크 어 사인.",
+     "표지판 만들 필요 없어. [휴대폰 벨] 표지판 만들지 마."
+    ],
+    [
+     "개러스",
+     "Gareth Keenan.",
+     "[강]개러스 [강]키넌.",
+     "개러스 키넌."
+    ],
+    [
+     "팀",
+     "So… Who was that?",
+     "소우… 후 워즈 댓?",
+     "그래서… 방금 누구였어요?"
+    ],
+    [
+     "개러스",
+     "No one.",
+     "노우 원.",
+     "아무도 아니에요."
+    ],
+    [
+     "개러스",
+     "No, I'm sorry, you've got the wrong number. Bye. That's that, okay?",
+     "노우, 아임 [강]소리, 유v 갓 더 롱 [강]넘버. 바이. 댓츠 댓, 오우[강]케이?",
+     "아니요, 죄송합니다, 전화 잘못 걸으셨네요. 안녕히 계세요. 그게 다예요, 알겠어요?"
+    ]
+   ]
+  },
+  {
+   "part": 6,
+   "title": "마이클 잭슨과 문워크 · 키스 심문",
+   "tab": "⑥ 심문",
+   "sents": [
+    [
+     "데이비드",
+     "You go left, you go right, kick. It's ding, ding, da! Yeah, but I never said that was… No, that was straight from “Thriller,” though. He goes… ♪ Eeh hee! Ah! Chamone! ♪ It's that.",
+     "유 고우 레f트, 유 고우 라이트, 킥. 잇츠 딩, 딩, 다! 예아, 벗 아이 [강]네v어 세드 댓 워즈… 노우, 댓 워즈 스트레이트 f프롬 \"[강]스릴러,\" 도우. 히 고우즈… ♪ 이- 히-! 아! 셔[강]몬! ♪ 잇츠 댓.",
+     "왼쪽으로 가고, 오른쪽으로 가고, 차고. 딩, 딩, 다! 그래, 하지만 난 그렇게 말한 적 없어… 아니, 그건 그냥 《스릴러》에서 가져온 거야. 이렇게… [마이클 잭슨 흉내로] 히히! 아! 샤몬! 그거야."
+    ],
+    [
+     "던",
+     "Afternoon, Mr. Jackson. I know you're an international superstar but have you sent that fax yet?",
+     "애f터[강]눈, [강]미스터. [강]잭슨. 아이 노우 유어 언 인터[강]내셔널 [강]수-퍼스타- 벗 해v 유 센트 댓 f팩스 옛?",
+     "안녕하세요, 잭슨 씨. 국제적인 슈퍼스타이신 건 알지만, 그 팩스는 보내셨어요?"
+    ],
+    [
+     "데이비드",
+     "Have you heard, um… Have you heard, uh… Michael Jackson's new song he's doing? He's teamed up with West Ham football team, apparently. Doing “I'm Forever Blowing Bubbles”!",
+     "해v 유 허-드, 엄… 해v 유 허-드, 어… [강]마이클 [강]잭슨즈 뉴 [강]송 히즈 [강]두잉? 히즈 티-믿 업 위드 웨스트 햄 [강]f풋볼 팀, 어[강]패런틀리. [강]두잉 \"아임 f포[강]에v버 [강]블로우잉 [강]버블즈\"!",
+     "들어 봤어요, 음… 들어 봤어요, 어… 마이클 잭슨 새 노래? 웨스트햄 축구팀이랑 같이 한다더라고요. “I'm Forever Blowing Bubbles”를 부른대요!"
+    ],
+    [
+     "데이비드",
+     "The chimp.",
+     "더 침프.",
+     "침팬지도."
+    ],
+    [
+     "던",
+     "She doesn't know about football Tell her later.",
+     "쉬 [강]더즌트 노우 어[강]바웃 [강]f풋볼 텔 허 [강]레이-터.",
+     "축구는 잘 모르시니 나중에 알려 줘요."
+    ],
+    [
+     "데이비드",
+     "Have you heard George Michael's latest release?",
+     "해v 유 허-드 조-지 [강]마이클즈 [강]레이티스트 리[강]리-스?",
+     "조지 마이클 신곡 들어 봤어요?"
+    ],
+    [
+     "데이비드",
+     "No. George Michael's latest song. It's his release…",
+     "노우. 조-지 [강]마이클즈 [강]레이티스트 [강]송. 잇츠 히즈 리[강]리-스…",
+     "아니. 조지 마이클 신곡. 새로 낸 거…"
+    ],
+    [
+     "팀",
+     "Is it about blowjobs?",
+     "이즈 잇 어[강]바웃 [강]블로우잡즈?",
+     "블로우잡 얘기예요?"
+    ],
+    [
+     "팀",
+     "Yeah, the thing in the toilet, it was a hand job.",
+     "예아, 더 씽 인 더 [강]토일럿, 잇 워즈 어 핸드 잡.",
+     "그래, 화장실에서 한 건 핸드잡이었어."
+    ],
+    [
+     "데이비드",
+     "Right",
+     "라이트",
+     "그래."
+    ],
+    [
+     "도나",
+     "Is it “Wank Me Off Before You Go Go?” [ALL LAUGHING]",
+     "이즈 잇 \"[강]왕크 미 오f 비[강]f포 유 고우 고우?\"",
+     "[모두 웃음] “Wank Me Off Before You Go Go”인가요?"
+    ],
+    [
+     "데이비드",
+     "Um… What's white and slides down toilet walls?",
+     "엄… 왓츠 [강]와이트 앤 슬라이드즈 다운 [강]토일럿 워-얼즈?",
+     "음… 뭐가 하얗고 변기 벽을 타고 흘러내릴까요?"
+    ],
+    [
+     "팀",
+     "I don't know.",
+     "아이 도운트 노우.",
+     "몰라요."
+    ],
+    [
+     "데이비드",
+     "Michael Jackson's latest release. George Michael's. Good, innit? Oh.",
+     "[강]마이클 [강]잭슨즈 [강]레이티스트 리[강]리-스. 조-지 [강]마이클즈. 굿, [강]이닛? 오우.",
+     "마이클 잭슨 최신곡. 조지 마이클 거. 좋지, 그치? 오."
+    ],
+    [
+     "데이비드",
+     "Can you moonwalk?",
+     "캔 유 [강]무-은워크?",
+     "문워크 할 줄 알아?"
+    ],
+    [
+     "데이비드",
+     "Probably not any more. Give it a go?",
+     "[강]프로버블리 낫 [강]에니 모어. 기v 잇 어 고우?",
+     "아마 이제 못 하겠지. 한번 해 볼래?"
+    ],
+    [
+     "팀",
+     "Yeah. I used to… You got to drop your heels back. Not on this. You can't do it on this.",
+     "예아. 아이 유-즈드 투… 유 갓 투 드롭 유어 힐즈 백. 낫 온 디스. 유 칸트 두 잇 온 디스.",
+     "네. 예전에… 발뒤꿈치를 뒤로 빼야 돼요. 이걸로는 안 돼요. 이 바닥에서는 못 해요."
+    ],
+    [
+     "데이비드",
+     "Let me show you. I used to do it, yeah. Oh, yeah, I know how to do it. We used to do all that stuff as well",
+     "렛 미 쇼우 유. 아이 유-즈드 투 두 잇, 예아. 오우, 예아, 아이 노우 하우 투 두 잇. 위 유-즈드 투 두 올 댓 스터f 애즈 웰",
+     "내가 보여 줄게. 나도 해봤어, 그래. 오, 그래, 하는 법 알아. 우리도 다 그런 거 했었지."
+    ],
+    [
+     "데이비드",
+     "All that sort of stuff, yeah. Just like take control of the body. And it's all that now, isn't it? Yeah, and it's all…",
+     "올 댓 소-트 어v 스터f, 예아. 저스트 라이크 테이크 컨[강]트로울 어v 더 [강]보디. 앤 잇츠 올 댓 나우, [강]이즌트 잇? 예아, 앤 잇츠 올…",
+     "그런 거 다, 그래. 몸을 지배하는 것처럼. 지금도 다 그렇잖아, 그렇지? 그래, 다…"
+    ],
+    [
+     "던",
+     "Busy?",
+     "[강]비지?",
+     "바쁘세요?"
+    ],
+    [
+     "데이비드",
+     "Yeah, just, uh… Keeping up the morale.",
+     "예아, 저스트, 어… [강]키-핑 업 더 모[강]랠.",
+     "네, 그냥, 음… 사기 좀 올려 주는 중이에요."
+    ],
+    [
+     "데이비드",
+     "Can we have a chat?",
+     "캔 위 해v 어 [강]챗?",
+     "얘기 좀 할까?"
+    ],
+    [
+     "키스",
+     "Yeah.",
+     "예아.",
+     "네."
+    ],
+    [
+     "데이비드",
+     "Ooh! Keith, Keith, Keith, Keith, Keith…",
+     "우! 키-쓰, 키-쓰, 키-쓰, 키-쓰, 키-쓰…",
+     "오! 키스, 키스, 키스, 키스, 키스…"
+    ],
+    [
+     "데이비드",
+     "Thanks for coming in. Um… Now, you know what this is about. Obviously you've seen the picture, you know, of David on the computer…",
+     "쌩크스 f포 [강]커밍 인. 엄… 나우, 유 노우 왓 디스 이즈 어[강]바웃. [강]오v비어슬리 유v 신 더 [강]픽처, 유 노우, 어v [강]데이v이드 온 더 컴[강]퓨-터…",
+     "와 줘서 고마워요. 음… 이제 무슨 일인지 알겠죠. 사진 본 거죠, 컴퓨터에 있는 데이비드 거…"
+    ],
+    [
+     "키스",
+     "I saw it, I saw it.",
+     "아이 소 잇, 아이 소 잇.",
+     "봤어요, 봤어요."
+    ],
+    [
+     "데이비드",
+     "Yeah. And we've all had a bit of a laugh about it, haven't we?",
+     "예아. 앤 위v 올 해드 어 빗 어v 어 라f 어[강]바웃 잇, [강]해v언트 위?",
+     "그래요. 우리 다 좀 웃었죠, 그렇죠?"
+    ],
+    [
+     "키스",
+     "It was funny.",
+     "잇 워즈 [강]f퍼니.",
+     "웃겼어요."
+    ],
+    [
+     "데이비드",
+     "Yeah.",
+     "예아.",
+     "그래요."
+    ],
+    [
+     "데이비드",
+     "There's a time when the joking has to stop, though. Um… Not only is it derogatory…",
+     "데어즈 어 타임 웬 더 [강]조우킹 해즈 투 스톱, 도우. 엄… 낫 [강]오운리 이즈 잇 디[강]로거토리…",
+     "하지만 농담은 멈춰야 할 때가 있어요. 음… 모욕적인 것뿐 아니라…"
+    ],
+    [
+     "개러스",
+     "David has trusted me with this because not only have I got people skills, but I am trained in covert operations. You know the phrase “softly, softly catchee monkey”?",
+     "[강]데이v이드 해즈 [강]트러스티드 미 위드 디스 비[강]코즈 낫 [강]오운리 해v 아이 갓 [강]피-플 스킬즈, 벗 아이 앰 [강]트레인드 인 [강]커v버트 오퍼[강]레이션즈. 유 노우 더 f프레이즈 \"[강]소f트리, [강]소f트리 [강]캐치- “[강]멍키\"?",
+     "데이비드가 이 일을 제게 맡긴 건 대인관계 기술뿐 아니라 비밀 작전 훈련도 받았기 때문입니다. “살며시, 살며시 원숭이를 잡아라”라는 말 아세요?"
+    ],
+    [
+     "개러스",
+     "I could catch a monkey. If I was starving, I could. I'd make poison darts out of the poison off of deadly frogs. One milligram of that poison can kill a monkey, or a man. Prick yourself, you'll be dead within a day. Or longer. Different frogs, different times.",
+     "아이 쿠드 캐치 어 “[강]멍키. 이f 아이 워즈 [강]스타v빙, 아이 쿠드. 아이드 메이크 [강]포이즌 다-츠 아웃 어v 더 [강]포이즌 오f 어v [강]데들리 f프로그즈. 원 [강]밀리그램 어v 댓 [강]포이즌 캔 킬 어 “[강]멍키, 오어 어 맨. [강]프릭 유어[강]셀f, 율 비 데드 위[강]인 어 데이. 오어 [강]롱거. [강]디f퍼런트 f프로그즈, [강]디f퍼런트 타임즈.",
+     "원숭이는 잡을 수 있죠. 굶고 있다면 잡을 수 있어요. 치명적인 개구리 독으로 독화살을 만들 겁니다. 그 독 1밀리그램이면 원숭이도, 사람도 죽일 수 있어요. 찔리면 하루 안에 죽습니다. 아니면 더 오래 걸리겠죠. 개구리도 다르고, 때도 다르니까요."
+    ],
+    [
+     "개러스",
+     "Do you know who done the picture?",
+     "두 유 노우 후 던 더 [강]픽처?",
+     "사진 누가 만들었는지 아세요?"
+    ],
+    [
+     "키스",
+     "Yeah.",
+     "예아.",
+     "네."
+    ],
+    [
+     "키스",
+     "No. I mean, no.",
+     "노우. 아이 민, 노우.",
+     "아니요. 제 말은, 아니요."
+    ],
+    [
+     "개러스",
+     "Right. Your first answer was “yeah…” Wasn't it?",
+     "라이트. 유어 f퍼-스트 [강]앤서 워즈 \"예아… ” [강]워즌트 잇?",
+     "그렇군요. 첫 대답이 “네…”였죠. 그렇지 않나요?"
+    ],
+    [
+     "키스",
+     "I meant no.",
+     "아이 멘트 노우.",
+     "아니라는 뜻이었어요."
+    ],
+    [
+     "개러스",
+     "Well, why did you get…",
+     "웰, 와이 디드 유 겟…",
+     "그런데 왜…"
+    ],
+    [
+     "키스",
+     "Uh… Don't know.",
+     "어… 도운트 노우.",
+     "어… 모르겠어요."
+    ],
+    [
+     "개러스",
+     "Am I making you nervous?",
+     "앰 아이 [강]메이킹 유 [강]너-v버스?",
+     "제가 긴장하게 만드나요?"
+    ],
+    [
+     "키스",
+     "No. I mean, yeah.",
+     "노우. 아이 민, 예아.",
+     "아니요. 제 말은, 네."
+    ],
+    [
+     "개러스",
+     "Hmm, that's interesting.",
+     "흠, 댓츠 [강]인트러스팅.",
+     "흠, 흥미롭네요."
+    ]
+   ]
+  },
+  {
+   "part": 7,
+   "title": "제니퍼의 감원 압박 · 줄리 앤더턴",
+   "tab": "⑦ 제니퍼",
+   "sents": [
+    [
+     "제니퍼",
+     "I've just spent two days in Swindon with Neil and he's made some big changes. Now, when we spoke on Friday, you said you were going to instigate some changes of your own. I just wondered how that was going.",
+     "아이v 저스트 스펜트 투 데이즈 인 [강]스윈던 위드 닐 앤 히즈 메이드 섬 빅 [강]체인지즈. 나우, 웬 위 스포우크 온 [강]f프라이데이, 유 세드 유 워 [강]고잉 투 [강]인스티게이트 섬 [강]체인지즈 어v 유어 오운. 아이 저스트 [강]원더드 하우 댓 워즈 [강]고잉.",
+     "방금 스윈던에서 닐과 이틀을 보냈는데 그가 큰 변화를 좀 만들었어요. 지난 금요일 얘기할 때 데이비드 씨도 직접 변화를 좀 만들겠다고 하셨죠. 어떻게 돼 가나 궁금했어요."
+    ],
+    [
+     "데이비드",
+     "Great.",
+     "그레이트.",
+     "잘되고 있죠."
+    ],
+    [
+     "제니퍼",
+     "Good. What have you done?",
+     "굿. 왓 해v 유 던?",
+     "좋아요. 뭘 하셨는데요?"
+    ],
+    [
+     "데이비드",
+     "Changed many things, really. In a global sense, streamlining the whole ongoing enterprise of it.",
+     "체인지드 [강]메니 씽즈, [강]리얼리. 인 어 [강]글로우블 센스, [강]스트리-믈라이닝 더 호울 [강]온고잉 [강]엔터f프라이즈 어v 잇.",
+     "많은 걸 바꿨어요, 정말. 전반적으로, 계속 돌아가는 사업 전체를 간소화하는 쪽으로요."
+    ],
+    [
+     "제니퍼",
+     "I'm sorry, David, that sounds like management-speak to me, and I know you hate that.",
+     "아임 [강]소리, [강]데이v이드, 댓 사운즈 라이크 [강]매니지먼트 [강]스피-크 투 미, 앤 아이 노우 유 헤이트 댓.",
+     "죄송하지만, 데이비드, 그건 제게 경영자 말투처럼 들려요. 그런 말 싫어하시는 거 알죠."
+    ],
+    [
+     "데이비드",
+     "Yeah, I do. So…",
+     "예아, 아이 두. 소우…",
+     "네, 싫어하죠. 그래서…"
+    ],
+    [
+     "제니퍼",
+     "Well, can you give me, let's say, five practical changes that you've actually made?",
+     "웰, 캔 유 기v 미, 렛츠 세이, f파이v [강]프랙티컬 [강]체인지즈 댓 유v [강]액추얼리 메이드?",
+     "실제로 하신 실질적인 변화 다섯 가지만 말해 주시겠어요?"
+    ],
+    [
+     "데이비드",
+     "Five changes?",
+     "f파이v [강]체인지즈?",
+     "다섯 가지요?"
+    ],
+    [
+     "제니퍼",
+     "Mmm.",
+     "음.",
+     "음."
+    ],
+    [
+     "데이비드",
+     "I'll give you three, and then another two if you need them.",
+     "아일 기v 유 쓰리, 앤 덴 어[강]나더 투 이f 유 니-드 뎀.",
+     "세 개 드리고, 필요하면 두 개 더 드리죠."
+    ],
+    [
+     "제니퍼",
+     "Okay.",
+     "오우[강]케이.",
+     "좋아요."
+    ],
+    [
+     "데이비드",
+     "Efficiency. Turnover. Profitability.",
+     "이[강]f피슈언시. [강]터-노우v버. f프러[강]f피터빌리티.",
+     "효율. 회전율. 수익성."
+    ],
+    [
+     "제니퍼",
+     "I'm sorry, David, that still sounds like management-speak.",
+     "아임 [강]소리, [강]데이v이드, 댓 스틸 사운즈 라이크 [강]매니지먼트 [강]스피-크.",
+     "죄송하지만, 데이비드, 그것도 경영자 말투로 들려요."
+    ],
+    [
+     "데이비드",
+     "No, because…",
+     "노우, 비[강]코즈…",
+     "아니, 왜냐면…"
+    ],
+    [
+     "제니퍼",
+     "You hate that.",
+     "유 헤이트 댓.",
+     "그런 말 싫어하시잖아요."
+    ],
+    [
+     "제니퍼",
+     "Shall I tell you what Neil's done?",
+     "샬 아이 텔 유 왓 닐즈 던?",
+     "닐이 뭘 했는지 말해 드릴까요?"
+    ],
+    [
+     "데이비드",
+     "Can do.",
+     "캔 두.",
+     "그러시죠."
+    ],
+    [
+     "제니퍼",
+     "He's frozen any wage increases, he's put a stop on all overtime. And any purchases of £100 or more now go through him.",
+     "히즈 [강]f프로우즌 [강]에니 웨이지 [강]인크리-시즈, 히즈 풋 어 스톱 온 올 [강]오우v버타임. 앤 [강]에니 [강]퍼-처시즈 어v 원 [강]헌드러드 오어 모어 나우 고우 쓰루 힘.",
+     "임금 인상을 동결했고, 초과근무를 전면 중단했어요. 그리고 100파운드 이상의 구매는 모두 그를 거치게 했어요."
+    ],
+    [
+     "데이비드",
+     "Hundred? I was going to make it 90, but 100's all right.",
+     "[강]헌드러드? 아이 워즈 [강]고잉 투 메이크 잇 [강]나인티, 벗 원 [강]헌드러드즈 올 라이트.",
+     "100? 90으로 하려고 했는데, 100도 괜찮죠."
+    ],
+    [
+     "제니퍼",
+     "And he has started making redundancies, David.",
+     "앤 히 해즈 [강]스타-티드 [강]메이킹 리[강]던던시즈, [강]데이v이드.",
+     "그리고 감원도 시작했어요, 데이비드."
+    ],
+    [
+     "데이비드",
+     "That's only four.",
+     "댓츠 [강]오운리 f포.",
+     "그건 네 가지뿐인데."
+    ],
+    [
+     "제니퍼",
+     "Yeah. Whatever, David.",
+     "예아. 왓[강]에v버, [강]데이v이드.",
+     "그래요. 뭐든 해요, 데이비드."
+    ],
+    [
+     "제니퍼",
+     "Have you made any redundancies?",
+     "해v 유 메이드 [강]에니 리[강]던던시즈?",
+     "감원은 하셨어요?"
+    ],
+    [
+     "데이비드",
+     "I gave a speech only this morning to my staff, assuring them there would not be cutbacks in this branch and that there certainly wouldn't be redundancies, so…",
+     "아이 게이v 어 스피-치 [강]오운리 디스 [강]모-닝 투 마이 스타f, 어[강]슈어링 뎀 데어 우드 낫 비 [강]컷백스 인 디스 브랜치 앤 댓 데어 [강]서튼리 [강]우든트 비 리[강]던던시즈, 소우…",
+     "바로 오늘 아침 직원들에게 연설해서 이 지점에는 감축이 없을 거라고, 감원은 절대 없을 거라고 장담했죠, 그러니까…"
+    ],
+    [
+     "제니퍼",
+     "Why on earth would you do that?",
+     "와이 온 [강]어-쓰 우드 유 두 댓?",
+     "도대체 왜 그러셨어요?"
+    ],
+    [
+     "데이비드",
+     "Why? Oh, don't know.",
+     "와이? 오우, 도운트 노우.",
+     "왜요? 오, 모르겠네요."
+    ],
+    [
+     "데이비드",
+     "A little word that I think is important in management called “morale.”",
+     "어 [강]리틀 워-드 댓 아이 씽크 이즈 임[강]포-턴트 인 [강]매니지먼트 콜드 \"모[강]랠.\"",
+     "경영에서 중요하다고 생각하는 작은 단어인데, ‘사기’라는 겁니다."
+    ],
+    [
+     "제니퍼",
+     "Well, surely it's going to be worse for morale in the long run when there are redundancies and you've told people there won't be?",
+     "웰, [강]슈어리 잇츠 [강]고잉 투 비 워-스 f포 모[강]랠 인 더 롱 런 웬 데어 아 리[강]던던시즈 앤 유v 토울드 [강]피-플 데어 원트 비?",
+     "장기적으로는 감원이 있고 직원들에게 없다고 말해 놓은 상황이 사기에 더 나쁘지 않을까요?"
+    ],
+    [
+     "데이비드",
+     "They won't remember.",
+     "데이 원트 리[강]멤버.",
+     "기억 못 할 겁니다."
+    ],
+    [
+     "팀",
+     "With your arms… This way? Ah! And then… Ooh! Yeah, I know. Like a… More of a… Yeah.",
+     "위드 유어 [강]아-엄즈… 디스 웨이? 아! 앤 덴… 우! 예아, 아이 노우. 라이크 어… 모어 어v 어… 예아.",
+     "팔을… 이렇게? 아! 그리고… 오! 그래, 알아. 마치… 좀 더… 네."
+    ],
+    [
+     "리키",
+     "That is nice.",
+     "댓 이즈 나이스.",
+     "좋은데요."
+    ],
+    [
+     "제니퍼",
+     "I'll be honest with you, David, there have got to be cutbacks.",
+     "아일 비 [강]오니스트 위드 유, [강]데이v이드, 데어 해v 갓 투 비 [강]컷백스.",
+     "솔직히 말하면, 데이비드, 감축은 있어야 해요."
+    ],
+    [
+     "제니퍼",
+     "Now, if you can't manage that yourself, that's why I'm your boss, I can do that for you.",
+     "나우, 이f 유 칸트 [강]매니지 댓 유어[강]셀f, 댓츠 와이 아임 유어 보스, 아이 캔 두 댓 f포 유.",
+     "직접 못 하시겠으면, 제가 상사인 이유이기도 하죠, 제가 해 드릴 수 있어요."
+    ],
+    [
+     "데이비드",
+     "You're not the boss here. And you don't have to do anything for me 'cause I've already made cutbacks.",
+     "유어 낫 더 보스 히어. 앤 유 도운트 해v 투 두 [강]에니씽 f포 미 '코즈 아이v 올[강]레디 메이드 [강]컷백스.",
+     "여기선 당신이 상사가 아니에요. 그리고 날 위해 뭘 해 줄 필요도 없어요. 이미 감축 했으니까."
+    ],
+    [
+     "제니퍼",
+     "What, you've made cutbacks already?",
+     "왓, 유v 메이드 [강]컷백스 올[강]레디?",
+     "뭐라고요, 벌써 감축을 하셨어요?"
+    ],
+    [
+     "데이비드",
+     "Yeah.",
+     "예아.",
+     "네."
+    ],
+    [
+     "데이비드",
+     "I didn't want to tell the staff, but to you…",
+     "아이 [강]디든트 원트 투 텔 더 스타f, 벗 투 유…",
+     "직원들에는 말하고 싶지 않았지만, 당신에게는…"
+    ],
+    [
+     "제니퍼",
+     "Cutbacks where?",
+     "[강]컷백스 웨어?",
+     "어디를 감축했는데요?"
+    ],
+    [
+     "데이비드",
+     "Staff.",
+     "스타f.",
+     "직원을요."
+    ],
+    [
+     "제니퍼",
+     "So there have been redundancies?",
+     "소우 데어 해v 빈 리[강]던던시즈?",
+     "그럼 감원이 있었다는 거네요?"
+    ],
+    [
+     "데이비드",
+     "Yeah.",
+     "예아.",
+     "네."
+    ],
+    [
+     "제니퍼",
+     "Well, have you let anyone go?",
+     "웰, 해v 유 렛 [강]에니원 고우?",
+     "누굴 내보내셨어요?"
+    ],
+    [
+     "데이비드",
+     "Yeah.",
+     "예아.",
+     "네."
+    ],
+    [
+     "제니퍼",
+     "Who?",
+     "후?",
+     "누구요?"
+    ],
+    [
+     "데이비드",
+     "Julie.",
+     "[강]줄리.",
+     "줄리요."
+    ],
+    [
+     "제니퍼",
+     "Where does Julie work?",
+     "웨어 더즈 [강]줄리 워-크?",
+     "줄리가 어디서 일하는데요?"
+    ],
+    [
+     "데이비드",
+     "Warehouse.",
+     "[강]웨어하우스.",
+     "창고요."
+    ],
+    [
+     "제니퍼",
+     "What does she do?",
+     "왓 더즈 쉬 두?",
+     "무슨 일을 하는데요?"
+    ],
+    [
+     "데이비드",
+     "Just general warehouse in the warehouse. She was, uh…",
+     "저스트 [강]제너럴 [강]웨어하우스 인 더 [강]웨어하우스. 쉬 워즈, 어…",
+     "그냥 창고에서 일반 창고 일이요. 그녀는, 어…"
+    ],
+    [
+     "제니퍼",
+     "I'm sorry, David, I thought I knew everyone in the warehouse. What's her surname?",
+     "아임 [강]소리, [강]데이v이드, 아이 쏫 아이 뉴 [강]에v리원 인 더 [강]웨어하우스. 왓츠 허 [강]서-네임?",
+     "죄송하지만, 데이비드, 저는 창고 사람들을 다 아는 줄 알았어요. 성이 뭐예요?"
+    ],
+    [
+     "데이비드",
+     "Second name?",
+     "[강]세컨드 네임?",
+     "성이요?"
+    ],
+    [
+     "데이비드",
+     "Anderton.",
+     "[강]앤더턴.",
+     "앤더턴."
+    ]
+   ]
+  },
+  {
+   "part": 8,
+   "title": "개러스 표지판 · 창고의 글린",
+   "tab": "⑧ 표지판과 창고",
+   "sents": [
+    [
+     "팀",
+     "Um… It's signs that Gareth's made for the door of his office.",
+     "엄… 잇츠 사인즈 댓 [강]개러스즈 메이드 f포 더 [강]도어 어v 히즈 [강]오f피스.",
+     "음… 개러스가 자기 사무실 문에 만든 표지판들이에요."
+    ],
+    [
+     "팀",
+     "He started off with “interrogation room.”",
+     "히 [강]스타-티드 오f 위드 \"인[강]테러게이션 룸.\"",
+     "‘심문실’로 시작했거든요."
+    ],
+    [
+     "팀",
+     "He went to “interrogation office,” “investigation room,” “investigation office,” just for the…",
+     "히 웬트 투 \"인[강]테러게이션 [강]오f피스,\" \"인v베스[강]티게이션 룸,\" \"인v베스[강]티게이션 [강]오f피스,\" 저스트 f포 더…",
+     "‘심문실’, ‘심문 사무실’, ‘조사실’, ‘조사 사무실’ 하더니, 그러다…"
+    ],
+    [
+     "팀",
+     "He really lost it here.",
+     "히 [강]리얼리 로스트 잇 히어.",
+     "여기서 완전히 맛이 갔어요."
+    ],
+    [
+     "팀",
+     "“Quiet, please! Investigation in process!”",
+     "\"[강]콰이엇, 플리-즈! 인v베스[강]티게이션 인 [강]프로우세스!\"",
+     "“조용히! 조사 중!”이라고요."
+    ],
+    [
+     "팀",
+     "“Silence. Interrogation.” That's frightening.",
+     "\"[강]사일런스. 인[강]테러게이션.\" 댓츠 [강]f프라이트닝.",
+     "“정적. 심문.” 무섭네요."
+    ],
+    [
+     "팀",
+     "That's the one he's gone for. “Investigation and meeting room.”",
+     "댓츠 더 원 히즈 곤 f포. \"인v베스[강]티게이션 앤 [강]미-팅 룸.\"",
+     "결국 그걸 골랐어요. “조사 및 회의실.”"
+    ],
+    [
+     "팀",
+     "Makes sense. My personal favorite, though, has to be…",
+     "메익스 센스. 마이 [강]퍼스널 [강]f페이v버릿, 도우, 해즈 투 비…",
+     "말이 되죠. 제가 제일 좋아하는 건…"
+    ],
+    [
+     "팀",
+     "“Gareth Keenan investigates!” Why?",
+     "\"[강]개러스 [강]키넌 인[강]v베스티게이츠!\" 와이?",
+     "“개러스 키넌이 조사한다!” 왜죠?"
+    ],
+    [
+     "개러스",
+     "So… There's a lot of um… I'm trying to work in here.",
+     "소우… 데어즈 어 랏 어v 엄… 아임 [강]트라이잉 투 워-크 인 히어.",
+     "그래서… 여기 음… 일하는 중이에요."
+    ],
+    [
+     "데이비드",
+     "Sorry, mate, yeah.",
+     "[강]소리, 메이트, 예아.",
+     "미안해, 친구, 그래."
+    ],
+    [
+     "데이비드",
+     "How is the investigation going?",
+     "하우 이즈 더 인v베스[강]티게이션 [강]고잉?",
+     "조사는 어떻게 돼 가?"
+    ],
+    [
+     "개러스",
+     "Good.",
+     "굿.",
+     "잘돼요."
+    ],
+    [
+     "개러스",
+     "Very good.",
+     "[강]v베리 굿.",
+     "아주 잘돼요."
+    ],
+    [
+     "데이비드",
+     "Do you need a deputy at all?",
+     "두 유 니-드 어 [강]데퓨티 앳 올?",
+     "부관 같은 사람 필요해?"
+    ],
+    [
+     "개러스",
+     "No. I've already got one.",
+     "노우. 아이v 올[강]레디 갓 원.",
+     "아니요. 이미 한 명 있어요."
+    ],
+    [
+     "데이비드",
+     "All right, Sheila?",
+     "올 라이트, [강]셰일라?",
+     "괜찮아, 셰일라?"
+    ],
+    [
+     "셰일라",
+     "All right?",
+     "올 라이트?",
+     "괜찮아요?"
+    ],
+    [
+     "셰일라",
+     "Keep it down.",
+     "키-프 잇 다운.",
+     "조용히 좀 해요."
+    ],
+    [
+     "제니퍼",
+     "This is scary, David.",
+     "디스 이즈 [강]스케어리, [강]데이v이드.",
+     "무섭네요, 데이비드."
+    ],
+    [
+     "제니퍼",
+     "Don't tie any more cash up in stock unless you have to.",
+     "도운트 타이 [강]에니 모어 [강]캐시 업 인 스톡 언[강]레스 유 해v 투.",
+     "꼭 필요할 때가 아니면 재고에 돈을 더 묶어 두지 마세요."
+    ],
+    [
+     "제니퍼",
+     "I'm sure you could lose more people from down here. Who's the foreman?",
+     "아임 슈어 유 쿠드 루-즈 모어 [강]피-플 f프롬 다운 히어. 후-즈 더 [강]f포-먼?",
+     "여기 밑에서 사람을 더 줄일 수 있을 것 같아요. 현장 반장이 누구죠?"
+    ],
+    [
+     "데이비드",
+     "Taffy!",
+     "[강]태f피!",
+     "태피!"
+    ],
+    [
+     "제니퍼",
+     "[GIGGLES] Glynn!",
+     "글린!",
+     "[킥킥] 글린!"
+    ],
+    [
+     "글린",
+     "What?",
+     "왓?",
+     "뭐?"
+    ],
+    [
+     "제니퍼",
+     "We all call him Taffy.",
+     "위 올 콜 힘 [강]태f피.",
+     "우린 다 태피라고 불러요."
+    ],
+    [
+     "글린",
+     "The thing is, though, no one's dispensable in my book. Yeah? ‘Cause we're like one big organism, one big animal. Yeah? The guys upstairs on the phone, they're the mouth. And the guys down here, the hands.",
+     "더 씽 이즈, 도우, 노우 원즈 디[강]스펜서블 인 마이 북. 예아? ‘코즈 위어 라이크 원 빅 [강]오-거니즘, 원 빅 [강]애니멀. 예아? 더 가이즈 업[강]스테어즈 온 더 f포운, 데어 더 마우스. 앤 더 가이즈 다운 히어, 더 핸즈.",
+     "하지만 문제는, 제 기준에선 아무도 없어선 안 될 사람이 아니에요. 그렇죠? 우린 한 덩어리 유기체 같거든요, 한 마리 큰 동물이죠. 위층에서 전화 받는 사람들은 입이고요. 여기 아래 사람들은 손이에요."
+    ],
+    [
+     "제니퍼",
+     "Mmm. And what part are you?",
+     "음. 앤 왓 파-트 아 유?",
+     "음. 당신은 어느 부분인데요?"
+    ],
+    [
+     "글린",
+     "Good question. Probably the humor.",
+     "굿 [강]퀘스천. [강]프로버블리 더 [강]휴-머.",
+     "좋은 질문이네요. 아마 유머 담당이겠죠."
+    ],
+    [
+     "글린",
+     "With responsibility comes harsh things. Um… People look at me, they say, “Oh, he's tough. He was in the Army. He's going to be hard. By the book.” But… I am caring and sensitive.",
+     "위드 리스판서[강]빌리티 컴즈 하-시 씽즈. 엄… [강]피-플 룩 앳 미, 데이 세이, \"오우, 히즈 터f. 히 워즈 인 더 [강]아-미. 히즈 [강]고잉 투 비 하-드. 바이 더 북.\" 벗… 아이 앰 [강]케어링 앤 [강]센시티v.",
+     "책임감에는 가혹한 면이 따르죠. 음… 사람들이 절 보면 “아, 그는 강해. 군대에 있었지. 엄격하겠어. 규칙대로만 하겠지”라고들 해요. 하지만… 저는 배려심 깊고 감성적입니다."
+    ],
+    [
+     "글린",
+     "Isn't Schindler's List a brilliant film?",
+     "[강]이즌트 [강]쉰들러즈 [강]리스트 어 [강]브릴리언트 [강]f필름?",
+     "《쉰들러 리스트》 좋은 영화 아닌가요?"
+    ],
+    [
+     "제니퍼",
+     "Um, yeah.",
+     "엄, 예아.",
+     "음, 네."
+    ],
+    [
+     "글린",
+     "See? People think a strong man can't be sensitive but I'm thoughtful and caring…",
+     "시? [강]피-플 씽크 어 스트롱 맨 칸트 비 [강]센시티v 벗 아임 [강]쏫f풀 앤 [강]케어링…",
+     "보세요? 사람들은 강한 남자가 감성적일 수 없다고 생각하지만 전 사려 깊고 다정해요…"
+    ],
+    [
+     "제니퍼",
+     "Sorry, what's this about?",
+     "[강]소리, 왓츠 디스 어[강]바웃?",
+     "죄송하지만, 무슨 얘기예요?"
+    ],
+    [
+     "글린",
+     "About the picture of David with the two blokes jizzing on him.",
+     "어[강]바웃 더 [강]픽처 어v [강]데이v이드 위드 더 투 블로우크스 [강]지징 온 힘.",
+     "데이비드 사진 얘기죠. 두 남자가 그를 위에다 싸는 거요."
+    ],
+    [
+     "제니퍼",
+     "Were they both jizzing on him?",
+     "워 데이 보우쓰 [강]지징 온 힘?",
+     "둘 다 그를 위에다 쌌다고요?"
+    ],
+    [
+     "글린",
+     "I thought he was sucking one of them off.",
+     "아이 쏫 히 워즈 [강]서킹 원 어v 뎀 오f.",
+     "전 그가 한 명을 빨고 있는 줄 알았는데요."
+    ],
+    [
+     "제니퍼",
+     "I don't think…",
+     "아이 도운트 씽크…",
+     "그건 아닌 것 같은데…"
+    ],
+    [
+     "글린",
+     "No, look, it's just jizzing.",
+     "노우, 룩, 잇츠 저스트 [강]지징.",
+     "아니요, 보세요, 그냥 싸는 거예요."
+    ],
+    [
+     "제니퍼",
+     "Well, I didn't do it.",
+     "웰, 아이 [강]디든트 두 잇.",
+     "뭐, 전 안 했어요."
+    ],
+    [
+     "글린",
+     "Good. Fine.",
+     "굿. f파인.",
+     "좋아요. 알겠어요."
+    ],
+    [
+     "글린",
+     "Well, I'm glad we had this little chat.",
+     "웰, 아임 글래드 위 해드 디스 [강]리틀 [강]챗.",
+     "뭐, 이렇게 이야기 나눠서 좋네요."
+    ],
+    [
+     "개러스",
+     "I don't want you to think of me as your boss.",
+     "아이 도운트 원트 유 투 씽크 어v 미 애즈 유어 보스.",
+     "전 제가 당신 상사라고 생각하시길 바라지 않아요."
+    ],
+    [
+     "상대",
+     "Well, you're not.",
+     "웰, 유어 낫.",
+     "뭐, 상사 아니잖아요."
+    ],
+    [
+     "개러스",
+     "Well, I'm higher up than you, so I am.",
+     "웰, 아임 [강]하이어 업 덴 유, 소우 아이 앰.",
+     "전 당신보다 높은 자리니까 상사예요."
+    ],
+    [
+     "개러스",
+     "What I'm saying is don't think of me as a boss, but know that I am.",
+     "왓 아임 [강]세잉 이즈 도운트 씽크 어v 미 애즈 어 보스, 벗 노우 댓 아이 앰.",
+     "제 말은 상사로 생각하지 말되, 상사인 건 알아 두라는 거죠."
+    ],
+    [
+     "상대",
+     "I don't think you are.",
+     "아이 도운트 씽크 유 아.",
+     "상사라고 생각 안 해요."
+    ],
+    [
+     "개러스",
+     "Well, I'm team leader, so I am. I'm higher up than you.",
+     "웰, 아임 팀 [강]리-더, 소우 아이 앰. 아임 [강]하이어 업 덴 유.",
+     "뭐, 전 팀 리더니까 상사예요. 당신보다 높다고요."
+    ]
+   ]
+  },
+  {
+   "part": 9,
+   "title": "개러스의 연애론 · 창고 현장",
+   "tab": "⑨ 창고",
+   "sents": [
+    [
+     "개러스",
+     "[CELL PHONE RINGS] Gareth Keenan. Right, seriously. Now, just stop it.",
+     "[강]개러스 [강]키넌. 라이트, [강]시리어슬리. 나우, 저스트 스톱 잇.",
+     "[휴대폰 벨] 개러스 키넌. 그래, 진지하게. 이제 그만해."
+    ],
+    [
+     "개러스",
+     "Yes, I've had office romances. Loads. Not here, another place I worked at. Good-looking ones as well",
+     "예스, 아이v 해드 [강]오f피스 로우[강]맨시즈. 로우즈. 낫 히어, 어[강]나더 [강]플레이스 아이 워-크트 앳. [강]굿 루킹 원즈 애즈 웰",
+     "네, 사내 연애 해봤어요. 엄청 많이요. 여기가 아니고, 예전에 일하던 다른 곳에서요. 잘생긴 사람들이랑도요."
+    ],
+    [
+     "개러스",
+     "But they're not a good idea, office romances.",
+     "벗 데어 낫 어 굿 아이[강]디어, [강]오f피스 로우[강]맨시즈.",
+     "하지만 사내 연애는 좋은 생각이 아니죠."
+    ],
+    [
+     "개러스",
+     "It's like shitting on your own doorstep.",
+     "잇츠 라이크 [강]싯팅 온 유어 오운 [강]도어스텝.",
+     "자기 집 문간에 똥 싸는 것 같거든요."
+    ],
+    [
+     "개러스",
+     "I've had loads of offers here, but I go, “No way.”",
+     "아이v 해드 로우즈 어v [강]오f퍼즈 히어, 벗 아이 고우, \"노우 웨이.\"",
+     "여기서도 꽤 많이 제안받았지만 전 “절대 안 돼요”라고 해요."
+    ],
+    [
+     "개러스",
+     "Distracting. And that's actually one of the major arguments against letting gay men into the army.",
+     "디[강]스트랙팅. 앤 댓츠 [강]액추얼리 원 어v 더 [강]메이저 [강]아규먼트즈 어[강]겐스트 [강]레팅 게이 멘 [강]인투 더 [강]아-미.",
+     "정신이 산만해지죠. 그리고 그게 사실 동성애 남자들을 군대에 들이지 말아야 하는 주요 근거 중 하나예요."
+    ],
+    [
+     "개러스",
+     "And I haven't got a problem with that.",
+     "앤 아이 [강]해v언트 갓 어 [강]프로블럼 위드 댓.",
+     "그리고 저는 그거에 문제 없어요."
+    ],
+    [
+     "개러스",
+     "You know, a gay man's not going to put me off. I can handle myself.",
+     "유 노우, 어 게이 맨즈 낫 [강]고잉 투 풋 미 오f. 아이 캔 [강]핸들 마이[강]셀f.",
+     "있잖아요, 게이 남자가 날 겁나게 하진 않아요. 난 내 몸은 내가 지킬 수 있으니까요."
+    ],
+    [
+     "개러스",
+     "But if we were in battle, is he going to be looking at the enemy or looking at me going, “Oooh”?",
+     "벗 이f 위 워 인 [강]배틀, 이즈 히 [강]고잉 투 비 [강]루킹 앳 더 [강]에너미 오어 [강]루킹 앳 미 [강]고잉, \"우-우\"?",
+     "하지만 전장에 있을 때, 걔는 적을 볼까요, 아니면 나를 보며 “우웅” 할까요?"
+    ],
+    [
+     "개러스",
+     "You know? “He looks tasty in his uniform.”",
+     "유 노우? \"히 룩스 [강]테이스티 인 히즈 [강]유-니f폼.\"",
+     "있잖아요. “유니폼 입으니까 맛있어 보이는데.”"
+    ],
+    [
+     "개러스",
+     "And I'm not homophobic, all right?",
+     "앤 아임 낫 호머[강]포우빅, 올 라이트?",
+     "그리고 전 동성애 혐오자가 아니에요, 알겠어요?"
+    ],
+    [
+     "개러스",
+     "Come round, look at my CD collection.",
+     "컴 라운드, 룩 앳 마이 씨-[강]디- 컬[강]렉션.",
+     "우리 집에 놀러 와서 제 CD 컬렉션 보세요."
+    ],
+    [
+     "개러스",
+     "You'll find Queen, George Michael, Pet Shop Boys.",
+     "율 f파인드 [강]퀴-인, 조-지 [강]마이클, 펫 숍 보이즈.",
+     "퀸, 조지 마이클, 펫 숍 보이즈가 있을 거예요."
+    ],
+    [
+     "개러스",
+     "They're all bummers.",
+     "데어 올 [강]버머즈.",
+     "다 게이들이죠."
+    ],
+    [
+     "창고 직원",
+     "[DOG BARKS ON TV] All right, lads? What are you watching?",
+     "올 라이트, 래즈? 왓 아 유 [강]워칭?",
+     "[TV에서 개 짖는 소리] 다들 뭐 하세요? 뭐 보세요?"
+    ],
+    [
+     "창고 직원",
+     "It's my dog shagging his dog.",
+     "잇츠 마이 독 [강]새깅 히즈 독.",
+     "제 개가 걔네 개랑 교미하는 거예요."
+    ],
+    [
+     "창고 직원",
+     "Oh, yeah.",
+     "오우, 예아.",
+     "아, 좋아요."
+    ],
+    [
+     "제니퍼",
+     "Glynn, I'm sure David's made it clear to you that you'll be losing personnel.",
+     "글린, 아임 슈어 [강]데이v이드즈 메이드 잇 클리어 투 유 댓 율 비 [강]루-징 퍼-서[강]넬.",
+     "글린, 데이비드가 당신한테 사람을 줄일 거라고 분명히 말했을 거예요."
+    ],
+    [
+     "창고 직원",
+     "That's a funny bit. Look at Gazza's face!",
+     "댓츠 어 [강]f퍼니 빗. 룩 앳 [강]개저즈 f페이스!",
+     "웃긴 장면이네요. 개자 놈 표정 좀 보세요!"
+    ],
+    [
+     "제니퍼",
+     "I'm sorry to interrupt, do you think you can lose any more staff from down here?",
+     "아임 [강]소리 투 인터[강]럽트, 두 유 씽크 유 캔 루-즈 [강]에니 모어 스타f f프롬 다운 히어?",
+     "끼어들어 죄송하지만, 여기 밑에서 사람을 더 줄일 수 있을까요?"
+    ],
+    [
+     "제니퍼",
+     "I know you lost Julie Anderton.",
+     "아이 노우 유 로스트 [강]줄리 [강]앤더턴.",
+     "줄리 앤더턴을 잃으셨다는 거 알아요."
+    ],
+    [
+     "글린",
+     "Who?",
+     "후?",
+     "누구요?"
+    ],
+    [
+     "창고 직원",
+     "Opening a can of worms there.",
+     "[강]오우프닝 어 캔 어v 워-름즈 데어.",
+     "지금 딱 벌레 상자 열었네요."
+    ],
+    [
+     "제니퍼",
+     "Julie Anderton. David fired her?",
+     "[강]줄리 [강]앤더턴. [강]데이v이드 [강]f파이어드 허?",
+     "줄리 앤더턴이요. 데이비드가 해고했나요?"
+    ],
+    [
+     "글린",
+     "Never heard of her.",
+     "[강]네v어 허-드 어v 허.",
+     "그런 사람 못 들어봤는데요."
+    ],
+    [
+     "제니퍼",
+     "Oh, loyalty.",
+     "오우, [강]로이얼티.",
+     "아, 충성심."
+    ],
+    [
+     "제니퍼",
+     "When someone goes from this organization, they no longer exist.",
+     "웬 [강]섬원 고우즈 f프롬 디스 오-거나이[강]제이션, 데이 노우 [강]롱거 이그[강]지스트.",
+     "누가 이 조직을 떠나면, 더는 존재하지 않는 거예요."
+    ],
+    [
+     "제니퍼",
+     "She never existed, did she?",
+     "쉬 [강]네v어 이그[강]지스티드, 디드 쉬?",
+     "그 사람은 존재한 적도 없었던 거죠, 그렇죠?"
+    ],
+    [
+     "글린",
+     "Well…",
+     "웰…",
+     "뭐…"
+    ],
+    [
+     "제니퍼",
+     "You made her up.",
+     "유 메이드 허 업.",
+     "지어내신 거죠."
+    ],
+    [
+     "글린",
+     "Well, you backed me into a corner and I…",
+     "웰, 유 백트 미 [강]인투 어 [강]코-너 앤 아이…",
+     "뭐, 당신이 절 벼랑으로 몰아넣어서 저는…"
+    ],
+    [
+     "제니퍼",
+     "You lied.",
+     "유 라이드.",
+     "거짓말하셨잖아요."
+    ],
+    [
+     "글린",
+     "It's a form of acting.",
+     "잇츠 어 f포-름 어v [강]액팅.",
+     "그것도 일종의 연기죠."
+    ],
+    [
+     "글린",
+     "Can you take this upstairs? We're a bit busy.",
+     "캔 유 테이크 디스 업[강]스테어즈? 위어 어 빗 [강]비지.",
+     "이거 위층으로 가져다줄래요? 좀 바빠서요."
+    ],
+    [
+     "제니퍼",
+     "You don't look busy.",
+     "유 도운트 룩 [강]비지.",
+     "바빠 보이지 않는데요."
+    ],
+    [
+     "글린",
+     "Do you want me to get busy, love?",
+     "두 유 원트 미 투 겟 [강]비지, 러v?",
+     "바빠져야 하나, 이봐요?"
+    ],
+    [
+     "제니퍼",
+     "I'm sorry?",
+     "아임 [강]소리?",
+     "뭐라고요?"
+    ],
+    [
+     "글린",
+     "You can be next. Gazza likes some posh.",
+     "유 캔 비 넥스트. [강]개저 라이크스 섬 포쉬.",
+     "다음은 당신 차례가 될 수도 있죠. 개자 씨는 양반 여자를 좋아하니까."
+    ],
+    [
+     "제니퍼",
+     "A word with you. Now.",
+     "어 워-드 위드 유. 나우.",
+     "잠깐 얘기 좀 해요. 지금."
+    ],
+    [
+     "글린",
+     "Yep.",
+     "옙.",
+     "네."
+    ],
+    [
+     "제니퍼",
+     "That was out of order in a way.",
+     "댓 워즈 아웃 어v [강]오-더 인 어 웨이.",
+     "그건 좀 선을 넘었어요."
+    ],
+    [
+     "창고 직원",
+     "Ooh!",
+     "우!",
+     "오!"
+    ],
+    [
+     "제니퍼",
+     "No, I'm not in trouble.",
+     "노우, 아임 낫 인 [강]트러블.",
+     "아니요, 전 혼난 게 아니에요."
+    ],
+    [
+     "글린",
+     "What she needs is a good shagging!",
+     "왓 쉬 니-즈 이즈 어 굿 [강]새깅!",
+     "저 여잔 좀 제대로 해줘야 하는데!"
+    ],
+    [
+     "글린",
+     "I might bloody have to now. See you later.",
+     "아이 마이트 [강]블러디 해v 투 나우. 시 유 [강]레이-터.",
+     "나도 이제 정말 해줘야 할지도 몰라. 나중에 봐요."
+    ]
+   ]
+  },
+  {
+   "part": 10,
+   "title": "던과 팀 심문 · 제니퍼 앞에서의 고발",
+   "tab": "⑩ 팀 고발",
+   "sents": [
+    [
+     "개러스",
+     "Now, then. You two. Dawn and Tim.",
+     "나우, 덴. 유 투. 돈 앤 [강]팀.",
+     "자, 둘. 던과 팀."
+    ],
+    [
+     "팀",
+     "What do you want, Gareth?",
+     "왓 두 유 원트, [강]개러스?",
+     "뭐 하려고요, 개러스?"
+    ],
+    [
+     "개러스",
+     "I've been assigned to find out who did the picture.",
+     "아이v 빈 어[강]사인드 투 f파인드 아웃 후 디드 더 [강]픽처.",
+     "사진 누가 만들었는지 찾아내라는 임무를 받았어요."
+    ],
+    [
+     "팀",
+     "Right. Who was it?",
+     "라이트. 후 워즈 잇?",
+     "그래요. 누가 했는데요?"
+    ],
+    [
+     "개러스",
+     "Well, I don't know.",
+     "웰, 아이 도운트 노우.",
+     "뭐, 모르죠."
+    ],
+    [
+     "던",
+     "Will you get fired?",
+     "윌 유 겟 [강]f파이어드?",
+     "해고되실 거예요?"
+    ],
+    [
+     "개러스",
+     "Will I get fired?",
+     "윌 아이 겟 [강]f파이어드?",
+     "제가 해고된다고요?"
+    ],
+    [
+     "던",
+     "If you don't know who did it.",
+     "이f 유 도운트 노우 후 디드 잇.",
+     "누가 했는지 모르면요."
+    ],
+    [
+     "개러스",
+     "Well, I'm finding out now. I'm doing investigations now.",
+     "웰, 아임 [강]f파인딩 아웃 나우. 아임 [강]두잉 인v베스티[강]게이션즈 나우.",
+     "지금 찾고 있어요. 조사 중이라고요."
+    ],
+    [
+     "개러스",
+     "Was it one of you two?",
+     "워즈 잇 원 어v 유 투?",
+     "두 분 중 한 분이었나요?"
+    ],
+    [
+     "던",
+     "Yes. Christ, you're good.",
+     "예스. [강]크라이스트, 유어 굿.",
+     "네. 세상에, 눈썰미 좋으시네요."
+    ],
+    [
+     "개러스",
+     "Was it?",
+     "워즈 잇?",
+     "정말이에요?"
+    ],
+    [
+     "팀",
+     "No!",
+     "노우!",
+     "아니요!"
+    ],
+    [
+     "개러스",
+     "I knew it wasn't.",
+     "아이 뉴 잇 [강]워즌트.",
+     "안 그런 줄 알았어요."
+    ],
+    [
+     "개러스",
+     "Listen. I'm not going to fire you if you know anything because…",
+     "[강]리슨. 아임 낫 [강]고잉 투 [강]f파이어 유 이f 유 노우 [강]에니씽 비[강]코즈…",
+     "들어 봐요. 뭘 아는 사람이 있으면 해고하진 않을 거예요, 왜냐면…"
+    ],
+    [
+     "팀",
+     "You couldn't.",
+     "유 [강]쿠든트.",
+     "못 하실 거거든요."
+    ],
+    [
+     "개러스",
+     "I could.",
+     "아이 쿠드.",
+     "할 수 있어요."
+    ],
+    [
+     "팀",
+     "How would that work?",
+     "하우 우드 댓 워-크?",
+     "어떻게요?"
+    ],
+    [
+     "개러스",
+     "I would say, “You're fired. Clear your desk and…”",
+     "아이 우드 세이, \"유어 [강]f파이어드. 클리어 유어 데스크 앤… ”",
+     "“해고야. 책상 정리하고…”라고 말하겠죠."
+    ],
+    [
+     "팀",
+     "I would say, “You don't have the authority.” But go on.",
+     "아이 우드 세이, \"유 도운트 해v 더 어[강]쏘리티.\" 벗 고우 온.",
+     "“권한이 없다”고 말하겠지만, 계속해 보세요."
+    ],
+    [
+     "개러스",
+     "Not true, not true.",
+     "낫 트루, 낫 트루.",
+     "사실이 아니에요, 아닙니다."
+    ],
+    [
+     "개러스",
+     "Because in this room, I have special…",
+     "비[강]코즈 인 디스 룸, 아이 해v [강]스페셜…",
+     "왜냐하면 이 방에서 저는 특별한…"
+    ],
+    [
+     "팀",
+     "Needs?",
+     "니-즈?",
+     "필요?"
+    ],
+    [
+     "개러스",
+     "No. I am a special…",
+     "노우. 아이 앰 어 [강]스페셜…",
+     "아니요. 저는 특별한…"
+    ],
+    [
+     "팀",
+     "Needs child?",
+     "니-즈 차일드?",
+     "돌봄이 필요한 아이?"
+    ],
+    [
+     "개러스",
+     "No, and that's not funny. All right?",
+     "노우, 앤 댓츠 낫 [강]f퍼니. 올 라이트?",
+     "아니요, 그거 웃긴 거 아니에요. 알겠어요?"
+    ],
+    [
+     "개러스",
+     "I won't have you fired because…",
+     "아이 원트 해v 유 [강]f파이어드 비[강]코즈…",
+     "난 널 해고하지 않을 거야, 왜냐면…"
+    ],
+    [
+     "팀",
+     "You couldn't.",
+     "유 [강]쿠든트.",
+     "못 하시잖아요."
+    ],
+    [
+     "개러스",
+     "Right, that's all Thank you.",
+     "라이트, 댓츠 올 쌩크 유.",
+     "그래, 그게 다야. 고마워."
+    ],
+    [
+     "데이비드",
+     "I just can't believe their total lack of respect.",
+     "아이 저스트 칸트 비[강]리-v 데어 [강]토우틀 랙 어v 리[강]스펙트.",
+     "저들의 존중심 결여를 도저히 믿을 수가 없어요."
+    ],
+    [
+     "제니퍼",
+     "Yeah, yeah. Not only did they undermine you in an authoritive sense",
+     "예아, 예아. 낫 [강]오운리 디드 데이 언더[강]마인 유 인 언 [강]어써러티v 센스",
+     "그래요, 그래요. 그들이 당신을 권위적으로 무너뜨렸을 뿐 아니라"
+    ],
+    [
+     "데이비드",
+     "[KNOCKING] Come in, Gareth.",
+     "컴 인, [강]개러스.",
+     "[노크] 들어와, 개러스."
+    ],
+    [
+     "제니퍼",
+     "…but they left an image in my mind of you naked on all fours being quite literally done doggie-style.",
+     "… 벗 데이 레f트 언 [강]이미지 인 마이 마인드 어v 유 [강]네이키드 온 올 f포어즈 [강]비잉 콰이트 [강]리터럴리 던 [강]도기 스타일.",
+     "…제 머릿속에는 네 발로 엎드린 당신이 문자 그대로 개처럼 당하는 모습이 남았어요."
+    ],
+    [
+     "제니퍼",
+     "David!",
+     "[강]데이v이드!",
+     "데이비드!"
+    ],
+    [
+     "데이비드",
+     "Carry on.",
+     "[강]캐리 온.",
+     "계속하세요."
+    ],
+    [
+     "데이비드",
+     "What is it?",
+     "왓 이즈 잇?",
+     "무슨 일이지?"
+    ],
+    [
+     "개러스",
+     "I've found the guilty man.",
+     "아이v f파운드 더 [강]길티 맨.",
+     "범인을 찾았습니다."
+    ],
+    [
+     "데이비드",
+     "Have you indeed, Mr. Keenan?",
+     "해v 유 인[강]디드, [강]미스터. [강]키넌?",
+     "정말인가, 키넌 씨?"
+    ],
+    [
+     "제니퍼",
+     "Can this wait, David?",
+     "캔 디스 웨이트, [강]데이v이드?",
+     "이거 잠깐 미뤄도 돼요, 데이비드?"
+    ],
+    [
+     "데이비드",
+     "Uh, yeah, but if I tell you there's pornography, sexist pornography, which I hate, going round the office, then do you want it to wait?",
+     "어, 예아, 벗 이f 아이 텔 유 데어즈 포-[강]노그러f피, [강]섹시스트 포-[강]노그러f피, 위치 아이 헤이트, [강]고잉 라운드 더 [강]오f피스, 덴 두 유 원트 잇 투 웨이트?",
+     "어, 그래, 하지만 사무실에 음란물, 성차별적 음란물이 돌고 있다고 말씀드리면, 전 그런 거 싫어해요, 그럼에도 미루자는 겁니까?"
+    ],
+    [
+     "제니퍼",
+     "Pornography?",
+     "포-[강]노그러f피?",
+     "음란물이라고요?"
+    ],
+    [
+     "제니퍼",
+     "Who was it?",
+     "후 워즈 잇?",
+     "누가 했는데요?"
+    ],
+    [
+     "개러스",
+     "Surprise, surprise. It was Tim.",
+     "서[강]프라이즈, 서[강]프라이즈. 잇 워즈 [강]팀.",
+     "놀랍지도 않죠. 팀입니다."
+    ],
+    [
+     "데이비드",
+     "Shame. Good man. How can you be sure?",
+     "[강]셰임. 굿 맨. 하우 캔 유 비 슈어?",
+     "아쉽네. 좋은 친구인데. 어떻게 확신하지?"
+    ],
+    [
+     "개러스",
+     "I found these pictures on his hard drive downloaded from the internet.",
+     "아이 f파운드 디-즈 [강]픽처즈 온 히즈 하-드 드라이v [강]다운로우디드 f프롬 더 [강]인터넷.",
+     "그의 하드 드라이브에서 인터넷에서 내려받은 사진들을 찾았어요."
+    ],
+    [
+     "개러스",
+     "After investigation, licensed by, carried out by…",
+     "[강]애f터 인v베스[강]티게이션, [강]라이선스트 바이, [강]캐리드 아웃 바이…",
+     "조사 후, 허가받아, 수행한 사람은…"
+    ],
+    [
+     "제니퍼",
+     "Oh, no. Urgh. I don't want you to see this. I don't want to see this. Urgh. That's worse than the one before. Oh, I hope there aren't any more. There are more.",
+     "오우, 노우. 으. 아이 도운트 원트 유 투 시 디스. 아이 도운트 원트 투 시 디스. 으. 댓츠 워-스 덴 더 원 비[강]f포. 오우, 아이 호우프 데어 [강]안트 [강]에니 모어. 데어 아 모어.",
+     "오, 안 돼. 으. 이건 보여 드리고 싶지 않네요. 저도 보고 싶지 않고요. 으. 저번 것보다 더하네요. 오, 더 이상 없길 바랍니다. 또 있네요."
+    ],
+    [
+     "데이비드",
+     "Well, he will have to be disciplined because when the disciplining has to be done, then the laughter stops for that amount of time, then continues, rehabilitation notwithstanding.",
+     "웰, 히 윌 해v 투 비 [강]디서플린드 비[강]코즈 웬 더 [강]디서플리닝 해즈 투 비 던, 덴 더 [강]라f터 [강]스탑스 f포 댓 어[강]마운트 어v 타임, 덴 컨[강]티뉴-즈, 리-해빌리[강]테이션 낫위드[강]스탠딩.",
+     "뭐, 그를 징계해야죠. 징계해야 할 일이 생기면 웃음은 그동안 멈췄다가, 재활 여부와 상관없이 다시 이어지니까요."
+    ],
+    [
+     "제니퍼",
+     "It's everywhere. Oh.",
+     "잇츠 [강]에v리웨어. 오우.",
+     "어디에나 있네요. 오."
+    ],
+    [
+     "제니퍼",
+     "How did you find out?",
+     "하우 디드 유 f파인드 아웃?",
+     "어떻게 알았어요?"
+    ],
+    [
+     "개러스",
+     "Well, I suspected the pictures probably came off the internet, so I checked everyone's computer.",
+     "웰, 아이 서스[강]펙티드 더 [강]픽처즈 [강]프로버블리 케임 오f 더 [강]인터넷, 소우 아이 첵트 [강]에v리원즈 컴[강]퓨-터.",
+     "뭐, 사진이 인터넷에서 나왔을 거라고 생각해서 모두의 컴퓨터를 확인했죠."
+    ],
+    [
+     "개러스",
+     "‘Cause there is a log of every web page you've visited.",
+     "‘코즈 데어 이즈 어 로그 어v [강]에v리 웹 [강]페이지 유v [강]v비지티드.",
+     "방문한 모든 웹 페이지 기록이 남거든요."
+    ],
+    [
+     "개러스",
+     "You just go to Internet Page and then Net History.",
+     "유 저스트 고우 투 [강]인터넷 [강]페이지 앤 덴 넷 [강]히스터리.",
+     "그냥 ‘인터넷 페이지’에 가서 ‘넷 기록’을 보면 돼요."
+    ],
+    [
+     "제니퍼",
+     "Well, it's not worth it…",
+     "웰, 잇츠 낫 워-쓰 잇…",
+     "뭐, 그럴 가치도 없어요…"
+    ],
+    [
+     "개러스",
+     "It only takes a second.",
+     "잇 [강]오운리 테익스 어 [강]세컨드.",
+     "1초면 돼요."
+    ],
+    [
+     "제니퍼",
+     "I don't want to even know how it's done, in a way.",
+     "아이 도운트 원트 투 [강]이v븐 노우 하우 잇츠 던, 인 어 웨이.",
+     "어떻게 하는지는 알고 싶지도 않아요."
+    ],
+    [
+     "데이비드",
+     "Can you delete the history thing on the computer? We should, really.",
+     "캔 유 디[강]리-트 더 [강]히스터리 씽 온 더 컴[강]퓨-터? 위 슈드, [강]리얼리.",
+     "컴퓨터에 있는 기록 지울 수 있어요? 그러는 게 좋겠죠."
+    ],
+    [
+     "제니퍼",
+     "David, this is a meeting.",
+     "[강]데이v이드, 디스 이즈 어 [강]미-팅.",
+     "데이비드, 지금 회의 중이에요."
+    ],
+    [
+     "데이비드",
+     "Yeah, yeah.",
+     "예아, 예아.",
+     "그래, 그래."
+    ],
+    [
+     "데이비드",
+     "Okay. That's all Anything else?",
+     "오우[강]케이. 댓츠 올 [강]에니씽 엘스?",
+     "좋아요. 그게 다입니다. 다른 건?"
+    ]
+   ]
+  },
+  {
+   "part": 11,
+   "title": "보이즈 클럽 · 팀과의 대면",
+   "tab": "⑪ 대면",
+   "sents": [
+    [
+     "개러스",
+     "Um, oh, Taffy phoned from the warehouse.",
+     "엄, 오우, [강]태f피 f포운드 f프롬 더 [강]웨어하우스.",
+     "음, 아, 창고에서 태피가 전화했어요."
+    ],
+    [
+     "개러스",
+     "He's got another funny video for you.",
+     "히즈 갓 어[강]나더 [강]f퍼니 [강]v비디오우 f포 유.",
+     "또 웃긴 동영상이 있대요."
+    ],
+    [
+     "데이비드",
+     "Thanks.",
+     "쌩크스.",
+     "고마워."
+    ],
+    [
+     "제니퍼",
+     "This is just one big boys' club!",
+     "디스 이즈 저스트 원 빅 보이즈' 클럽!",
+     "여기는 그냥 큰 남자들 클럽이네요!"
+    ],
+    [
+     "데이비드",
+     "Not really.",
+     "낫 [강]리얼리.",
+     "그렇진 않아요."
+    ],
+    [
+     "제니퍼",
+     "Seedy little men with seedy little jokes.",
+     "[강]시-디 [강]리틀 멘 위드 [강]시-디 [강]리틀 조우크스.",
+     "야비한 남자들이 야비한 농담이나 하고."
+    ],
+    [
+     "제니퍼",
+     "This morning, perfect example!",
+     "디스 [강]모-닝, [강]퍼-f펙트 익[강]잠플!",
+     "오늘 아침이 딱 좋은 예였어요!"
+    ],
+    [
+     "제니퍼",
+     "I do not want to be put in that position again.",
+     "아이 두 낫 원트 투 비 풋 인 댓 퍼[강]지션 어[강]겐.",
+     "전 두 번 다시 그런 처지에 놓이고 싶지 않아요."
+    ],
+    [
+     "데이비드",
+     "Don't go down the warehouse.",
+     "도운트 고우 다운 더 [강]웨어하우스.",
+     "창고에는 내려가지 마세요."
+    ],
+    [
+     "제니퍼",
+     "David, don't tell me where I can and can't go in my own company.",
+     "[강]데이v이드, 도운트 텔 미 웨어 아이 캔 앤 칸트 고우 인 마이 오운 [강]컴퍼니.",
+     "데이비드, 제 회사에서 어디를 갈 수 있고 없는지 말하지 마세요."
+    ],
+    [
+     "데이비드",
+     "Advice…",
+     "애드[강]v바이스…",
+     "조언이에요…"
+    ],
+    [
+     "제니퍼",
+     "You're on very thin ice as it is.",
+     "유어 온 [강]v베리 씬 [강]아이스 애즈 잇 이즈.",
+     "지금 이미 아슬아슬한 빙판 위에 서 계세요."
+    ],
+    [
+     "제니퍼",
+     "You've already lied to me today. What's that?",
+     "유v 올[강]레디 라이드 투 미 투[강]데이. 왓츠 댓?",
+     "오늘 이미 저한테 거짓말하셨어요. 뭐라고요?"
+    ],
+    [
+     "제니퍼",
+     "You lied to me because you don't have the guts to do your own job.",
+     "유 라이드 투 미 비[강]코즈 유 도운트 해v 더 갓츠 투 두 유어 오운 잡.",
+     "자기 일을 할 배짱이 없어서 거짓말한 거예요."
+    ],
+    [
+     "데이비드",
+     "I don't have the guts?",
+     "아이 도운트 해v 더 갓츠?",
+     "배짱이 없다고요?"
+    ],
+    [
+     "제니퍼",
+     "If you're not man enough to do your job, I will do it for you.",
+     "이f 유어 낫 맨 이[강]너f 투 두 유어 잡, 아이 윌 두 잇 f포 유.",
+     "자기 일을 할 만큼 남자답지 못하면, 제가 대신 해 드릴게요."
+    ],
+    [
+     "데이비드",
+     "Not man enough?",
+     "낫 맨 이[강]너f?",
+     "남자답지 못하다고요?"
+    ],
+    [
+     "데이비드",
+     "Okay.",
+     "오우[강]케이.",
+     "좋아요."
+    ],
+    [
+     "데이비드",
+     "Come here.",
+     "컴 히어.",
+     "이리 와."
+    ],
+    [
+     "데이비드",
+     "Busy at work?",
+     "[강]비지 앳 워-크?",
+     "일하느라 바빠?"
+    ],
+    [
+     "팀",
+     "Is there a problem?",
+     "이즈 데어 어 [강]프로블럼?",
+     "무슨 문제라도?"
+    ],
+    [
+     "데이비드",
+     "Yeah. That.",
+     "예아. 댓.",
+     "응. 저거."
+    ],
+    [
+     "팀",
+     "I'm sorry. What's that?",
+     "아임 [강]소리. 왓츠 댓?",
+     "죄송합니다. 저게 뭐죠?"
+    ],
+    [
+     "데이비드",
+     "[CHUCKLES] “What's that?”",
+     "\"왓츠 댓?\"",
+     "[웃음] “저게 뭐냐고?”"
+    ],
+    [
+     "데이비드",
+     "I don't know. A dirty picture with my head on it, as a sex object.",
+     "아이 도운트 노우. 어 [강]더-티 [강]픽처 위드 마이 헤드 온 잇, 애즈 어 [강]섹스 [강]오브젝트.",
+     "몰라. 내 머리를 붙인 음란 사진, 성적 대상으로."
+    ],
+    [
+     "데이비드",
+     "And don't… You know I like a laugh, Tim. I'm just…",
+     "앤 도운트… 유 노우 아이 라이크 어 라f, [강]팀. 아임 저스트…",
+     "그리고… 나 농담 좋아하는 거 알지, 팀. 난 그냥…"
+    ],
+    [
+     "데이비드",
+     "Porno laughs are not funny, okay?",
+     "[강]포-노우 래f스 아 낫 [강]f퍼니, 오우[강]케이?",
+     "포르노 농담은 웃긴 게 아니야, 알겠어?"
+    ],
+    [
+     "데이비드",
+     "I'm disappointed.",
+     "아임 디서[강]포인티드.",
+     "실망이야."
+    ],
+    [
+     "팀",
+     "You think I did this?",
+     "유 씽크 아이 디드 디스?",
+     "제가 이걸 했다고 생각해요?"
+    ],
+    [
+     "데이비드",
+     "Case closed.",
+     "케[강]이스 클로우즈드.",
+     "사건 종결."
+    ],
+    [
+     "개러스",
+     "Hey, shouldn't I say that? As it was my investigation.",
+     "헤이, [강]슈든트 아이 세이 댓? 애즈 잇 워즈 마이 인v베스[강]티게이션.",
+     "저기, 그 말은 제가 해야 하는 거 아닌가요? 제가 조사했으니까."
+    ],
+    [
+     "데이비드",
+     "What annoys me is you obviously didn't do it in your own time…",
+     "왓 어[강]노이즈 미 이즈 유 [강]오v비어슬리 [강]디든트 두 잇 인 유어 오운 타임…",
+     "날 화나게 하는 건, 네가 분명히 자기 시간에 한 게 아니라는 거야…"
+    ],
+    [
+     "팀",
+     "Whoa, whoa. Colombo here figured it out, did he?",
+     "워우, 워우. 커[강]롬보우 히어 [강]f피겨드 잇 아웃, 디드 히?",
+     "우와, 우와. 여기 콜롬보가 다 알아냈네요, 그죠?"
+    ],
+    [
+     "팀",
+     "Well, yeah, of… I must be guilty if you've got your best man on the case!",
+     "웰, 예아, 어v… 아이 머스트 비 [강]길티 이f 유v 갓 유어 베스트 맨 온 더 케[강]이스!",
+     "그야, 뭐… 최고의 인재를 투입했으니 제가 유죄겠죠!"
+    ],
+    [
+     "데이비드",
+     "Stop trying to be funny for one second, Tim, okay?",
+     "스톱 [강]트라이잉 투 비 [강]f퍼니 f포 원 [강]세컨드, [강]팀, 오우[강]케이?",
+     "1초만 웃기려고 하지 좀 마, 팀, 알겠어?"
+    ],
+    [
+     "데이비드",
+     "And listen, okay? And stop taking advantage of my good nature 'cause I could be like every other boss in this situation.",
+     "앤 [강]리슨, 오우[강]케이? 앤 스톱 [강]테이킹 애드[강]v안티지 어v 마이 굿 [강]네이처 '코즈 아이 쿠드 비 라이크 [강]에v리 [강]아더 보스 인 디스 시츄[강]에이션.",
+     "그리고 들어, 알겠어? 내 착한 성격을 이용하지 마. 다른 상사들처럼 나올 수도 있다고."
+    ],
+    [
+     "데이비드",
+     "Okay? Right?",
+     "오우[강]케이? 라이트?",
+     "알겠어? 그렇지?"
+    ],
+    [
+     "데이비드",
+     "You're taking the piss and I'm getting sick of it.",
+     "유어 [강]테이킹 더 [강]피스 앤 아임 [강]게팅 식 어v 잇.",
+     "넌 장난치고 있고 난 지금 지긋지긋해."
+    ],
+    [
+     "팀",
+     "David, it wasn't me, okay? It was your good friend Chris Finch.",
+     "[강]데이v이드, 잇 [강]워즌트 미, 오우[강]케이? 잇 워즈 유어 굿 f프렌드 크리스 f핀치.",
+     "데이비드, 저 아니에요, 알겠어요? 당신의 좋은 친구 크리스 핀치예요."
+    ],
+    [
+     "팀",
+     "He used my computer.",
+     "히 유-즈드 마이 컴[강]퓨-터.",
+     "그가 제 컴퓨터를 썼어요."
+    ],
+    [
+     "팀",
+     "He said he was your best mate and you'd find it hilarious.",
+     "히 세드 히 워즈 유어 베스트 메이트 앤 유드 f파인드 잇 힐[강]에어리어스.",
+     "당신 절친이라더니 당신이 보면 엄청 웃길 거라고 했어요."
+    ],
+    [
+     "데이비드",
+     "Oh…",
+     "오우…",
+     "오…"
+    ],
+    [
+     "데이비드",
+     "No, it is. That was never in question.",
+     "노우, 잇 이즈. 댓 워즈 [강]네v어 인 [강]퀘스천.",
+     "아니야, 맞아. 그건 의심한 적 없었어."
+    ],
+    [
+     "데이비드",
+     "I think it's bloody hilarious. You're missing the…",
+     "아이 씽크 잇츠 [강]블러디 힐[강]에어리어스. 유어 [강]미싱 더…",
+     "난 정말 웃기다고 생각해. 넌 그… 핵심을 놓치고 있어."
+    ]
+   ]
+  },
+  {
+   "part": 12,
+   "title": "사과 · 크리스 핀치 해고 전화",
+   "tab": "⑫ 마무리",
+   "sents": [
+    [
+     "제니퍼",
+     "Are you going to apologize to Tim?",
+     "아 유 [강]고잉 투 어[강]폴로지즈 투 [강]팀?",
+     "팀한테 사과하실 거예요?"
+    ],
+    [
+     "데이비드",
+     "I'll tell you about families. You don't have to, in a way.",
+     "아일 텔 유 어[강]바웃 [강]f패밀리즈. 유 도운트 해v 투, 인 어 웨이.",
+     "가족 얘기를 해 드릴게요. 꼭 해야 하는 건 아닌데."
+    ],
+    [
+     "데이비드",
+     "So…",
+     "소우…",
+     "그래서…"
+    ],
+    [
+     "제니퍼",
+     "Are you going to apologize to Tim?",
+     "아 유 [강]고잉 투 어[강]폴로지즈 투 [강]팀?",
+     "팀한테 사과하실 거예요?"
+    ],
+    [
+     "데이비드",
+     "I have, in a way…",
+     "아이 해v, 인 어 웨이…",
+     "어느 정도는 했죠…"
+    ],
+    [
+     "제니퍼",
+     "Are you going to apologize now?",
+     "아 유 [강]고잉 투 어[강]폴로지즈 나우?",
+     "지금 사과하실 거예요?"
+    ],
+    [
+     "데이비드",
+     "Yes!",
+     "예스!",
+     "네!"
+    ],
+    [
+     "데이비드",
+     "S… Sorry about that.",
+     "에스… [강]소리 어[강]바웃 댓.",
+     "미… 미안했어."
+    ],
+    [
+     "데이비드",
+     "You weren't involved… You covered for it so well, as well",
+     "유 [강]워-언트 인[강]v볼v드… 유 [강]커버드 f포 잇 소우 웰, 애즈 웰",
+     "넌 연루되지 않았… 그렇게 잘 덮어 줬잖아."
+    ],
+    [
+     "데이비드",
+     "You were involved, but you covered, that's what I like.",
+     "유 워 인[강]v볼v드, 벗 유 [강]커버드, 댓츠 왓 아이 라이크.",
+     "연루되긴 했지만 잘 덮었어, 그게 좋아."
+    ],
+    [
+     "제니퍼",
+     "Well, I really wouldn't want to be here when you bawl out Finchy.",
+     "웰, 아이 [강]리얼리 [강]우든트 원트 투 비 히어 웬 유 볼 아웃 [강]f핀치.",
+     "글쎄요, 핀치한테 혼내실 때 여기 있고 싶진 않네요."
+    ],
+    [
+     "데이비드",
+     "You won't be. It's not fair. Nor will you.",
+     "유 원트 비. 잇츠 낫 [강]f페어. 노 윌 유.",
+     "안 그러실 거예요. 공평하지 않죠. 당신도요."
+    ],
+    [
+     "제니퍼",
+     "So it's not offensive now it's Chris Finch?",
+     "소우 잇츠 낫 어[강]f펜시v 나우 잇츠 크리스 f핀치?",
+     "그럼 이제 크리스 핀치니까 불쾌하지 않은 건가요?"
+    ],
+    [
+     "데이비드",
+     "Let's not dwell on whether it is or isn't this or…",
+     "렛츠 낫 드웰 온 [강]웨더 잇 이즈 오어 [강]이즌트 디스 오어…",
+     "그게 맞는지 아닌지는 따지지 맙시다…"
+    ],
+    [
+     "제니퍼",
+     "Let's stop degrading women, shall we? Please.",
+     "렛츠 스톱 디[강]그레이딩 [강]위민, 샬 위? 플리-즈.",
+     "여성 비하를 그만둡시다, 네? 부탁해요."
+    ],
+    [
+     "제니퍼",
+     "Let's have a laugh with them, not at them.",
+     "렛츠 해v 어 라f 위드 뎀, 낫 앳 뎀.",
+     "여자들과 함께 웃읍시다, 여자들을 비웃지 말고요."
+    ],
+    [
+     "제니퍼",
+     "Let's have a laugh at work, with women, at us.",
+     "렛츠 해v 어 라f 앳 워-크, 위드 [강]위민, 앳 어스.",
+     "회사에서, 여자들과, 우리 자신을 비웃으며 웃읍시다."
+    ],
+    [
+     "제니퍼",
+     "So I trust you'll be telling Chris Finch he won't be working with us anymore?",
+     "소우 아이 트러스트 율 비 [강]텔링 크리스 f핀치 히 원트 비 [강]워-킹 위드 어스 에니[강]모어?",
+     "그럼 크리스 핀치한테는 더 이상 함께 일하지 않는다고 말하실 거죠?"
+    ],
+    [
+     "데이비드",
+     "Yeah, that's a good idea. I'll get rid of a good rep 'cause he played a joke. Brilliant.",
+     "예아, 댓츠 어 굿 아이[강]디어. 아일 겟 리드 어v 어 굿 렙 '코즈 히 플레이드 어 조우크. [강]브릴리언트.",
+     "그래, 좋은 생각이네. 농담 한번 쳤다고 훌륭한 영업사원을 잘라? 훌륭하군."
+    ],
+    [
+     "제니퍼",
+     "David, don't even start.",
+     "[강]데이v이드, 도운트 [강]이v븐 스타-트.",
+     "데이비드, 시작도 하지 마세요."
+    ],
+    [
+     "데이비드",
+     "No, no, fine.",
+     "노우, 노우, f파인.",
+     "아니, 아니, 좋아요."
+    ],
+    [
+     "데이비드",
+     "That's come from the top.",
+     "댓츠 컴 f프롬 더 [강]탑.",
+     "그건 윗선에서 나온 겁니다."
+    ],
+    [
+     "데이비드",
+     "Yeah. Hi, Chris. It's David here. Yeah. Bad news, mate.",
+     "예아. 하이, 크리스. 잇츠 [강]데이v이드 히어. 예아. 배드 뉴-즈, 메이트.",
+     "네. 안녕, 크리스. 나 데이비드야. 그래. 안 좋은 소식이야, 친구."
+    ],
+    [
+     "데이비드",
+     "We're going to have to let you go. We can't use you anymore. No. Yep.",
+     "위어 [강]고잉 투 해v 투 렛 유 고우. 위 칸트 유-즈 유 에니[강]모어. 노우. 옙.",
+     "우리 널 내보내야 해. 더는 쓸 수가 없어. 아니. 그래."
+    ],
+    [
+     "데이비드",
+     "‘Cause of the joke.",
+     "‘코즈 어v 더 조우크.",
+     "그 농담 때문이야."
+    ],
+    [
+     "데이비드",
+     "No, I've got a sense of humor, but that was offensive towards women, and I can't tolerate that. I'll have to pass on…",
+     "노우, 아이v 갓 어 센스 어v [강]휴-머, 벗 댓 워즈 어[강]f펜시v 터[강]워-즈 [강]위민, 앤 아이 칸트 [강]톨러레이트 댓. 아일 해v 투 [강]패스 온…",
+     "아니, 나 유머 감각 있어. 하지만 그건 여성한테 모욕적이었어. 그리고 난 그건 못 참아. 이번 건은 넘어가야…"
+    ],
+    [
+     "시계",
+     "The time sponsored by Accurist will be 4:21 and 40 seconds.",
+     "더 타임 [강]스폰서드 바이 [강]애큐리스트 윌 비 f포 [강]트웬티-원 앤 [강]f포-티 [강]세컨즈.",
+     "애큐리스트가 알려드리는 시각은 4시 21분 40초입니다."
+    ],
+    [
+     "데이비드",
+     "Pathetic.",
+     "퍼[강]세틱.",
+     "한심하네."
+    ],
+    [
+     "제니퍼",
+     "Is it?",
+     "이즈 잇?",
+     "그래요?"
+    ],
+    [
+     "시계",
+     "At the third stroke, the time sponsored by Accurist will be 4:21 and 50 seconds.",
+     "앳 더 써-드 [강]스트로우크, 더 타임 [강]스폰서드 바이 [강]애큐리스트 윌 비 f포 [강]트웬티-원 앤 [강]f피f티 [강]세컨즈.",
+     "세 번째 종소리에, 애큐리스트가 알려드리는 시각은 4시 21분 50초입니다."
+    ],
+    [
+     "데이비드",
+     "Sorry, has anyone got the right time?",
+     "[강]소리, 해즈 [강]에니원 갓 더 라이트 타임?",
+     "죄송합니다, 혹시 정확한 시간 아시는 분?"
+    ],
+    [
+     "노래",
+     "♪ So what becomes of you, my love ♪ ♪ When they have finally stripped you of ♪ ♪ The handbags and the glad rags ♪ ♪ That your grandad had to sweat ♪ ♪ So you could buy ♪",
+     "♪ 소우 왓 비[강]컴즈 어v 유, 마이 러v ♪ ♪ 웬 데이 해v [강]f파이널리 스트립트 유 어v ♪ ♪ 더 [강]핸드백스 앤 더 글래드 래그즈 ♪ ♪ 댓 유어 [강]그랜대드 해드 투 스웻 ♪ ♪ 소우 유 쿠드 바이 ♪",
+     "♪ 그래서 내 사랑, 너는 어떻게 될까 ♪ ♪ 그들이 마침내 너에게서 벗겨 냈을 때 ♪ ♪ 핸드백과 화려한 옷들 ♪ ♪ 네 할아버지가 땀 흘려 벌었던 ♪ ♪ 네가 살 수 있도록 ♪"
+    ],
+    [
+     "데이비드",
+     "Mmm-hmm. Mmm-hmm.",
+     "음-흠. 음-흠.",
+     "음-흠. 음-흠."
+    ]
+   ]
+  }
+ ],
+ "script_title": "2화 대본 · Work Experience",
+ "vc": "25"
+}
