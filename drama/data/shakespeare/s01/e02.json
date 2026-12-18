@@ -1,0 +1,3488 @@
+{
+ "id": "shakespeare/s01/e02",
+ "title": "셰익스피어 & 해서웨이: 시즌 1 2화",
+ "sub": "S01E02 · The Chimes at Midnight · BBC One (2018)",
+ "source": "https://transcripts.foreverdreaming.org/viewtopic.php?t=218027",
+ "source_label": "Forever Dreaming S01E02 자막 대본 열기",
+ "note": "대사 원문: Forever Dreaming의 《Shakespeare & Hathaway》 S01E02 ‘The Chimes at Midnight’ 공개 자막 대본(2018년 게시)을 그대로 옮기고, 같은 화의 Springfield! Springfield! 자막 대본과 줄 순서를 대조했습니다. 공개 자막 대본에는 화자 표기가 없어 대사 줄에 화자를 넣지 않았고(3요소 줄), 자막에 없는 지문은 추가하지 않았습니다. 임의 창작은 없습니다. 발음은 순수 한글 영국식 RP로 적고, 강세는 해당 음절에 보라색 굵은 밑줄, 장음은 그 음절 뒤에 ‘-’, v/f 소리는 소리 앞에 v/f로 표기합니다.",
+ "info": [
+  [
+   "원제",
+   "Shakespeare & Hathaway: Private Investigators — S01E02 ‘The Chimes at Midnight’"
+  ],
+  [
+   "방송",
+   "BBC One · 2018년 2월 27일 · 45분"
+  ],
+  [
+   "각본",
+   "David Semple"
+  ],
+  [
+   "연출",
+   "Ian Barber"
+  ],
+  [
+   "무대",
+   "스트랫퍼드어폰에이번 근교 — 노인 요양원 ‘셰이디 누크(Shady Nook)’와 나비 농장"
+  ],
+  [
+   "이 대본",
+   "장면 13개 파트 · 대사 555줄 · 표현 26개 · 퀴즈 15문항"
+  ]
+ ],
+ "one_line": "요양원 '셰이디 누크'에서 벌어지는 정체불명의 방해 공작을 조사하러 간 프랭크와 루. 의뢰인 페넬로피 핀콧이 지붕에서 추락한 뒤, 두 사람은 1년 전 심장마비로 숨진 엘레나 제프슨의 딸 재닛이 꾸민 복수극을 추적한다.",
+ "characters": [
+  [
+   "프랭크 해서웨이 (Frank Hathaway)",
+   "사설 탐정. 요양원을 잠복 감시하며 원인 모를 소동 뒤에 숨은 복수극을 파헤친다."
+  ],
+  [
+   "루엘라 셰익스피어 (Luella Shakespeare)",
+   "프랭크의 파트너. 셰익스피어 대사를 인용하며 추리를 돕는다."
+  ],
+  [
+   "페넬로피 핀콧 (Penelope Pincott)",
+   "셰이디 누크의 공동 원장. 요양원을 수용소처럼 운영하며 원인 모를 소동에 신경을 곤두세우다 지붕에서 추락한다."
+  ],
+  [
+   "오웨인 핀콧 (Owain Pincott)",
+   "페넬로피의 남편. 1년 전 엘레나 제프슨의 경보기를 임의로 꺼 둔 과실이 드러난다."
+  ],
+  [
+   "수지 허니웰 (Soozie Honeywell)",
+   "간병 보조원. 핀콧 씨에게 발렌타인 카드를 보내며 은근히 접근한다."
+  ],
+  [
+   "팔스태프 씨 (Mr Falstaff)",
+   "요양원 주민. 도벽이 있고, 방해 공작의 범인으로 몰린다."
+  ],
+  [
+   "벤틀리 부인 (Mrs Bentley)",
+   "요양원 주민. 밤마다 지붕 소리를 듣고, 결국 실종되어 가든에서 '그분과 화해'하려던 참이었다."
+  ],
+  [
+   "이안 맥러기 (Ian McClurgy)",
+   "셰이디 누크 요리사. 사실은 엘레나 제프슨의 아들로, 어머니의 복수를 위해 잠입했다."
+  ],
+  [
+   "세바스천 (Sebastian)",
+   "프랭크와 루의 조수. 셰익스피어를 읊조리며 요양원에서 함께 조사한다."
+  ],
+  [
+   "론! (Ronan)",
+   "새로 온 수습 간병 보조원. 안경을 어색하게 쓴 하찮은 도우미다."
+  ],
+  [
+   "말로 형사 (DI Marlowe)",
+   "프랭크의 옛 동료. CCTV와 전과 기록으로 단서를 확인해 준다."
+  ]
+ ],
+ "plot": [
+  [
+   "1",
+   "한밤의 악몽",
+   "새벽녘, 간병 보조원 수지는 다른 여자가 죽어 가는 악몽을 꾸고 깬다. 벤틀리 부인은 또 지붕 위를 누가 걷는 소리를 들었다고 말한다."
+  ],
+  [
+   "2",
+   "의뢰인 핀콧 부부",
+   "프랭크와 루는 셰이디 누크 앞에서 핀콧 부부를 만난다. 부부는 석 달간 이어지는 정전·침수·바퀴벌레·도난과 결혼기념일에 받은 조의 카드를 의뢰하며 잠복 감시를 맡긴다."
+  ],
+  [
+   "3",
+   "새 간병인 로넌",
+   "핀콧 부인이 새 수습 간병인 로넌을 소개한다. 팔스태프 씨의 농담과 함께 요양원의 기이한 일상이 시작된다."
+  ],
+  [
+   "4",
+   "계단 리프트 소동",
+   "숨겨진 카메라에는 수지와 핀콧 씨의 다정한 장면이 찍힌다. 핀콧 부인은 계단 리프트 위에 누군가 웃는 얼굴을 만들어 놓았다며 직원들을 추궁한다."
+  ],
+  [
+   "5",
+   "오믈렛 점심과 추락",
+   "점심으로 키시 대신 오믈렛이 나와 주민들이 불평하는 사이, 핀콧 부인이 지붕에서 떨어진다."
+  ],
+  [
+   "6",
+   "지붕 위의 조사",
+   "루는 지붕에서 상처의 방향을 보고 먼저 공격당한 뒤 밀렸다고 추정한다. 모두에게 알리바이가 있는 가운데, 벤틀리 부인이 '이상한 남자'를 봤다고 말한다."
+  ],
+  [
+   "7",
+   "요리사와 도벽",
+   "프랭크는 요리사 이안에게 리스테리아 사건을 추궁하고, 주민 팔스태프 씨의 도벽이 영상으로 드러난다. 수지와 핀콧 부인의 격렬한 말다툼도 목격된다."
+  ],
+  [
+   "8",
+   "벤틀리 부인의 실종",
+   "자동응답기에 '집에 살인자가 있다'고 남긴 벤틀리 부인이 사라진다. 프랭크는 가든에서 '그분과 화해하러 왔다'던 그녀를 찾아내고, 그녀는 '재닛 제프슨'이라는 이름을 말한다."
+  ],
+  [
+   "9",
+   "재닛 제프슨과 발렌타인 카드",
+   "핀콧 씨에게 3년째 발렌타인 카드가 오고 있었고 필체는 조의 카드와 같다. 세바스천은 팔스태프가 범인이라는 추리를 내놓고, 핀콧 씨는 나비 농장에서 만나자고 한다."
+  ],
+  [
+   "10",
+   "나비 농장 데이트",
+   "수지가 자신이 카드를 보냈다고 고백하는 사이, 프랭크는 팔스태프 씨가 방해 공작을 벌였다고 추궁한다. 그는 아들이 자신을 구하러 오게 하려는 짓이었다고 털어놓는다."
+  ],
+  [
+   "11",
+   "엘레나 제프슨의 진실",
+   "말로 형사가 1년 전 심장마비로 숨진 주민 엘레나 제프슨의 기록을 찾아낸다. 핀콧 씨가 경보기를 꺼 둔 과실이 드러나고, 루는 벤틀리 부인의 옛 룸메이트였던 그녀의 편지 다발을 발견한다."
+  ],
+  [
+   "12",
+   "요리사 이안의 정체",
+   "편지의 서명 'love, Ian'이 'Jan'으로 잘못 읽힌 것이 단서였다. 이안 맥러기는 엘레나의 아들이었고, 핀콧 부인이 어머니를 죽였다고 믿어 복수극을 꾸몄다가 체포된다."
+  ],
+  [
+   "13",
+   "에필로그",
+   "핀콧 씨는 경찰 조사를 받고 수지는 짐을 싼다. 팔스태프 씨와 어울리며 행복해하는 세바스천을 보며, 프랭크와 루는 새 의뢰를 기다린다."
+  ]
+ ],
+ "scenes": [
+  [
+   1,
+   "콜드 오픈 · 한밤의 악몽"
+  ],
+  [
+   2,
+   "셰이디 누크 · 핀콧 부부의 의뢰"
+  ],
+  [
+   3,
+   "새 간병인 로넌 · 요양원의 하루"
+  ],
+  [
+   4,
+   "숨겨진 카메라 · 계단 리프트 소동"
+  ],
+  [
+   5,
+   "오믈렛 점심 · 그리고 추락"
+  ],
+  [
+   6,
+   "지붕 위의 조사 · 이상한 남자"
+  ],
+  [
+   7,
+   "요리사 심문 · 도벽과 살해 동기"
+  ],
+  [
+   8,
+   "벤틀리 부인의 실종"
+  ],
+  [
+   9,
+   "재닛 제프슨 · 발렌타인 카드"
+  ],
+  [
+   10,
+   "나비 농장 데이트 · 팔스태프의 고백"
+  ],
+  [
+   11,
+   "엘레나 제프슨의 진실 · 편지"
+  ],
+  [
+   12,
+   "요리사 이안의 정체 · 체포"
+  ],
+  [
+   13,
+   "에필로그 · 새로운 시작"
+  ]
+ ],
+ "quotes": [
+  [
+   "It gets ever so lonely on night shifts!",
+   "잇 겟츠 [강]에v어 소우 [강]로운리 온 나이트 쉬f츠!",
+   "야간 근무는 정말 외롭거든요!"
+  ],
+  [
+   "In the small hours of this morning, someone - and you know who you are - did something truly unspeakable on the stairlift.",
+   "인 더 [강]스몰 [강]아워즈 어v 디스 [강]모-닝, [강]섬원 - 앤 유 노우 후 유 아 - 디드 [강]섬씽 [강]트루-리 언[강]스피-커블 온 더 [강]스테어리f트.",
+   "오늘 새벽에 누군가 - 누군지 본인은 알겠죠 - 계단 리프트 위에서 정말 말로 다 못 할 짓을 했어요."
+  ],
+  [
+   "The individual pieces had been arranged to make a smiley face.",
+   "더 인디[강]v비주얼 [강]피-시즈 해드 빈 어[강]레인지드 투 메이크 어 [강]스마일리 f페이스.",
+   "조각들을 배열해서 웃는 얼굴을 만들어 놨어요."
+  ],
+  [
+   "Now, I think she was attacked first, pushed later.",
+   "나우, 아이 씽크 쉬 워즈 어[강]택트 f퍼-스트, 푸쉬트 [강]레이-터.",
+   "지금 보기엔 먼저 공격당하고, 나중에 밀린 것 같아요."
+  ],
+  [
+   "I knew she was on the way out.",
+   "아이 뉴 쉬 워즈 온 더 웨이 아웃.",
+   "돌아가실 때가 가까운 걸 알고 있었어요."
+  ],
+  [
+   "So what if I did? It was divine justice.",
+   "소우 왓 이f 아이 디드? 잇 워즈 디[강]v바인 [강]저스티스.",
+   "내가 그랬다면 어쩔래? 신의 심판이었어요."
+  ],
+  [
+   "And at least no-one else will suffer like my mother did.",
+   "앤 앳 리-스트 노우-원 엘스 윌 [강]서f퍼 라이크 마이 [강]마더 디드.",
+   "적어도 다른 누구도 우리 엄마처럼 고통받진 않을 거예요."
+  ],
+  [
+   "I feel like Elizabeth Taylor in National Velvet.",
+   "아이 f필 라이크 엘[강]리자버쓰 [강]테일러 인 [강]내셔널 [강]v벨v벳.",
+   "난 《국가의 명마》의 엘리자베스 테일러 같아."
+  ]
+ ],
+ "vocab": [
+  [
+   "sabotage",
+   "[강]새버타-즈",
+   "방해 공작. 핀콧 부부가 셰이디 누크에서 벌어지는 소동을 두고 의심하는 것.",
+   "So, what do you think it is - some kind of industrial sabotage?",
+   "그래서, 이게 뭐라고 생각하세요 - 일종의 산업 방해 공작?"
+  ],
+  [
+   "surveillance",
+   "서-[강]v베일런스",
+   "감시. 핀콧 부인이 일주일치를 의뢰한 일.",
+   "Well, your wife paid us for a week of surveillance.",
+   "뭐, 부인께서 일주일 감시를 의뢰하셨어요."
+  ],
+  [
+   "calamities",
+   "커[강]래미티즈",
+   "재앙들·불행. 최근 요양원에서 겪은 여러 소동.",
+   "I know we've had a tough time recently, with all the calamities.",
+   "최근에 여러 재앙으로 힘든 시간을 보낸 거 알아요."
+  ],
+  [
+   "sympathy",
+   "[강]심퍼씨",
+   "동정·조의. 결혼기념일에 누군가 보낸 '조의 카드'가 바로 이 단어다.",
+   "A sympathy card.",
+   "조의 카드요."
+  ],
+  [
+   "anniversary",
+   "애니[강]v버서리",
+   "기념일. 25주년 결혼기념일에 카드가 배달됐다.",
+   "Yep, it was our anniversary.",
+   "그래, 우리 결혼기념일이었죠."
+  ],
+  [
+   "arsenic",
+   "[강]아-스닉",
+   "비소(맹독). '핀콧 부인 몫'이라며 케이크에 들었다고 농담한다.",
+   "It's got arsenic in it.",
+   "비소가 들어 있어요."
+  ],
+  [
+   "hygiene",
+   "[강]하이지-은",
+   "위생. 요리사 이안에게 결정적 약점으로 꼽히는 것.",
+   "I've not got any actual dirt on him, but he is behind on his food hygiene.",
+   "결정적인 약점은 없지만, 식품 위생 점검은 밀린 상태예요."
+  ],
+  [
+   "meticulous",
+   "미[강]티큘러스",
+   "세심한·꼼꼼한. 셰프가 식품 위생에 철저한지 묻는 말.",
+   "I suppose you're quite meticulous about food hygiene.",
+   "식품 위생에 꽤 철저하신가 보네요."
+  ],
+  [
+   "stairlift",
+   "[강]스테어리f트",
+   "계단 리프트. 핀콧 부인이 '웃는 얼굴' 소동을 겪은 곳.",
+   "did something truly unspeakable on the stairlift.",
+   "계단 리프트 위에서 정말 말로 다 못 할 짓을 했어요."
+  ],
+  [
+   "quiche",
+   "키-시",
+   "키시(프랑스식 달걀 타르트). 메뉴엔 키시인데 오믈렛이 나온다.",
+   "It says on the menu, \"quiche\".",
+   "메뉴엔 '키시'라고 적혀 있는데."
+  ],
+  [
+   "alternative",
+   "올[강]터너티v",
+   "대안. '굶기'라는 농담이 돌아온다.",
+   "Is there an alternative? Starvation.",
+   "대안이 있나요? 굶기요."
+  ],
+  [
+   "wound",
+   "우-은드",
+   "상처. 루가 머리 옆 상처로 밀린 순서를 추정한다.",
+   "See the wound on the side of her head?",
+   "머리 옆 상처 보여요?"
+  ],
+  [
+   "underside",
+   "[강]언더사이드",
+   "아래쪽. 충격 상처라면 몸 아래쪽에 있어야 한다는 추리.",
+   "Any impact wound would be on the underside of the body.",
+   "충격 상처라면 몸 아래쪽에 있어야 해요."
+  ],
+  [
+   "grudge",
+   "그러지",
+   "원한. 주민 중에 누가 핀콧 부인에게 원한이 있느냐는 질문.",
+   "So, would you say anyone had a grudge against her?",
+   "그래서, 누가 그녀에게 원한이 있다고 보세요?"
+  ],
+  [
+   "saboteur",
+   "새버[강]터",
+   "방해꾼. 도둑인 팔스태프가 방해 공작범인지 묻는 대목.",
+   "We know he's a thief, but is he a saboteur who got caught in the act?",
+   "도둑인 건 알지만, 현장에서 붙잡힌 방해꾼인 걸까요?"
+  ],
+  [
+   "motive",
+   "[강]모우티v",
+   "동기. 수지의 말다툼 장면을 두고 '분명한 살해 동기'라고 말한다.",
+   "A clear and compelling motive for murder.",
+   "살인의 명확하고 설득력 있는 동기."
+  ],
+  [
+   "widower",
+   "[강]v위도우어",
+   "홀아비. 아내를 잃은 핀콧 씨를 가리키는 말.",
+   "Mr Pincott. Widower.",
+   "핀콧 씨. 홀아비."
+  ],
+  [
+   "adulterer",
+   "어[강]덜터러",
+   "간통자. 프랭크가 핀콧 씨를 의심하며 던지는 말.",
+   "Possibly adulterer.",
+   "어쩌면 간통자."
+  ],
+  [
+   "kleptomaniac",
+   "클렙터[강]메이니액",
+   "도벽 환자. 팔스태프 씨가 영상으로 들통난다.",
+   "So it turns out one of our residents, Mr Falstaff, is a kleptomaniac.",
+   "알고 보니 우리 주민 중 한 명인 팔스태프 씨가 도벽이 있더군요."
+  ],
+  [
+   "footage",
+   "[강]f풋티지",
+   "영상. 팔스태프 씨의 도벽 장면을 가리키는 말.",
+   "But wait till you see the footage.",
+   "하지만 영상 보면 기절할걸요."
+  ],
+  [
+   "condolence",
+   "컨[강]도울런스",
+   "조의·애도. 발렌타인 카드와 필체가 같은 '조의 카드'.",
+   "And it's the same writing there as the condolence card.",
+   "그리고 애도 카드와 필체가 같아요."
+  ],
+  [
+   "psychotic",
+   "사이[강]코틱",
+   "정신이상의·정신병적인. 프랭크가 '비밀 애인'을 이렇게 부른다.",
+   "So Mr P has a psychotic secret admirer.",
+   "그래서 핀콧 씨에게 정신 나간 비밀 애인이 있다는 거네요."
+  ],
+  [
+   "cocoon",
+   "커[강]쿠-은",
+   "고치·누에고치. '슬픔의 고치에서 날아오르라'는 대사.",
+   "And maybe, from the cocoon of your grief, you'll learn to fly away.",
+   "어쩌면 당신의 슬픔이라는 고치에서, 날아가는 법을 배울지도 몰라요."
+  ],
+  [
+   "cantankerous",
+   "캔[강]탱커러스",
+   "걸핏하면 화내는·까다로운. 엘레나의 성격을 설명하는 말.",
+   "Ellena could be difficult and, er, cantankerous and she had hallucinations.",
+   "엘레나는 까다롭고, 어, 걸핏하면 화내고, 환각도 있었죠."
+  ],
+  [
+   "gravity",
+   "[강]그래v버티",
+   "중력. 루가 '죽이는 기계'를 만들며 마지막으로 찾는 것.",
+   "There's only one thing we need now. ... Gravity.",
+   "이제 필요한 건 하나뿐이에요. … 중력이요."
+  ],
+  [
+   "suspicion",
+   "서스[강]f피션",
+   "혐의. 이안 맥러기를 체포하는 공식 문구.",
+   "I'm arresting you on suspicion of murder.",
+   "살인 혐의로 체포합니다."
+  ]
+ ],
+ "quiz": {
+  "ox": [
+   [
+    "페넬로피 핀콧은 계단 리프트 위에 누군가 '웃는 얼굴'을 만들어 놓았다며 직원들을 추궁한다.",
+    "O",
+    "“The individual pieces had been arranged to make a smiley face. But I am not smiling.”"
+   ],
+   [
+    "프랭크는 핀콧 부인이 먼저 공격당한 뒤 밀렸다고 본다.",
+    "O",
+    "“Now, I think she was attacked first, pushed later.”"
+   ],
+   [
+    "요리사 이안 맥러기는 리스테리아 사건 이후 새로 뽑힌 사람이다.",
+    "O",
+    "“Which is why they got rid of that chef and hired me… I've only been here for six months.”"
+   ],
+   [
+    "벤틀리 부인은 자동응답기에 '집에 살인자가 있다'는 메시지를 남기고 사라진다.",
+    "O",
+    "“And now, we've got a murderer in the house. They've already killed Mrs Pincott…”"
+   ],
+   [
+    "수지는 핀콧 부인이 죽은 뒤에도 아무 일 없이 평소처럼 요양원에 남는다.",
+    "X",
+    "“Mr Pincott's speaking to the police and Soozie's clearing out her locker.” — 그녀는 짐을 싼다."
+   ]
+  ],
+  "blanks": [
+   [
+    "In the small hours of this morning, someone did something truly ______ on the stairlift.",
+    "발음 힌트: 언[강]스피-커블",
+    "unspeakable"
+   ],
+   [
+    "We need to ______. (심정지 환자를 살리려는 대사)",
+    "발음 힌트: 디[강]f피브릴레이트",
+    "defibrillate"
+   ],
+   [
+    "It's got ______ in it.",
+    "발음 힌트: [강]아-스닉",
+    "arsenic"
+   ],
+   [
+    "You have a heart as big as a ______.",
+    "발음 힌트: [강]마운턴",
+    "mountain"
+   ],
+   [
+    "It was a ______ arrest. (엘레나 제프슨의 사인)",
+    "발음 힌트: [강]카-디액",
+    "cardiac"
+   ]
+  ],
+  "choice": [
+   [
+    "핀콧 부부가 프랭크와 루에게 맡긴 일은?",
+    [
+     "위장 잠복 감시",
+     "회계 감사",
+     "요리 강습",
+     "경비 용역"
+    ],
+    0,
+    "“We could do some undercover surveillance.” — 핀콧 부인이 일주일치 감시를 의뢰한다."
+   ],
+   [
+    "셰이디 누크 요리사로 일한 지 6개월 된 인물은?",
+    [
+     "이안 맥러기",
+     "로넌",
+     "세바스천",
+     "오웨인"
+    ],
+    0,
+    "“I've only been here for six months.” — 그는 리스테리아 사건 뒤 새로 뽑힌 요리사다."
+   ],
+   [
+    "1년 전 심장마비로 숨진 주민의 이름은?",
+    [
+     "엘레나 제프슨",
+     "수지 허니웰",
+     "재닛 하니웰",
+     "도라 핀콧"
+    ],
+    0,
+    "“According to your own records, you did have a resident called Jeffson. Ellena Jeffson.”"
+   ],
+   [
+    "이안 맥러기가 어머니께 보낸 편지에 서명한 이름은?",
+    [
+     "love, Ian",
+     "love, Jan",
+     "love, Ellena",
+     "love, Ronan"
+    ],
+    0,
+    "“you'd signed them ‘love, Ian’ and Mrs Bentley misread it as ‘Jan’.” — 그것이 '재닛 제프슨'이라는 이름의 정체다."
+   ],
+   [
+    "프랭크가 처음 핀콧 부인 사망 현장에서 내린 추리는?",
+    [
+     "먼저 공격당하고 나중에 밀렸다",
+     "스스로 뛰어내렸다",
+     "심장마비로 쓰러져 떨어졌다",
+     "번개에 맞았다"
+    ],
+    0,
+    "“Now, I think she was attacked first, pushed later.” — 상처의 방향을 근거로 든다."
+   ]
+  ]
+ },
+ "answers": [
+  [
+   "1",
+   "O",
+   "“The individual pieces had been arranged to make a smiley face. But I am not smiling.”"
+  ],
+  [
+   "2",
+   "O",
+   "“Now, I think she was attacked first, pushed later.”"
+  ],
+  [
+   "3",
+   "O",
+   "“Which is why they got rid of that chef and hired me… I've only been here for six months.”"
+  ],
+  [
+   "4",
+   "O",
+   "“And now, we've got a murderer in the house. They've already killed Mrs Pincott…”"
+  ],
+  [
+   "5",
+   "X",
+   "“Mr Pincott's speaking to the police and Soozie's clearing out her locker.” — 그녀는 짐을 싼다."
+  ],
+  [
+   "6",
+   "unspeakable",
+   "“someone - and you know who you are - did something truly unspeakable on the stairlift.”"
+  ],
+  [
+   "7",
+   "defibrillate",
+   "“We need to defibrillate.”"
+  ],
+  [
+   "8",
+   "arsenic",
+   "“It's got arsenic in it.”"
+  ],
+  [
+   "9",
+   "mountain",
+   "“You have a heart as big as a mountain.”"
+  ],
+  [
+   "10",
+   "cardiac",
+   "“It was a cardiac arrest.”"
+  ],
+  [
+   "11",
+   "위장 잠복 감시",
+   "“We could do some undercover surveillance.” — 핀콧 부인이 일주일치 감시를 의뢰한다."
+  ],
+  [
+   "12",
+   "이안 맥러기",
+   "“I've only been here for six months.” — 그는 리스테리아 사건 뒤 새로 뽑힌 요리사다."
+  ],
+  [
+   "13",
+   "엘레나 제프슨",
+   "“According to your own records, you did have a resident called Jeffson. Ellena Jeffson.”"
+  ],
+  [
+   "14",
+   "love, Ian",
+   "“you'd signed them ‘love, Ian’ and Mrs Bentley misread it as ‘Jan’.” — 그것이 '재닛 제프슨'이라는 이름의 정체다."
+  ],
+  [
+   "15",
+   "먼저 공격당하고 나중에 밀렸다",
+   "“Now, I think she was attacked first, pushed later.” — 상처의 방향을 근거로 든다."
+  ]
+ ],
+ "script": [
+  {
+   "part": 1,
+   "title": "콜드 오픈 · 한밤의 악몽",
+   "tab": "① 악몽",
+   "sents": [
+    [
+     "- Emergency! She's dying! Emergency! - ALARM RINGS.",
+     "- 이[강]머-전시! 쉬즈 [강]다이잉! 이[강]머-전시! - 어[강]람 링즈.",
+     "- 비상사태! 그녀가 죽어가요! 비상사태! - 경보음."
+    ],
+    [
+     "Rapid heartbeat.",
+     "[강]래f피드 [강]하-트비-트.",
+     "빠른 심장박동."
+    ],
+    [
+     "We need to defibrillate.",
+     "위 니-드 투 디[강]f피브릴레이트.",
+     "제세동이 필요해요."
+    ],
+    [
+     "Who is? What are you talking about? Her.",
+     "후 이즈? 왓 아 유 [강]토-킹 어[강]바웃? 허.",
+     "누가? 무슨 소리예요? 그녀요."
+    ],
+    [
+     "The other woman.",
+     "더 [강]아더 [강]우먼.",
+     "다른 여자요."
+    ],
+    [
+     "There is no other woman.",
+     "데어 이즈 노우 [강]아더 [강]우먼.",
+     "다른 여자는 없어요."
+    ],
+    [
+     "You've got this place all to yourself.",
+     "유v 갓 디스 [강]플레이스 올 투 유어[강]셀f.",
+     "이곳엔 당신 혼자뿐이에요."
+    ],
+    [
+     "You were having a bad dream.",
+     "유 워 [강]해v잉 어 배드 드림.",
+     "나쁜 꿈을 꾸고 있었던 거예요."
+    ],
+    [
+     "But it it was so real.",
+     "벗 잇 잇 워즈 소우 [강]리얼.",
+     "하지만… 정말 생생했어요."
+    ],
+    [
+     "I had a bad dream once.",
+     "아이 해드 어 배드 드림 원스.",
+     "나도 한 번 나쁜 꿈을 꾼 적이 있죠."
+    ],
+    [
+     "I dreamt I was drowning in a sea of yogurt, and I'm actually lactose intolerant.",
+     "아이 [강]드렘트 아이 워즈 [강]드라우닝 인 어 시 어v [강]요거트, 앤 아임 [강]액추얼리 [강]랙토우스 인[강]톨러런트.",
+     "요거트 바다에 빠져 죽는 꿈이었는데, 전 사실 유당불내증이에요."
+    ],
+    [
+     "Look.",
+     "룩.",
+     "보세요."
+    ],
+    [
+     "I know we've had a tough time recently, with all the calamities.",
+     "아이 노우 위v 해드 어 터f 타임 [강]리-슨틀리, 위드 올 더 커[강]래미티즈.",
+     "최근에 여러 재앙으로 힘든 시간을 보낸 거 알아요."
+    ],
+    [
+     "But, er, we can get through it.",
+     "벗, 어, 위 캔 겟 쓰루 잇.",
+     "하지만, 어, 우리가 이겨 낼 수 있어요."
+    ],
+    [
+     "There's no need to panic.",
+     "데어즈 노우 니-드 투 [강]패닉.",
+     "공황할 필요 없어요."
+    ],
+    [
+     "Oh, my God, it's a c*ck! THEY GROAN Hopefully that's the last one.",
+     "오우, 마이 갓, 잇츠 어 콕! 데이 [강]그로운 [강]호우f풀리 댓츠 더 라스트 원.",
+     "세상에, 바퀴벌레예요! [신음] 이게 마지막이길 바라죠."
+    ],
+    [
+     "- There was there was something else.",
+     "- 데어 워즈 데어 워즈 [강]섬씽 엘스.",
+     "- 또 뭔가 있었어요."
+    ],
+    [
+     "- Oh, yes? There was a man, climbing up the wall, and then I heard him, stomp, stomp, stomping on the roof.",
+     "- 오우, 예스? 데어 워즈 어 맨, [강]클라이밍 업 더 월, 앤 덴 아이 허-드 힘, 스톰f, 스톰f, [강]스톰f핑 온 더 [강]루-f.",
+     "- 아, 그래요? 남자가 벽을 타고 올라가는 게 보였고, 그리고 그가 쿵, 쿵, 쿵 하고 지붕을 밟는 소리가 들렸어요."
+    ],
+    [
+     "Well, if he comes back, tell him to pop in.",
+     "웰, 이f 히 컴즈 백, 텔 힘 투 팝 인.",
+     "뭐, 그가 돌아오면 한잔하자고 전해 주세요."
+    ],
+    [
+     "It gets ever so lonely on night shifts! Soozie, why don't you go and clean the sluice room? Yes, Mrs Pincott.",
+     "잇 겟츠 [강]에v어 소우 [강]로운리 온 나이트 쉬f츠! [강]수-지, 와이 도운트 유 고우 앤 클린 더 슬루-스 룸? 예스, [강]미시즈 [강]핑콧.",
+     "야간 근무는 정말 외롭거든요! 수지, 슬루스실 좀 청소하고 오지 그래요? 네, 핀콧 부인."
+    ],
+    [
+     "- Goodnight, Mrs Bentley.",
+     "- 굿[강]나이트, [강]미시즈 [강]벤틀리.",
+     "- 안녕히 주무세요, 벤틀리 부인."
+    ],
+    [
+     "- Goodnight, dear.",
+     "- 굿[강]나이트, 디어.",
+     "- 그래, 안녕히."
+    ],
+    [
+     "So, no more nonsense.",
+     "소우, 노우 모어 [강]난센스.",
+     "자, 더는 헛소리 없어요."
+    ],
+    [
+     "There are no strange men.",
+     "데어 아 노우 스트레인지 멘.",
+     "이상한 남자는 없어요."
+    ],
+    [
+     "You are perfectly safe here.",
+     "유 아 [강]퍼-f펙트리 [강]세이f 히어.",
+     "여기선 완전히 안전해요."
+    ],
+    [
+     "Night-night.",
+     "[강]나이트 [강]나이트.",
+     "잘 자요."
+    ]
+   ]
+  },
+  {
+   "part": 2,
+   "title": "셰이디 누크 · 핀콧 부부의 의뢰",
+   "tab": "② 의뢰",
+   "sents": [
+    [
+     "CREAKING, WINDCHIMES JANGLE CLUNKING THUNDER RUMBLES SHE WHIMPERS All right, take it easy, cos this is a very old gate.",
+     "[강]크리-킹, [강]v윈드차임즈 [강]잰글 [강]클렁킹 [강]썬더 [강]럼블즈 쉬 [강]v윔퍼즈 올 라이트, 테이크 잇 [강]이-지, 코즈 디스 이즈 어 [강]v베리 오울드 게이트.",
+     "[삐걱임, 풍경 소리, 쿵쿵거림, 천둥, 울음소리] 진정하세요, 아주 오래된 문이니까요."
+    ],
+    [
+     "- What, this one? - Yes.",
+     "- 왓, 디스 원? - 예스.",
+     "- 뭐, 이거 말이에요? - 네."
+    ],
+    [
+     "Oh! - Well, yes, we're fine.",
+     "오우! - 웰, 예스, 위어 f파인.",
+     "오! - 뭐, 네, 괜찮아요."
+    ],
+    [
+     "Right, stop here.",
+     "라이트, 스톱 히어.",
+     "좋아요, 여기서 멈춰요."
+    ],
+    [
+     "Stop here.",
+     "스톱 히어.",
+     "여기서 멈춰요."
+    ],
+    [
+     "Stop here.",
+     "스톱 히어.",
+     "여기서 멈춰요."
+    ],
+    [
+     "Stop here! - So Mr and Mrs - Pincott.",
+     "스톱 히어! - 소우 [강]미스터 앤 [강]미시즈 - [강]핑콧.",
+     "여기서 멈춰요! - 그래서 핀콧 씨 부부시군요."
+    ],
+    [
+     "Owain and Penelope.",
+     "[강]오웨인 앤 페[강]넬로피.",
+     "오웨인과 페넬로피."
+    ],
+    [
+     "How can we help you? Have you ever heard of Shady Nook? - Yes, - I - have.",
+     "하우 캔 위 헬프 유? 해v 유 [강]에v어 허-드 어v [강]셰이디 눅? - 예스, - 아이 - 해v.",
+     "뭘 도와드릴까요? '셰이디 누크'라는 곳을 들어 보셨어요? - 네, - 들어 봤어요."
+    ],
+    [
+     "That's, er, an old folks' home, isn't it? - Just down the road, by the butterfly farm.",
+     "댓츠, 어, 언 오울드 f포우크스' 호움, [강]이즌트 잇? - 저스트 다운 더 [강]로우드, 바이 더 [강]버터f플라이 [강]f파-암.",
+     "그게, 어, 노인 요양원이죠, 그렇죠? - 도로 바로 아래, 나비 농장 옆이요."
+    ],
+    [
+     "- Mm.",
+     "- 음.",
+     "- 음."
+    ],
+    [
+     "It's our old folks' home.",
+     "잇츠 아워 오울드 f포우크스' 호움.",
+     "우리 요양원이에요."
+    ],
+    [
+     "- But I really don't know for how much longer.",
+     "- 벗 아이 [강]리얼리 도운트 노우 f포 하우 머치 [강]롱거.",
+     "- 하지만 얼마나 더 버틸 수 있을지는 정말 모르겠어요."
+    ],
+    [
+     "Read the list, Owain.",
+     "리-드 더 [강]리스트, [강]오웨인.",
+     "목록을 읽어 줘요, 오웨인."
+    ],
+    [
+     "- Oh Er Er, three months ago, we had our first electrical failure.",
+     "- 오우 어 어, 쓰리 먼쓰 어[강]고우, 위 해드 아워 f퍼-스트 이[강]렉트리컬 [강]f페일유어.",
+     "- 오, 어, 어, 석 달 전에 첫 정전이 있었어요."
+    ],
+    [
+     "Lights flickering, but our electrician couldn't seem to fix it.",
+     "라이츠 [강]f플리커링, 벗 아워 일렉[강]트리션 [강]쿠든트 심 투 f픽스 잇.",
+     "전등이 깜빡였지만 우리 전기 기사가 고치질 못하더군요."
+    ],
+    [
+     "Er, the following week, the fire alarm went off in the middle of the, erm Any chance you could sum it up in a sentence? Look, basically, we've had floods and fire alarms, we've had anonymous complaints to social services, c*ck in the kitchen, we've had thefts from the bedroom.",
+     "어, 더 [강]f폴로우잉 위-크, 더 [강]f파이어 어[강]람 웬트 오f 인 더 [강]미들 어v 더, 엄 [강]에니 찬스 유 쿠드 섬 잇 업 인 어 [강]센턴스? 룩, [강]베이시컬리, 위v 해드 f플러드즈 앤 [강]f파이어 어[강]라-름즈, 위v 해드 어[강]노니머스 컴[강]플레인츠 투 [강]소셜 [강]서v비스즈, 콕 인 더 [강]키친, 위v 해드 쎄f츠 f프롬 더 [강]베드룸.",
+     "어, 그다음 주에는, 어, 화재경보기가 한밤중에 울렸고, 음… 한 문장으로 요약해 주실 수 있나요? 봐요, 기본적으로 침수와 화재경보, 사회복지 당국에 익명 민원, 주방의 바퀴벌레, 침실에서 물건 도난까지 있었어요."
+    ],
+    [
+     "And then, last week, it got REALLY nasty.",
+     "앤 덴, 라스트 위-크, 잇 갓 [강]리얼리 [강]나-스티.",
+     "그리고 지난주에는, 정말 지저분해졌어요."
+    ],
+    [
+     "Yep, it was our anniversary.",
+     "옙, 잇 워즈 아워 애니[강]v버서리.",
+     "그래, 우리 결혼기념일이었죠."
+    ],
+    [
+     "25 years, we've been together.",
+     "[강]트웬티-f파이v 이어즈, 위v 빈 투[강]게더.",
+     "25년을 함께했어요."
+    ],
+    [
+     "- Congratulations! - Mm.",
+     "- 컨그래추[강]레이션즈! - 음.",
+     "- 축하해요! - 음."
+    ],
+    [
+     "Only, somebody sent me this.",
+     "[강]오운리, [강]섬바디 센트 미 디스.",
+     "그런데 누군가 이걸 보냈어요."
+    ],
+    [
+     "A sympathy card.",
+     "어 [강]심퍼씨 카드.",
+     "조의 카드요."
+    ],
+    [
+     "I-I don't know who it was, but, as you can imagine, - it put quite a dampener on the day.",
+     "아이-아이 도운트 노우 후 잇 워즈, 벗, 애즈 유 캔 이[강]매진, - 잇 풋 콰이트 어 [강]댐프너 온 더 데이.",
+     "누가 보낸 건지는 몰라요, 하지만 상상하실 수 있겠지만, - 그날을 꽤 망쳤죠."
+    ],
+    [
+     "- Can I have that? - Yeah.",
+     "- 캔 아이 해v 댓? - 예아.",
+     "- 그거 좀 봐도 될까요? - 네."
+    ],
+    [
+     "You're welcome to it.",
+     "유어 [강]웰컴 투 잇.",
+     "가져가셔도 좋아요."
+    ],
+    [
+     "So, what do you think it is - some kind of industrial sabotage? Or a practical joke? If it's a joke, it's costing us thousands, as several residents - have chosen to leave.",
+     "소우, 왓 두 유 씽크 잇 이즈 - 섬 카인드 어v 인[강]더스터리얼 [강]새버타-즈? 오어 어 [강]프랙티컬 조우크? 이f 잇츠 어 조우크, 잇츠 [강]코스팅 어스 [강]싸우전즈, 애즈 [강]세v어럴 [강]레지던츠 - 해v [강]초우즌 투 리-v.",
+     "그래서, 이게 뭐라고 생각하세요 - 일종의 산업 방해 공작? 아니면 장난? 장난이라면, 수천 파운드가 나가고 있어요, 주민 몇 명이 - 떠나기로 했거든요."
+    ],
+    [
+     "- Well - If it's a joke, it's keeping me awake all night, as I wonder what they're plotting next.",
+     "- 웰 - 이f 잇츠 어 조우크, 잇츠 [강]키-핑 미 어[강]웨이크 올 나이트, 애즈 아이 [강]원더 왓 데어 [강]플로팅 넥스트.",
+     "- 뭐 - 장난이라면, 전 밤새 잠을 못 자요, 다음에 뭘 꾸미고 있을지 궁금해서요."
+    ],
+    [
+     "If it's a joke, well, then I'm screaming with laughter! I think we can really help you with this, can't we? We could, we could do some - Um, we could do - .",
+     "이f 잇츠 어 조우크, 웰, 덴 아임 [강]스크리밍 위드 [강]라f터! 아이 씽크 위 캔 [강]리얼리 헬프 유 위드 디스, 칸트 위? 위 쿠드, 위 쿠드 두 섬 - 엄, 위 쿠드 두 - .",
+     "장난이라면, 뭐, 나는 웃음에 몸부림치겠죠! 이 일, 저희가 정말 도와드릴 수 있겠네요, 그렇죠? 저희가, 뭘 좀 - 음, 저희가 할 수 있는 건 - ."
+    ],
+    [
+     "undercover - BOTH: .",
+     "[강]언더커v버 - 보우쓰: .",
+     "잠복 - [둘 다] ."
+    ],
+    [
+     "surveillance.",
+     "서-[강]v베일런스.",
+     "감시요."
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "title": "새 간병인 로넌 · 요양원의 하루",
+   "tab": "③ 로넌",
+   "sents": [
+    [
+     "- Oh, you've got to be careful.",
+     "- 오우, 유v 갓 투 비 [강]케어f풀.",
+     "- 오, 조심해야 해요."
+    ],
+    [
+     "I mean, it is a home, and some of our residents have a nervous disposition.",
+     "아이 민, 잇 이즈 어 호움, 앤 섬 어v 아워 [강]레지던츠 해v 어 [강]너-v버스 디스퍼[강]지션.",
+     "여긴 요양원이고, 주민 중 일부는 신경이 예민하시거든요."
+    ],
+    [
+     "It would need to be someone quite delicate.",
+     "잇 우드 니-드 투 비 [강]섬원 콰이트 [강]델리컷.",
+     "꽤 섬세한 사람이어야 할 거예요."
+    ],
+    [
+     "Would anyone care for some liquid refreshment? Earl Grey? Cafe au lait? Horlicks malted milk? Does anyone have the remote control, or shall we just sit here and die of boredom? Er, right, everyone! I've got someone I'd like you to meet.",
+     "우드 [강]에니원 케어 f포 섬 [강]리퀴드 리[강]f프레쉬먼트? 어-얼 [강]그레이? [강]캐f페이 오 레이? [강]호를릭스 [강]모-울티드 밀크? 더즈 [강]에니원 해v 더 리[강]모웃 컨[강]트로울, 오어 샬 위 저스트 싯 히어 앤 다이 어v [강]보-덤? 어, 라이트, [강]에v리원! 아이v 갓 [강]섬원 아이드 라이크 유 투 미-트.",
+     "마실 것 좀 드실래요? 얼 그레이? 카페 오레? 호릭스 맥아유? 리모컨 가진 분 있나요, 아니면 그냥 여기 앉아서 지루해 죽을까요? 어, 그래요, 여러분! 소개할 사람이 있어요."
+    ],
+    [
+     "Is it Kim Kardashian? No, Mr Falstaff, it is not.",
+     "이즈 잇 킴 카다[강]시언? 노우, [강]미스터 [강]f팔스태f, 잇 이즈 낫.",
+     "킴 카다시안인가요? 아니에요, 팔스태프 씨, 아닙니다."
+    ],
+    [
+     "- Ah, well, I'm not interested.",
+     "- 아, 웰, 아임 낫 [강]인터레스티드.",
+     "- 아, 뭐, 관심 없어요."
+    ],
+    [
+     "- This is, er, Ronan.",
+     "- 디스 이즈, 어, [강]로넌.",
+     "- 이쪽은, 어, 로넌이에요."
+    ],
+    [
+     "He's a trainee care assistant, and I know you're going to make him very welcome.",
+     "히즈 어 [강]트레이니- 케어 어[강]시스턴트, 앤 아이 노우 유어 [강]고잉 투 메이크 힘 [강]v베리 [강]웰컴.",
+     "수습 간병 보조원이고, 여러분이 아주 반갑게 맞아 주실 거라 믿어요."
+    ],
+    [
+     "Welcome to God's waiting room.",
+     "[강]웰컴 투 갓 [강]웨이팅 룸.",
+     "'신의 대기실'에 온 걸 환영합니다."
+    ],
+    [
+     "Hello! Hello! - Hello! - Hello! - Hello! He's nice.",
+     "헬[강]로우! 헬[강]로우! - 헬[강]로우! - 헬[강]로우! - 헬[강]로우! 히즈 나이스.",
+     "안녕! 안녕! - 안녕! - 안녕! - 안녕! 귀엽네요."
+    ],
+    [
+     "Is there something wrong with your glasses, son? Och, no.",
+     "이즈 데어 [강]섬씽 롱 위드 유어 [강]글라-시즈, [강]선? 옥, 노우.",
+     "안경에 뭐 문제라도 있니, 총각? 아, 아니요."
+    ],
+    [
+     "Just a bit new.",
+     "저스트 어 빗 뉴.",
+     "아직 좀 새거라서요."
+    ],
+    [
+     "Still having to wear them in.",
+     "스틸 [강]해v잉 투 웨어 뎀 인.",
+     "아직 길이 안 들었어요."
+    ],
+    [
+     "- Sorry I'm late, everyone.",
+     "- [강]소리 아임 레이트, [강]에v리원.",
+     "- 늦어서 죄송해요, 여러분."
+    ],
+    [
+     "- You are.",
+     "- 유 아.",
+     "- 늦었어요."
+    ],
+    [
+     "And I'll deduct it from your wages.",
+     "앤 아일 디[강]덕트 잇 f프롬 유어 [강]웨이지즈.",
+     "월급에서 공제할게요."
+    ],
+    [
+     "Er, this is Ronan.",
+     "어, 디스 이즈 [강]로넌.",
+     "어, 로넌이에요."
+    ],
+    [
+     "Er, he'll be working alongside you.",
+     "어, 힐 비 [강]워-킹 어[강]롱사이드 유.",
+     "어, 당신 옆에서 일하게 될 거예요."
+    ],
+    [
+     "Oh.",
+     "오우.",
+     "아."
+    ],
+    [
+     "Hello.",
+     "헬[강]로우.",
+     "안녕하세요."
+    ],
+    [
+     "I've got cakes, everybody.",
+     "아이v 갓 케이크스, [강]에v리바디.",
+     "케이크 좀 가져왔어요, 여러분."
+    ],
+    [
+     "Would you like one, Mr Woodham? Oh, not that one! That's for Mrs Pincott.",
+     "우드 유 라이크 원, [강]미스터 [강]우드험? 오우, 낫 댓 원! 댓츠 f포 [강]미시즈 [강]핑콧.",
+     "하나 드실래요, 우드햄 씨? 오, 그거 말고요! 그건 핀콧 부인 거예요."
+    ],
+    [
+     "It's got arsenic in it.",
+     "잇츠 갓 [강]아-스닉 인 잇.",
+     "비소가 들어 있어요."
+    ],
+    [
+     "So, may I tempt you to some passion fruit drizzle cake? Soozie, I do need to think about my girth.",
+     "소우, 메이 아이 템트 유 투 섬 [강]패션 [강]f프루-트 [강]드리즐 케이크? [강]수-지, 아이 두 니-드 투 씽크 어[강]바웃 마이 거-쓰.",
+     "자, 패션프루트 드리즐 케이크 좀 드셔 보실래요? 수지, 전 허리둘레를 좀 신경 써야 한단 말이죠."
+    ],
+    [
+     "There's nothing wrong with having something to hold on to! THEY CHUCKLE Hello, son! Oh, you do need to do something about those glasses.",
+     "데어즈 [강]너씽 롱 위드 [강]해v잉 [강]섬씽 투 호울드 온 투! 데이 [강]처클 헬[강]로우, [강]선! 오우, 유 두 니-드 투 두 [강]섬씽 어[강]바웃 도우즈 [강]글라-시즈.",
+     "붙잡을 게 있다는 건 나쁜 게 아니에요! [낄낄] 안녕, 총각! 오, 그 안경 좀 어떻게 해야겠는데."
+    ],
+    [
+     "Mr Pincott, why don't you lend him some of your toupee tape? Oh, very amusing, Mr Falstaff.",
+     "[강]미스터 [강]핑콧, 와이 도운트 유 렌드 힘 섬 어v 유어 [강]투-페이 [강]테입? 오우, [강]v베리 어[강]뮤-징, [강]미스터 [강]f팔스태f.",
+     "핀콧 씨, 가발 테이프 좀 빌려줘요? 오, 참 재미있네요, 팔스태프 씨."
+    ],
+    [
+     "- What are you doing here? - I was just leaving.",
+     "- 왓 아 유 [강]두잉 히어? - 아이 워즈 저스트 [강]리-v잉.",
+     "- 여기서 뭐 하는 거예요? - 막 나가려던 참이었어요."
+    ],
+    [
+     "CAMERA SHUTTER CLICKS Hello! I'm Ronan.",
+     "[강]캐머러 [강]셔터 클릭스 헬[강]로우! 아임 [강]로넌.",
+     "[카메라 셔터 소리] 안녕하세요! 저는 로넌입니다."
+    ],
+    [
+     "- I'm a care assistant.",
+     "- 아임 어 케어 어[강]시스턴트.",
+     "- 간병 보조원이에요."
+    ],
+    [
+     "- So? I was just wondering if I could put my prawn vol-au-vents in your fridge? I will not allow YOUR lunchbox in my sterile area.",
+     "- 소우? 아이 워즈 저스트 [강]원더링 이f 아이 쿠드 풋 마이 f프로-은 v볼-오-[강]방 인 유어 f프리즈? 아이 윌 낫 어[강]라우 유어 [강]런치박스 인 마이 [강]스테라일 [강]에어리어.",
+     "- 그래서요? 새우 볼로방을 냉장고에 넣어도 될까 해서요? 당신 도시락은 내 위생 구역에 넣을 수 없어요."
+    ],
+    [
+     "Fair enough.",
+     "[강]f페어 이[강]너f.",
+     "그럼요."
+    ],
+    [
+     "I suppose you're quite meticulous about food hygiene.",
+     "아이 서[강]포우즈 유어 콰이트 미[강]티큘러스 어[강]바웃 f푸-드 [강]하이지-은.",
+     "식품 위생에 꽤 철저하신가 보네요."
+    ],
+    [
+     "I'm incredibly busy.",
+     "아임 인[강]크레더블리 [강]비지.",
+     "전 엄청 바쁘거든요."
+    ],
+    [
+     "I've got 32 portions of soup to prepare, and Who let that furry freak in here?! - Ronan! - Furry little stink-bag! - Mr Bull's made a mess of his colostomy bag.",
+     "아이v 갓 [강]써-티-투- [강]f포-션즈 어v 수프 투 프리[강]페어, 앤 후 렛 댓 [강]f퍼리 f프리-크 인 히어?! - [강]로넌! - [강]f퍼리 [강]리틀 [강]스팅크 [강]백! - [강]미스터 불즈 메이드 어 메스 어v 히즈 컬[강]로스터미 백.",
+     "수프 32인분을 준비해야 하고, 그리고 누가 저 털복숭이 괴물을 여기 들였어?! - 로넌! - 털복숭이 똥싸개! - 불 씨가 장루 주머니를 엉망으로 만들었어요."
+    ],
+    [
+     "Will you help me sort it? KNIFE CLATTERS They make me do things that I am really not designed to do.",
+     "윌 유 헬프 미 소-트 잇? 나이f [강]클래터즈 데이 메이크 미 두 씽즈 댓 아이 앰 [강]리얼리 낫 디[강]자인드 투 두.",
+     "정리 좀 도와줄래요? [칼 쏟아지는 소리] 사람들이 제가 정말 하도록 만들어지지 않은 일을 시켜요."
+    ],
+    [
+     "So, what have you found out? This is the chef.",
+     "소우, 왓 해v 유 f파운드 아웃? 디스 이즈 더 셰f.",
+     "그래서, 뭘 알아냈어요? 이쪽은 요리사예요."
+    ],
+    [
+     "Ian McClurgy.",
+     "[강]이언 맥[강]클러기.",
+     "이안 맥러기."
+    ],
+    [
+     "Makes Gordon Ramsay look quite cuddly.",
+     "메익스 [강]고-던 [강]램지 룩 콰이트 [강]커들리.",
+     "고든 램지가 꽤 다정해 보이게 만들죠."
+    ],
+    [
+     "I've not got any actual dirt on him, but he is behind on his food hygiene.",
+     "아이v 낫 갓 [강]에니 [강]액추얼 더-트 온 힘, 벗 히 이즈 비[강]하인드 온 히즈 f푸-드 [강]하이지-은.",
+     "결정적인 약점은 없지만, 식품 위생 점검은 밀린 상태예요."
+    ],
+    [
+     "Look.",
+     "룩.",
+     "봐요."
+    ],
+    [
+     "Only goes up to 2015.",
+     "[강]오운리 고우즈 업 투 [강]투- 사우전드 앤 [강]f피f틴.",
+     "2015년까지만 있네요."
+    ],
+    [
+     "Ah.",
+     "아.",
+     "아."
+    ],
+    [
+     "I've got a friend in Environmental Health - could look into that for us.",
+     "아이v 갓 어 f프렌드 인 인v아이런[강]멘털 헬쓰 - 쿠드 룩 [강]인투 댓 f포 어스.",
+     "환경보건 쪽에 친구가 있어요 - 조사해 달라고 할 수 있죠."
+    ]
+   ]
+  },
+  {
+   "part": 4,
+   "title": "숨겨진 카메라 · 계단 리프트 소동",
+   "tab": "④ 계단 리프트",
+   "sents": [
+    [
+     "- Now, get ready to scream.",
+     "- 나우, 겟 [강]레디 투 스크리-므.",
+     "- 자, 비명 지를 준비하세요."
+    ],
+    [
+     "- Aw! - Really? Well, it's hardly a street rat from the sewers, is it, eh? Huh? More like a fluffy rodent from a pet shop.",
+     "- 오! - [강]리얼리? 웰, 잇츠 [강]하들리 어 [강]스트리-트 랫 f프롬 더 [강]슈-어즈, 이즈 잇, 에? 허? 모어 라이크 어 [강]f플러f피 [강]로우던트 f프롬 어 펫 숍.",
+     "- 와! - 정말요? 뭐, 하수구 쥐 같은 건 아니잖아요, 그렇죠? 흠? 애완동물 가게의 복슬복슬한 설치류에 가깝죠."
+    ],
+    [
+     "Which means somebody probably planted it there.",
+     "위치 민즈 [강]섬바디 [강]프로버블리 [강]f플랜티드 잇 데어.",
+     "그러니 누군가 일부러 거기 놓았을 가능성이 크죠."
+    ],
+    [
+     "Maybe the same someone who's been messing with the electrics.",
+     "[강]메이비 더 세임 [강]섬원 후-즈 빈 [강]메싱 위드 더 이[강]렉트릭스.",
+     "전기 설비를 망가뜨린 그 누군가와 같은 사람일 수도 있고요."
+    ],
+    [
+     "Speaking of electricity Soozie Honeywell, care assistant.",
+     "[강]스피-킹 어v 일렉[강]트리시티 [강]수-지 [강]허니웰, 케어 어[강]시스턴트.",
+     "전기 얘기가 나왔으니, 수지 허니웰, 간병 보조원."
+    ],
+    [
+     "She's worked there six years.",
+     "쉬즈 워-크트 데어 식스 이어즈.",
+     "거기서 6년 일했어요."
+    ],
+    [
+     "This morning, she popped into Mr Pincott's office, and THIS happened Dun, dun, durrr! What is it? A torrid affair or some kind of complicated - medical procedure? - Well, it was hard to tell.",
+     "디스 [강]모-닝, 쉬 팝트 [강]인투 [강]미스터 [강]핑콧츠 [강]오f피스, 앤 디스 [강]해픈드 던, 던, 두어! 왓 이즈 잇? 어 [강]토리드 어[강]f페어 오어 섬 카인드 어v [강]콤플리케이티드 - [강]메디컬 f프러[강]시-저? - 웰, 잇 워즈 하-드 투 텔.",
+     "오늘 아침 그녀가 핀콧 씨 사무실에 쏙 들어갔는데, 이런 일이! 둔, 둔, 두언! 뭐예요? 불륜 관계? 아니면 복잡한 - 의료 처치? - 뭐, 구분이 어렵더군요."
+    ],
+    [
+     "We were interrupted by another resident.",
+     "위 워 인터[강]럽티드 바이 어[강]나더 [강]레지던트.",
+     "다른 주민이 끼어들어서 중단됐어요."
+    ],
+    [
+     "So, all these things that are going wrong Is someone trying to get at Shady Nook, or have they got it in for Mrs Pincott - possibly because they want her husband? - Right, everyone.",
+     "소우, 올 디-즈 씽즈 댓 아 [강]고잉 롱 이즈 [강]섬원 [강]트라이잉 투 겟 앳 [강]셰이디 눅, 오어 해v 데이 갓 잇 인 f포 [강]미시즈 [강]핑콧 - [강]포서블리 비[강]코즈 데이 원트 허 [강]허즈번드? - 라이트, [강]에v리원.",
+     "그래서, 벌어지는 이 모든 일들은 누군가 셰이디 누크를 노리는 걸까요, 아니면 핀콧 부인에게 원한이 있는 걸까요 - 어쩌면 남편을 원해서? - 그래요, 여러분."
+    ],
+    [
+     "- SHE CLAPS HER HANDS.",
+     "- 쉬 클랩스 허 핸즈.",
+     "- [손뼉 두 번]"
+    ],
+    [
+     "Can I have your attention, please? I've a very unpleasant announcement to make.",
+     "캔 아이 해v 유어 어[강]텐션, 플리-즈? 아이v 어 [강]v베리 언[강]플레전트 어[강]나운스먼트 투 메이크.",
+     "잠깐 주목해 주시겠어요? 아주 불쾌한 소식을 전해야 해서요."
+    ],
+    [
+     "In the small hours of this morning, someone - and you know who you are - did something truly unspeakable on the stairlift.",
+     "인 더 [강]스몰 [강]아워즈 어v 디스 [강]모-닝, [강]섬원 - 앤 유 노우 후 유 아 - 디드 [강]섬씽 [강]트루-리 언[강]스피-커블 온 더 [강]스테어리f트.",
+     "오늘 새벽에 누군가 - 누군지 본인은 알겠죠 - 계단 리프트 위에서 정말 말로 다 못 할 짓을 했어요."
+    ],
+    [
+     "It was not an accident.",
+     "잇 워즈 낫 언 [강]액시던트.",
+     "사고가 아니었어요."
+    ],
+    [
+     "The individual pieces had been arranged to make a smiley face.",
+     "더 인디[강]v비주얼 [강]피-시즈 해드 빈 어[강]레인지드 투 메이크 어 [강]스마일리 f페이스.",
+     "조각들을 배열해서 웃는 얼굴을 만들어 놨어요."
+    ],
+    [
+     "But I am not smiling.",
+     "벗 아이 앰 낫 [강]스마일링.",
+     "하지만 저는 웃고 있지 않아요."
+    ],
+    [
+     "So who did it? Which of you is responsible for giving me six months of sleepless nights, and turning my fingernails into bloody stumps? Was it the cat? Very funny, Mr Falstaff.",
+     "소우 후 디드 잇? 위치 어v 유 이즈 리[강]스폰서블 f포 [강]기v잉 미 식스 먼쓰 어v [강]슬리-프리스 나이츠, 앤 [강]터-닝 마이 [강]f핑거네일즈 [강]인투 [강]블러디 스텀프스? 워즈 잇 더 [강]캣? [강]v베리 [강]f퍼니, [강]미스터 [강]f팔스태f.",
+     "그래서 누가 했죠? 6개월 동안 저를 잠 못 이루게 하고, 제 손톱을 피투성이로 깎아 놓은 게 누구죠? 고양이였나요? 아주 재미있네요, 팔스태프 씨."
+    ],
+    [
+     "No, it isn't! Our business is being destroyed - it's not funny.",
+     "노우, 잇 [강]이즌트! 아워 [강]비즈니스 이즈 [강]비잉 디[강]스트로이드 - 잇츠 낫 [강]f퍼니.",
+     "아니요, 안 웃겨요! 우리 사업이 무너지고 있다고요 - 웃길 일이 아니에요."
+    ],
+    [
+     "I had a pearl necklace stolen from my room.",
+     "아이 해드 어 퍼-얼 [강]네클리스 [강]스토울런 f프롬 마이 룸.",
+     "제 방에서 진주 목걸이를 도둑맞았어요."
+    ],
+    [
+     "That's not funny.",
+     "댓츠 낫 [강]f퍼니.",
+     "그건 웃긴 일이 아니에요."
+    ],
+    [
+     "But you are so keen on being Mr Nice Guy, that you end up being Mr Useless Waste of Space.",
+     "벗 유 아 소우 킨 온 [강]비잉 [강]미스터 나이스 가이, 댓 유 엔드 업 [강]비잉 [강]미스터 [강]유-슬리스 웨이스트 어v [강]스페이스.",
+     "하지만 당신은 '좋은 사람'으로 보이려고 너무 애쓰다가 '쓸모없는 공간 낭비'가 되고 말았어요."
+    ],
+    [
+     "You can't let her speak to you like that.",
+     "유 칸트 렛 허 스피-크 투 유 라이크 댓.",
+     "그녀가 당신한테 그렇게 말하게 두면 안 되죠."
+    ],
+    [
+     "Do you know, I did hear someone creeping about.",
+     "두 유 노우, 아이 디드 히어 [강]섬원 [강]크리-핑 어[강]바웃.",
+     "있잖아요, 누군가 살금살금 다니는 소리를 들었어요."
+    ],
+    [
+     "It was just like last week, when I heard 'em climbing on the roof.",
+     "잇 워즈 저스트 라이크 라스트 위-크, 웬 아이 허-드 '엄 [강]클라이밍 온 더 [강]루-f.",
+     "지난주에 지붕 위를 기어오르는 소리를 들었을 때랑 똑같아요."
+    ],
+    [
+     "We've been through that, Mrs Bentley.",
+     "위v 빈 쓰루 댓, [강]미시즈 [강]벤틀리.",
+     "그건 이미 얘기했잖아요, 벤틀리 부인."
+    ],
+    [
+     "It was just a bad dream.",
+     "잇 워즈 저스트 어 배드 드림.",
+     "그냥 나쁜 꿈이었어요."
+    ],
+    [
+     "Well, I'm not surprised people are hearing things.",
+     "웰, 아임 낫 서[강]프라이즈드 [강]피-플 아 [강]히어링 씽즈.",
+     "뭐, 사람들이 헛것을 듣는 게 이상하지도 않네요."
+    ],
+    [
+     "The Pincotts run this place like a prison camp.",
+     "더 [강]핑콧츠 런 디스 [강]플레이스 라이크 어 [강]프리즌 캠프.",
+     "핀콧 부부는 여길 수용소처럼 굴려요."
+    ]
+   ]
+  },
+  {
+   "part": 5,
+   "title": "오믈렛 점심 · 그리고 추락",
+   "tab": "⑤ 추락",
+   "sents": [
+    [
+     "OK, well, I know things have been a bit weird recently, but, just like the stairlift, we can rise above it.",
+     "오우[강]케이, 웰, 아이 노우 씽즈 해v 빈 어 빗 [강]위어드 [강]리-슨틀리, 벗, 저스트 라이크 더 [강]스테어리f트, 위 캔 라이즈 어[강]보브 잇.",
+     "좋아요, 최근에 좀 이상한 일이 있었던 거 알아요. 하지만 계단 리프트처럼, 우린 그 위로 올라설 수 있어요."
+    ],
+    [
+     "So let's just all put on a big smiley face.",
+     "소우 렛츠 저스트 올 풋 온 어 빅 [강]스마일리 f페이스.",
+     "그러니 다 같이 큰 웃는 얼굴을 지어 봐요."
+    ],
+    [
+     "CHUCKLING Are you not eating, Mrs Bentley? I thought I'd just push it round the plate and hope it evaporates.",
+     "[강]처클링 아 유 낫 [강]이-팅, [강]미시즈 [강]벤틀리? 아이 쏫 아이드 저스트 푸시 잇 라운드 더 [강]플레이트 앤 호우프 잇 이[강]v배퍼레이트스.",
+     "[낄낄] 안 드세요, 벤틀리 부인? 그냥 접시 위로 밀어 두면 증발하겠지 싶었어요."
+    ],
+    [
+     "I know how you feel.",
+     "아이 노우 하우 유 f필.",
+     "기분이 어떤지 알아요."
+    ],
+    [
+     "It's been a funny few days.",
+     "잇츠 빈 어 [강]f퍼니 f퓨 데이즈.",
+     "며칠 사이 참 별일이었죠."
+    ],
+    [
+     "You can't possibly know how I feel.",
+     "유 칸트 [강]포서블리 노우 하우 아이 f필.",
+     "내 기분을 당신이 알 리 없죠."
+    ],
+    [
+     "Oh, nice of you to try.",
+     "오우, 나이스 어v 유 투 트라이.",
+     "아, 이해하려고 해 주셔서 고마워요."
+    ],
+    [
+     "What is this muck? Omelette! It says on the menu, \"quiche\".",
+     "왓 이즈 디스 먹? [강]오믈렛! 잇 세즈 온 더 [강]메뉴-, \"키-시\".",
+     "이게 무슨 괴물 같은 거예요? 오믈렛! 메뉴엔 '키시'라고 적혀 있는데."
+    ],
+    [
+     "- Well, things change.",
+     "- 웰, 씽즈 [강]체인지.",
+     "- 뭐, 상황이 변하죠."
+    ],
+    [
+     "- Is there an alternative? Starvation.",
+     "- 이즈 데어 언 올[강]터너티v? 스터[강]v베이션.",
+     "- 대안이 있나요? 굶기요."
+    ],
+    [
+     "HE CLEARS HIS THROA Are you any nearer to knowing who's behind this? We do have some theories.",
+     "히 클리어즈 히즈 [강]쓰로우트 아 유 [강]에니 [강]니어러 투 [강]노우잉 후-즈 비[강]하인드 디스? 위 두 해v 섬 [강]씨어리즈.",
+     "[목을 가다듬음] 배후가 누구인지 좀 알아내셨어요? 이론은 몇 가지 있어요."
+    ],
+    [
+     "Well, PLEASE find out soon.",
+     "웰, 플리-즈 f파인드 아웃 수-은.",
+     "뭐, 제발 빨리 알아내 주세요."
+    ],
+    [
+     "- My wife is impossible to live with.",
+     "- 마이 와이f 이즈 임[강]포시블 투 [강]리v 위드.",
+     "- 제 아내는 함께 살기 불가능한 사람이에요."
+    ],
+    [
+     "- Yes, where is she? - I was hoping to - Was that an asteroid? Are we being invaded? Penelope? Penelope! So, do you do you think she fell, or? I think she was pushed.",
+     "- 예스, 웨어 이즈 쉬? - 아이 워즈 [강]호우핑 투 - 워즈 댓 언 [강]애스터로이드? 아 위 [강]비잉 인[강]v베이디드? 페[강]넬로피? 페[강]넬로피! 소우, 두 유 두 유 씽크 쉬 f펠, 오어? 아이 씽크 쉬 워즈 푸쉬트.",
+     "- 그래요, 어디 계시죠? - 저는 - 혹시 소행성인가요? 침공당하는 건가요? 페넬로피? 페넬로피! 그래서, 떨어졌다고 보시나요, 아니면? 밀렸다고 봐요."
+    ],
+    [
+     "See the wound on the side of her head? - Yeah.",
+     "시 더 우-은드 온 더 사이드 어v 허 헤드? - 예아.",
+     "머리 옆 상처 보여요? - 네."
+    ],
+    [
+     "- Shouldn't be able to see that.",
+     "- [강]슈든트 비 [강]에이블 투 시 댓.",
+     "- 보여서는 안 될 텐데."
+    ],
+    [
+     "Any impact wound would be on the underside of the body.",
+     "[강]에니 [강]임팩트 우-은드 우드 비 온 더 [강]언더사이드 어v 더 [강]보디.",
+     "충격 상처라면 몸 아래쪽에 있어야 해요."
+    ],
+    [
+     "Now, I think she was attacked first, pushed later.",
+     "나우, 아이 씽크 쉬 워즈 어[강]택트 f퍼-스트, 푸쉬트 [강]레이-터.",
+     "지금 보기엔 먼저 공격당하고, 나중에 밀린 것 같아요."
+    ],
+    [
+     "- So possibly the biggest mystery here is - Yes? .",
+     "- 소우 [강]포서블리 더 [강]비기스트 [강]미스터리 히어 이즈 - 예스? .",
+     "- 그래서 여기서 가장 큰 미스터리는 아마 - 네? ."
+    ],
+    [
+     "how did you get here before me? Er, this woman was our client.",
+     "하우 디드 유 겟 히어 비[강]f포 미? 어, 디스 [강]우먼 워즈 아워 클라[강]이언트.",
+     "어떻게 나보다 먼저 여기 온 거죠? 어, 이 여성분이 우리 의뢰인이었어요."
+    ],
+    [
+     "She thought that someone was trying to destroy her business.",
+     "쉬 쏫 댓 [강]섬원 워즈 [강]트라이잉 투 디[강]스트로이 허 [강]비즈니스.",
+     "누군가 자기 사업을 망가뜨리려 한다고 생각했죠."
+    ],
+    [
+     "Oh, except they destroyed her.",
+     "오우, 익[강]셉트 데이 디[강]스트로이드 허.",
+     "아, 그런데 그쪽이 그녀를 망가뜨렸네요."
+    ],
+    [
+     "- Any idea who was behind the sabotage? - We're working on it.",
+     "- [강]에니 아이[강]디어 후 워즈 비[강]하인드 더 [강]새버타-즈? - 위어 [강]워-킹 온 잇.",
+     "- 방해 공작 배후에 누가 있는지 짚이는 거 있어요? - 조사 중이에요."
+    ]
+   ]
+  },
+  {
+   "part": 6,
+   "title": "지붕 위의 조사 · 이상한 남자",
+   "tab": "⑥ 지붕",
+   "sents": [
+    [
+     "Well, the thing is, everyone who lives and works here has got a cast-iron alibi.",
+     "웰, 더 씽 이즈, [강]에v리원 후 라이v즈 앤 워-크스 히어 해즈 갓 어 [강]캐스트 [강]아이언 [강]앨리바이.",
+     "뭐, 문제는, 여기 살고 일하는 모든 사람에게 완벽한 알리바이가 있다는 거예요."
+    ],
+    [
+     "They were behind that glass, eating omelettes.",
+     "데이 워 비[강]하인드 댓 글라-스, [강]이-팅 [강]오믈렛츠.",
+     "다들 저 유리 뒤에서 오믈렛을 먹고 있었어요."
+    ],
+    [
+     "- I think I'm going to check the roof.",
+     "- 아이 씽크 아임 [강]고잉 투 첵 더 [강]루-f.",
+     "- 전 지붕 좀 확인해 보려고요."
+    ],
+    [
+     "- I really don't think so.",
+     "- 아이 [강]리얼리 도운트 씽크 소우.",
+     "- 정말 그럴 필요는 없을 것 같은데요."
+    ],
+    [
+     "Hello.",
+     "헬[강]로우.",
+     "안녕하세요."
+    ],
+    [
+     "I just wondered if anyone wants any tea, or coffee, or Er, actually, could you help me with something? I've never been up here before.",
+     "아이 저스트 [강]원더드 이f [강]에니원 원츠 [강]에니 티, 오어 [강]커f피, 오어 어, [강]액추얼리, 쿠드 유 헬프 미 위드 [강]섬씽? 아이v [강]네v어 빈 업 히어 비[강]f포.",
+     "차나 커피 필요하신 분 계신가요, 아니면 어, 실은, 뭐 좀 도와주실 수 있나요? 여기 올라와 본 적이 없어서요."
+    ],
+    [
+     "I didn't even know we had a roof.",
+     "아이 [강]디든트 [강]이v븐 노우 위 해드 어 [강]루-f.",
+     "우리한테 지붕이 있는지도 몰랐어요."
+    ],
+    [
+     "I mean, obviously I knew there had to be something on top - I just didn't think you could go on it.",
+     "아이 민, [강]오v비어슬리 아이 뉴 데어 해드 투 비 [강]섬씽 온 [강]탑 - 아이 저스트 [강]디든트 씽크 유 쿠드 고우 온 잇.",
+     "그러니까, 위에 뭐가 있긴 해야 한다는 건 알았는데 - 올라갈 수 있는 줄은 몰랐어요."
+    ],
+    [
+     "Don't go so far, please.",
+     "도운트 고우 소우 f파, 플리-즈.",
+     "너무 멀리 가지 마세요, 부탁이에요."
+    ],
+    [
+     "So, erm, could anyone have got up here? I suppose they could.",
+     "소우, 엄, 쿠드 [강]에니원 해v 갓 업 히어? 아이 서[강]포우즈 데이 쿠드.",
+     "그래서, 음, 여기 누가 올라올 수 있었을까요? 그럴 수도 있겠죠."
+    ],
+    [
+     "Not the ones with Zimmer frames, obviously.",
+     "낫 더 원즈 위드 [강]지머 f프레임즈, [강]오v비어슬리.",
+     "보행기 쓰시는 분들은 당연히 아니고요."
+    ],
+    [
+     "And when did you last see Mrs Pincott? Half an hour ago.",
+     "앤 웬 디드 유 라스트 시 [강]미시즈 [강]핑콧? 하-f 언 [강]아워 어[강]고우.",
+     "핀콧 부인은 마지막으로 언제 보셨어요? 30분 전이요."
+    ],
+    [
+     "She fell off the roof.",
+     "쉬 f펠 오f 더 [강]루-f.",
+     "지붕에서 떨어졌어요."
+    ],
+    [
+     "I'm aware of that.",
+     "아임 어[강]웨어 어v 댓.",
+     "그런 건 알고 있어요."
+    ],
+    [
+     "When did you last see her alive? Oh, this morning.",
+     "웬 디드 유 라스트 시 허 어[강]라이v? 오우, 디스 [강]모-닝.",
+     "살아 계신 걸 마지막으로 본 게 언제죠? 아, 오늘 아침이요."
+    ],
+    [
+     "She had a big meeting about everything that's going on around here.",
+     "쉬 해드 어 빅 [강]미-팅 어[강]바웃 [강]에v리씽 댓츠 [강]고잉 온 어[강]라운드 히어.",
+     "여기서 벌어지는 모든 일에 대해 큰 회의가 있었어요."
+    ],
+    [
+     "So, would you say anyone had a grudge against her? Why are you saying that? Do you think she was? m*rder*d? No! - I'm afraid it does look that way.",
+     "소우, 우드 유 세이 [강]에니원 해드 어 그러지 어[강]겐스트 허? 와이 아 유 [강]세잉 댓? 두 유 씽크 쉬 워즈? [강]머더*디-? 노우! - 아임 어[강]f프레이드 잇 더즈 룩 댓 웨이.",
+     "그래서, 누가 그녀에게 원한이 있다고 보세요? 왜 그런 말씀을요? 살해당했다고 생각하세요? 아니요! - 안타깝지만 그쪽으로 보여요."
+    ],
+    [
+     "- But who would, you know? Well, possibly the same person who's behind the sabotage - maybe your wife found out and threatened to take action.",
+     "- 벗 후 우드, 유 노우? 웰, [강]포서블리 더 세임 [강]퍼-슨 후-즈 비[강]하인드 더 [강]새버타-즈 - [강]메이비 유어 와이f f파운드 아웃 앤 [강]쓰레턴드 투 테이크 [강]액션.",
+     "- 하지만 누가 그러겠어요? 뭐, 방해 공작 배후의 같은 사람일 수도 있죠 - 어쩌면 부인이 알아채고 조치를 취하겠다고 위협했거나요."
+    ],
+    [
+     "How could they? We were all inside, having lunch.",
+     "하우 쿠드 데이? 위 워 올 인[강]사이드, [강]해v잉 런[강]치.",
+     "어떻게요? 우린 다 안에서 점심 먹고 있었는데."
+    ],
+    [
+     "That's what's puzzling me.",
+     "댓츠 왓츠 [강]퍼즐링 미.",
+     "그게 저를 당혹스럽게 하네요."
+    ],
+    [
+     "But if they can get away with it for three months without being detected We're going to do everything we can to find out who did this.",
+     "벗 이f 데이 캔 겟 어[강]웨이 위드 잇 f포 쓰리 먼쓰 위드[강]아웃 [강]비잉 디[강]텍티드 위어 [강]고잉 투 두 [강]에v리씽 위 캔 투 f파인드 아웃 후 디드 디스.",
+     "하지만 3개월 동안 들키지 않고 해낼 수 있다면, 저희는 이 일을 한 사람을 찾아내기 위해 최선을 다할 거예요."
+    ],
+    [
+     "Well, surely it's a matter for the police now? Well, your wife paid us for a week of surveillance.",
+     "웰, [강]슈어리 잇츠 어 [강]매터 f포 더 포[강]리-스 나우? 웰, 유어 와이f 페이드 어스 f포 어 위-크 어v 서-[강]v베일런스.",
+     "뭐, 이제 경찰 일이 아닌가요? 뭐, 부인께서 일주일 감시를 의뢰하셨어요."
+    ],
+    [
+     "And we can work in ways that the police can't.",
+     "앤 위 캔 워-크 인 웨이즈 댓 더 포[강]리-스 칸트.",
+     "그리고 저희는 경찰이 못 하는 방식으로 일할 수 있죠."
+    ],
+    [
+     "I see.",
+     "아이 시.",
+     "그렇군요."
+    ],
+    [
+     "Fair enough.",
+     "[강]f페어 이[강]너f.",
+     "알겠어요."
+    ],
+    [
+     "Frank? Oh, this doesn't sound good.",
+     "f프랭크? 오우, 디스 [강]더즌트 사운드 굿.",
+     "프랭크? 오, 이건 안 좋은데."
+    ],
+    [
+     "- You know I put in that hidden camera? - Yes? - Someone else has hidden it.",
+     "- 유 노우 아이 풋 인 댓 [강]히든 [강]캐머러? - 예스? - [강]섬원 엘스 해즈 [강]히든 잇.",
+     "- 제가 숨긴 카메라 있는 거 알죠? - 네? - 다른 사람이 치워 버렸어요."
+    ],
+    [
+     "- PHONE RINGS.",
+     "- f포운 링즈.",
+     "- [전화 벨]"
+    ],
+    [
+     "Hello? You only had one job to do! - Yes, speaking.",
+     "헬[강]로우? 유 [강]오운리 해드 원 잡 투 두! - 예스, [강]스피-킹.",
+     "여보세요? 일 하나만 맡았잖아요! - 네, 말씀하세요."
+    ],
+    [
+     "- Rubbish! I've had to do bed baths and bed pans.",
+     "- [강]러비시! 아이v 해드 투 두 베드 바-쓰즈 앤 베드 팬즈.",
+     "- 개판이에요! 전 침대 목욕에 변기통까지 해야 했다고요."
+    ],
+    [
+     "It'll be a long time before I feel clean again.",
+     "이틀 비 어 롱 타임 비[강]f포 아이 f필 클린 어[강]겐.",
+     "다시 깨끗해지려면 한참 걸릴 거예요."
+    ],
+    [
+     "- Really? - So, who do you think took it? - I don't know for sure.",
+     "- [강]리얼리? - 소우, 후 두 유 씽크 툭 잇? - 아이 도운트 노우 f포 슈어.",
+     "- 정말요? - 그래서 누가 가져갔다고 보세요? - 확실하진 않아요."
+    ],
+    [
+     "- I see.",
+     "- 아이 시.",
+     "- 그렇군요."
+    ],
+    [
+     "- But like Quasimodo, I have a hunch.",
+     "- 벗 라이크 커지[강]모우도우, 아이 해v 어 헌치.",
+     "- 하지만 콰지모도처럼, 제 촉이 말해 주네요."
+    ],
+    [
+     "Well, thanks.",
+     "웰, 쌩크스.",
+     "뭐, 고마워요."
+    ],
+    [
+     "No, that's great.",
+     "노우, 댓츠 그레이트.",
+     "아니요, 좋아요."
+    ],
+    [
+     "Bye, Gavin, bye.",
+     "바이, [강]개v빈, 바이.",
+     "안녕, 개빈, 안녕."
+    ],
+    [
+     "- Who was that? - Gavin.",
+     "- 후 워즈 댓? - [강]개v빈.",
+     "- 방금 누구였어요? - 개빈."
+    ],
+    [
+     "- Did you hear him? - Yeah, he'll find them.",
+     "- 디드 유 히어 힘? - 예아, 힐 f파인드 뎀.",
+     "- 그의 말 들었어요? - 네, 걔가 찾아낼 거예요."
+    ],
+    [
+     "I've just found out something really interesting.",
+     "아이v 저스트 f파운드 아웃 [강]섬씽 [강]리얼리 [강]인트러스팅.",
+     "방금 아주 흥미로운 사실을 알았어요."
+    ]
+   ]
+  },
+  {
+   "part": 7,
+   "title": "요리사 심문 · 도벽과 살해 동기",
+   "tab": "⑦ 동기",
+   "sents": [
+    [
+     "Whoever's behind this sabotage must have a cupboard full of tricks.",
+     "후[강]에v버즈 비[강]하인드 디스 [강]새버타-즈 머스트 해v 어 [강]커버드 f풀 어v 트릭스.",
+     "이 방해 공작 배후에 있는 자는 트릭이 가득한 벽장을 가졌음이 틀림없어요."
+    ],
+    [
+     "Circuit breakers, live rodents Do you have a warrant to do that? Well, we can certainly get one.",
+     "[강]서-킷 [강]브레이커즈, [강]리v [강]로우던츠 두 유 해v 어 [강]워런트 투 두 댓? 웰, 위 캔 [강]서튼리 겟 원.",
+     "회로 차단기, 살아 있는 설치류… 그런 일 할 영장 있으세요? 뭐, 분명히 받아 올 수 있죠."
+    ],
+    [
+     "I thought you needed evidence of wrongdoing.",
+     "아이 쏫 유 [강]니-디드 [강]에v이던스 어v [강]롱두-잉.",
+     "위법의 증거가 있어야 한다고 생각했는데요."
+    ],
+    [
+     "Yeah, well, well, there's certainly been plenty of of evidence of wrongdoing in this kitchen.",
+     "예아, 웰, 웰, 데어즈 [강]서튼리 빈 [강]플렌티 어v 어v [강]에v이던스 어v [강]롱두-잉 인 디스 [강]키친.",
+     "그래요, 글쎄, 이 주방에는 위법의 증거가 넘쳐났죠."
+    ],
+    [
+     "Eight months ago, - three residents were admitted to hospital with listeria.",
+     "에이트 먼쓰 어[강]고우, - 쓰리 [강]레지던츠 워 애드[강]미티드 투 [강]호스피털 위드 리[강]스티어리어.",
+     "8개월 전에, - 주민 세 명이 리스테리아에 걸려 병원에 입원했어요."
+    ],
+    [
+     "- I know.",
+     "- 아이 노우.",
+     "- 알고 있어요."
+    ],
+    [
+     "They nearly died.",
+     "데이 [강]니얼리 다이드.",
+     "거의 죽을 뻔했죠."
+    ],
+    [
+     "Which is why they got rid of that chef and hired me.",
+     "위치 이즈 와이 데이 갓 리드 어v 댓 셰f 앤 [강]하이어드 미.",
+     "그래서 그 요리사를 내쫓고 저를 뽑은 거예요."
+    ],
+    [
+     "- What? - I've only been here for six months.",
+     "- 왓? - 아이v [강]오운리 빈 히어 f포 식스 먼쓰.",
+     "- 뭐라고요? - 전 여기 온 지 6개월밖에 안 됐어요."
+    ],
+    [
+     "How are you settling in? Well, there's been a lot of weird things going on.",
+     "하우 아 유 [강]세틀링 인? 웰, 데어즈 빈 어 랏 어v [강]위어드 씽즈 [강]고잉 온.",
+     "적응은 좀 되세요? 뭐, 이상한 일이 많이 벌어지고 있었어요."
+    ],
+    [
+     "The last few months have been a nightmare.",
+     "더 라스트 f퓨 먼쓰 해v 빈 어 [강]나이트메어.",
+     "지난 몇 달은 악몽이었죠."
+    ],
+    [
+     "But it's got nothing to do with me.",
+     "벗 잇츠 갓 [강]너씽 투 두 위드 미.",
+     "하지만 저와는 상관없는 일이에요."
+    ],
+    [
+     "- Sorry.",
+     "- [강]소리.",
+     "- 죄송합니다."
+    ],
+    [
+     "- Yes.",
+     "- 예스.",
+     "- 네."
+    ],
+    [
+     "Fine.",
+     "f파인.",
+     "괜찮아요."
+    ],
+    [
+     "Is there anything else you want to frame me for? Oh, I know - maybe I'm Lord Lucan! Room service? Hello? Hi-yah! h*! Hi-yah! Hee! Right there, son.",
+     "이즈 데어 [강]에니씽 엘스 유 원트 투 f프레임 미 f포? 오우, 아이 노우 - [강]메이비 아임 로-드 [강]루-컨! 룸 [강]서-v비스? 헬[강]로우? 하이[강]야-! 하! 하이[강]야-! 히-! 라이트 데어, [강]선.",
+     "또 뭐 누명 씌울 거 있나요? 아, 알겠다 - 어쩌면 내가 루컨 경일지도! 룸서비스요? 여보세요? 하이얍! 하! 하이얍! 히! 바로 거기 있구나, 총각."
+    ],
+    [
+     "Now, don't move or it could get very bloody, buddy.",
+     "나우, 도운트 무-v 오어 잇 쿠드 겟 [강]v베리 [강]블러디, [강]버디.",
+     "이제 움직이지 마, 그러다 피투성이가 될 수도 있으니까, 친구."
+    ],
+    [
+     "Now, then, what's your game? I suppose I waver between Scrabble and gin rummy.",
+     "나우, 덴, 왓츠 유어 게임? 아이 서[강]포우즈 아이 [강]웨이v버 비[강]트위-인 [강]스크래블 앤 진 [강]러미.",
+     "자, 그럼, 노림수가 뭐지? 전 스크래블이랑 진 러미 사이에서 흔들리는 중인데요."
+    ],
+    [
+     "Are you trying to be funny, sonny? Are you trying to tickle my ribs? Do you see yourself as a reincarnation of Arthur Askey? I just came in here to dust your drawers.",
+     "아 유 [강]트라이잉 투 비 [강]f퍼니, [강]서니? 아 유 [강]트라이잉 투 [강]티클 마이 립즈? 두 유 시 유어[강]셀f 애즈 어 리-인카-[강]네이션 어v [강]아-써 [강]애스키-? 아이 저스트 케임 인 히어 투 더스트 유어 드로-어즈.",
+     "웃기려는 거야, 젊은이? 내 갈비뼈를 간지럽히려고? 너 자신을 아서 애스키의 환생이라고 생각하나? 난 그냥 서랍 먼지나 털러 왔어요."
+    ],
+    [
+     "Why are you so interested in my drawers? - Well - I was in the Army, you know.",
+     "와이 아 유 소우 [강]인터레스티드 인 마이 드로-어즈? - 웰 - 아이 워즈 인 더 [강]아-미, 유 노우.",
+     "내 서랍에 왜 그렇게 관심이 많지? - 뭐 - 전 군대 출신이거든요."
+    ],
+    [
+     "Six months in the jungle, alongside the Gurkhas.",
+     "식스 먼쓰 인 더 [강]정글, 어[강]롱사이드 더 [강]거-커즈.",
+     "정글에서 6개월, 구르카 부대와 함께요."
+    ],
+    [
+     "Very good workers, the Gurkhas.",
+     "[강]v베리 굿 [강]워커즈, 더 [강]거-커즈.",
+     "구르카는 아주 훌륭한 일꾼들이죠."
+    ],
+    [
+     "They can bring a man to submission using only one finger.",
+     "데이 캔 브링 어 맨 투 서브[강]미션 [강]유-징 [강]오운리 원 [강]f핑거.",
+     "손가락 하나만으로 사람을 굴복시킬 수 있죠."
+    ],
+    [
+     "OK! OK, OK, OK, OK! I'm a detective! Oh, just don't tell anyone, please! Oh, so you're a d*ck, are you? I might have known.",
+     "오우[강]케이! 오우[강]케이, 오우[강]케이, 오우[강]케이, 오우[강]케이! 아임 어 디[강]텍티v! 오우, 저스트 도운트 텔 [강]에니원, 플리-즈! 오우, 소우 유어 어 딕, 아 유? 아이 마이트 해v 노운.",
+     "좋아요! 알겠어요! 전 탐정이에요! 제발 아무한테도 말하지 마세요! 아, 그러니까 당신 '형사(자지)'라는 거야? 알 만하네."
+    ],
+    [
+     "Sorry for bothering you.",
+     "[강]소리 f포 [강]보더링 유.",
+     "귀찮게 해서 죄송합니다."
+    ],
+    [
+     "What's this? I found it in a Christmas cr*cker.",
+     "왓츠 디스? 아이 f파운드 잇 인 어 [강]크리스머스 [강]크래커.",
+     "이게 뭐지? 크리스마스 크래커에서 찾았어요."
+    ],
+    [
+     "Hmm And this? And this? And this? So it turns out one of our residents, Mr Falstaff, is a kleptomaniac.",
+     "흠 앤 디스? 앤 디스? 앤 디스? 소우 잇 턴즈 아웃 원 어v 아워 [강]레지던츠, [강]미스터 [강]f팔스태f, 이즈 어 클렙터[강]메이니액.",
+     "흠, 그리고 이건? 이건? 이것도? 알고 보니 우리 주민 중 한 명인 팔스태프 씨가 도벽이 있더군요."
+    ],
+    [
+     "But wait till you see the footage.",
+     "벗 웨이트 틸 유 시 더 [강]f풋티지.",
+     "하지만 영상 보면 기절할걸요."
+    ],
+    [
+     "Naughty Mr Falstaff.",
+     "[강]노-티 [강]미스터 [강]f팔스태f.",
+     "못된 팔스태프 씨."
+    ],
+    [
+     "Here come the rezzies, for their din-dins.",
+     "히어 컴 더 [강]레지즈, f포 데어 딘-딘즈.",
+     "여기 어르신들이 밥 먹으러 오시네요."
+    ],
+    [
+     "And here comes the dynamite.",
+     "앤 히어 컴즈 더 [강]다이나마이트.",
+     "그리고 여기 다이너마이트 등장."
+    ],
+    [
+     "You have no right to talk to me like that! - What about my rights? My right to a peaceful life? - You want a peaceful life? OK, then.",
+     "유 해v 노우 라이트 투 토-크 투 미 라이크 댓! - 왓 어[강]바웃 마이 라이츠? 마이 라이트 투 어 [강]피-스f풀 라이f? - 유 원트 어 [강]피-스f풀 라이f? 오우[강]케이, 덴.",
+     "당신은 나한테 그렇게 말할 권리가 없어요! - 내 권리는요? 평화롭게 살 권리는? - 평화로운 삶을 원해? 좋아, 그럼."
+    ],
+    [
+     "Goodbye.",
+     "굿[강]바이.",
+     "잘 가."
+    ],
+    [
+     "I'm leaving you.",
+     "아임 [강]리-v잉 유.",
+     "난 당신을 떠나요."
+    ],
+    [
+     "Do you really think it's that easy?! Just you try, I will break you.",
+     "두 유 [강]리얼리 씽크 잇츠 댓 [강]이-지?! 저스트 유 트라이, 아이 윌 브레이크 유.",
+     "그렇게 쉬울 거라고 정말 생각해?! 해 봐, 널 부술 거야."
+    ],
+    [
+     "Any job you go for, I will spread the vilest of rumours about you.",
+     "[강]에니 잡 유 고우 f포, 아이 윌 [강]스프레드 더 [강]v바일리스트 어v [강]루-머즈 어[강]바웃 유.",
+     "어디에 취직하든, 난 가장 추악한 소문을 퍼뜨릴 거야."
+    ],
+    [
+     "Any relationship, I'll find a way to make your lives hell.",
+     "[강]에니 리[강]레이션십, 아일 f파인드 어 웨이 투 메이크 유어 라이v즈 [강]헬.",
+     "어떤 관계를 맺든, 난 너희 삶을 지옥으로 만들 방법을 찾을 거야."
+    ],
+    [
+     "You are nothing without me.",
+     "유 아 [강]너씽 위드[강]아웃 미.",
+     "너는 나 없이는 아무것도 아니야."
+    ],
+    [
+     "You are a pathetic, worthless little man.",
+     "유 아 어 퍼[강]세틱, [강]워-쓰리스 [강]리틀 맨.",
+     "넌 한심하고 가치 없는 작은 인간이야."
+    ],
+    [
+     "Well, there you are.",
+     "웰, 데어 유 아.",
+     "자, 여기 있네."
+    ],
+    [
+     "A clear and compelling motive for m*rder.",
+     "어 클리어 앤 컴[강]펠링 [강]모우티v f포 [강]머더.",
+     "살인의 명확하고 설득력 있는 동기."
+    ],
+    [
+     "Well done.",
+     "웰 던.",
+     "잘했어."
+    ],
+    [
+     "Mr Pincott.",
+     "[강]미스터 [강]핑콧.",
+     "핀콧 씨."
+    ],
+    [
+     "Widower.",
+     "[강]v위도우어.",
+     "홀아비."
+    ],
+    [
+     "Possibly adulterer.",
+     "[강]포서블리 어[강]덜터러.",
+     "어쩌면 간통자."
+    ],
+    [
+     "Maybe m*rder*r.",
+     "[강]메이비 [강]머더*아-르.",
+     "어쩌면 살인자."
+    ],
+    [
+     "Or, is it his bit on the side? The lovely Soozie? Well, if she and Mr P are a pair, she does get to be Queen of Shady Nook.",
+     "오어, 이즈 잇 히즈 빗 온 더 사이드? 더 [강]러v리 [강]수-지? 웰, 이f 쉬 앤 [강]미스터 피- 아 어 페어, 쉬 더즈 겟 투 비 [강]퀴-인 어v [강]셰이디 눅.",
+     "아니면 그의 내연녀일까? 사랑스러운 수지? 뭐, 그녀와 핀콧 씨가 한 패라면, 그녀는 셰이디 누크의 여왕이 되겠네."
+    ],
+    [
+     "Then there's the chef.",
+     "덴 데어즈 더 셰f.",
+     "다음은 요리사."
+    ],
+    [
+     "Who, according to his CV, used to be in the Army.",
+     "후, 어[강]코-딩 투 히즈 시-v이, 유-즈드 투 비 인 더 [강]아-미.",
+     "이력서에 따르면 군대에 있었다고 하죠."
+    ],
+    [
+     "Maybe he learnt some brilliant technique on, er, I don't know, how to m*rder someone whilst serving an omelette? Yeah, how could any of them have pushed her off the roof if they were all downstairs? There must be someone else.",
+     "[강]메이비 히 런트 섬 [강]브릴리언트 테크[강]니-크 온, 어, 아이 도운트 노우, 하우 투 [강]머더 [강]섬원 와일스트 [강]서-v잉 언 [강]오믈렛? 예아, 하우 쿠드 [강]에니 어v 뎀 해v 푸쉬트 허 오f 더 [강]루-f 이f 데이 워 올 다운[강]스테어즈? 데어 머스트 비 [강]섬원 엘스.",
+     "어쩌면 뛰어난 기술을 배웠겠죠, 어, 뭐, 오믈렛을 내면서 사람을 어떻게 죽이는지? 그래, 다들 아래층에 있었는데 어떻게 그녀를 지붕에서 밀어냈겠어? 다른 누군가가 있어야 해."
+    ],
+    [
+     "But Marlowe checked the CCTV.",
+     "벗 [강]마를로 첵트 더 씨-씨-티-[강]v비-.",
+     "하지만 말로가 CCTV를 확인했어요."
+    ],
+    [
+     "Nobody entered or left the building six hours prior to her death.",
+     "[강]노우버디 [강]엔터드 오어 레f트 더 [강]빌딩 식스 [강]아워즈 [강]f프라이어 투 허 [강]데쓰.",
+     "그녀가 죽기 6시간 전엔 아무도 건물을 드나들지 않았어요."
+    ],
+    [
+     "What about Mr Falstaff? We know he's a thief, but is he a saboteur who got caught in the act? Well, that's up to you to find out.",
+     "왓 어[강]바웃 [강]미스터 [강]f팔스태f? 위 노우 히즈 어 씨-f, 벗 이즈 히 어 새버[강]터 후 갓 콧 인 더 액트? 웰, 댓츠 업 투 유 투 f파인드 아웃.",
+     "팔스태프 씨는요? 도둑인 건 알지만, 현장에서 붙잡힌 방해꾼인 걸까요? 뭐, 그건 직접 알아내실 일이죠."
+    ]
+   ]
+  },
+  {
+   "part": 8,
+   "title": "벤틀리 부인의 실종",
+   "tab": "⑧ 실종",
+   "sents": [
+    [
+     "I don't know if I want to go back there.",
+     "아이 도운트 노우 이f 아이 원트 투 고우 백 데어.",
+     "거기 다시 돌아가고 싶은지 모르겠어요."
+    ],
+    [
+     "I know he's old, but he's surprisingly vigorous.",
+     "아이 노우 히즈 오울드, 벗 히즈 서[강]f프라이징리 [강]v비거러스.",
+     "나이 드신 건 알지만, 의외로 정정하시더라고요."
+    ],
+    [
+     "- Are you OK, Mrs Bentley? - Yes, I'm fine.",
+     "- 아 유 오우[강]케이, [강]미시즈 [강]벤틀리? - 예스, 아임 f파인.",
+     "- 괜찮으세요, 벤틀리 부인? - 네, 괜찮아요."
+    ],
+    [
+     "I'll be fine, I'll be fine.",
+     "아일 비 f파인, 아일 비 f파인.",
+     "괜찮아질 거예요, 괜찮아져요."
+    ],
+    [
+     "It's been a shock for all of us.",
+     "잇츠 빈 어 쇼크 f포 올 어v 어스.",
+     "우리 모두에게 충격이었죠."
+    ],
+    [
+     "Whatever disagreements I had with Mrs Pincott, no-one deserves to go like that.",
+     "왓[강]에v버 디서[강]그리-먼츠 아이 해드 위드 [강]미시즈 [강]핑콧, 노우-원 디[강]저-v즈 투 고우 라이크 댓.",
+     "핀콧 부인과 의견이 달랐던 건 어쨌든, 그렇게 가는 건 누구도 마땅하지 않아요."
+    ],
+    [
+     "- I used to be a nurse, you know.",
+     "- 아이 유-즈드 투 비 어 너-스, 유 노우.",
+     "- 전 간호사였어요, 있잖아요."
+    ],
+    [
+     "- Yes, I know.",
+     "- 예스, 아이 노우.",
+     "- 네, 알아요."
+    ],
+    [
+     "And you're always haunted by the thought that you could have done better for people, that you could at least have made their last moments a bit more - comfortable.",
+     "앤 유어 [강]올웨이즈 [강]호-은티드 바이 더 쏫 댓 유 쿠드 해v 던 [강]베터 f포 [강]피-플, 댓 유 쿠드 앳 리-스트 해v 메이드 데어 라스트 [강]모우먼츠 어 빗 모어 - [강]컴f터블.",
+     "그러면 늘 생각하게 되죠, 사람들에게 좀 더 잘해 줄 수 있었는데, 적어도 마지막 순간을 좀 더 - 편안하게 해 줄 수 있었는데 하고요."
+    ],
+    [
+     "- I know you.",
+     "- 아이 노우 유.",
+     "- 전 당신을 알아요."
+    ],
+    [
+     "You have a heart as big as a mountain.",
+     "유 해v 어 하-트 애즈 빅 애즈 어 [강]마운턴.",
+     "당신은 산만큼 큰 마음을 가졌어요."
+    ],
+    [
+     "And there's nothing more anybody could have - Hello.",
+     "앤 데어즈 [강]너씽 모어 [강]에니바디 쿠드 해v - 헬[강]로우.",
+     "그리고 누구라도 더 해 줄 수 있는 건 - 안녕하세요."
+    ],
+    [
+     "- Yes? Er, any sign of Mr Falstaff? I think he went into the garden.",
+     "- 예스? 어, [강]에니 사인 어v [강]미스터 [강]f팔스태f? 아이 씽크 히 웬트 [강]인투 더 [강]가-든.",
+     "- 네? 어, 팔스태프 씨 보셨어요? 정원으로 간 것 같던데요."
+    ],
+    [
+     "Thank you.",
+     "쌩크 유.",
+     "고마워요."
+    ],
+    [
+     "I better get some tea.",
+     "아이 [강]베터 겟 섬 티.",
+     "차나 좀 마셔야겠네요."
+    ],
+    [
+     "I think the police might want to talk to us.",
+     "아이 씽크 더 포[강]리-스 마이트 원트 투 토-크 투 어스.",
+     "경찰이 우리랑 얘기하고 싶어할 것 같아요."
+    ],
+    [
+     "Oh, dear.",
+     "오우, 디어.",
+     "세상에."
+    ],
+    [
+     "Oh, dear.",
+     "오우, 디어.",
+     "세상에."
+    ],
+    [
+     "Oh Oh! KNOCK AT DOOR - Hello? - Hello.",
+     "오우 오우! 노크 앳 [강]도어 - 헬[강]로우? - 헬[강]로우.",
+     "아, 아! [문 두드리는 소리] - 여보세요? - 안녕하세요."
+    ],
+    [
+     "- Could I have a word? - Please.",
+     "- 쿠드 아이 해v 어 워-드? - 플리-즈.",
+     "- 잠깐 얘기 좀 할까요? - 그러세요."
+    ],
+    [
+     "Er, I've said everything I know, but, erm I could really do with a coffee.",
+     "어, 아이v 세드 [강]에v리씽 아이 노우, 벗, 엄 아이 쿠드 [강]리얼리 두 위드 어 [강]커f피.",
+     "어, 아는 건 다 말씀드렸지만, 음… 커피가 정말 필요하네요."
+    ],
+    [
+     "And if you don't mind my saying so, it looks like you could too.",
+     "앤 이f 유 도운트 마인드 마이 [강]세잉 소우, 잇 룩스 라이크 유 쿠드 투.",
+     "그리고 실례지만, 당신도 그러신 것 같네요."
+    ],
+    [
+     "Oh, well, we can go to the dining room.",
+     "오우, 웰, 위 캔 고우 투 더 [강]다이닝 룸.",
+     "아, 그럼 식당으로 가죠."
+    ],
+    [
+     "Great.",
+     "그레이트.",
+     "좋아요."
+    ],
+    [
+     "FOOTSTEPS APPROACH The person you called is not available.",
+     "[강]f풋스텝스 어[강]프로우치 더 [강]퍼-슨 유 콜드 이즈 낫 어[강]v베일러블.",
+     "[발소리] 전화하신 분은 통화할 수 없습니다."
+    ],
+    [
+     "Please leave your message after the tone.",
+     "플리-즈 리-v 유어 [강]메시지 [강]애f터 더 [강]토운.",
+     "삐 소리 후에 메시지를 남겨 주세요."
+    ],
+    [
+     "Hello, son? It's me again.",
+     "헬[강]로우, [강]선? 잇츠 미 어[강]겐.",
+     "여보세요, 아들? 나 또 엄마야."
+    ],
+    [
+     "Look, when you hear this, please call me this time? I know we said that I should stick it out a bit longer Well, I have stuck it out - when we were flooded and overcome with rats.",
+     "룩, 웬 유 히어 디스, 플리-즈 콜 미 디스 타임? 아이 노우 위 세드 댓 아이 슈드 스틱 잇 아웃 어 빗 [강]롱거 웰, 아이 해v 스턱 잇 아웃 - 웬 위 워 [강]f플러디드 앤 오우v버[강]컴 위드 랫츠.",
+     "이거 들으면 이번엔 꼭 전화해 줄래? 좀 더 버텨 보라고 했지만, 음, 나 버텼어 - 물에 잠기고 쥐 떼가 들이닥쳤을 때도."
+    ],
+    [
+     "And now, we've got a m*rder*r in the house.",
+     "앤 나우, 위v 갓 어 [강]머더*아-르 인 더 하우스.",
+     "그리고 이제는 집 안에 살인자가 있어."
+    ],
+    [
+     "They've already k*lled Mrs Pincott and I have a feeling it's going to be me next on the list.",
+     "데이v 올[강]레디 킬드 [강]미시즈 [강]핑콧 앤 아이 해v 어 [강]f피-링 잇츠 [강]고잉 투 비 미 넥스트 온 더 [강]리스트.",
+     "그들이 이미 핀콧 부인을 죽였고, 다음은 나일 것 같은 느낌이 들어."
+    ],
+    [
+     "You wouldn't want that on your conscience.",
+     "유 [강]우든트 원트 댓 온 유어 [강]칸션스.",
+     "네 양심에 그러고 싶진 않겠지."
+    ],
+    [
+     "Would you? Please.",
+     "우드 유? 플리-즈.",
+     "그렇지? 제발."
+    ],
+    [
+     "Please, son.",
+     "플리-즈, [강]선.",
+     "부탁해, 아들아."
+    ],
+    [
+     "Call me.",
+     "콜 미.",
+     "전화해."
+    ],
+    [
+     "I can't believe she's dead.",
+     "아이 칸트 비[강]리-v 쉬즈 데드.",
+     "그녀가 죽었다니 믿을 수 없어요."
+    ],
+    [
+     "I never knew anyone quite so alive.",
+     "아이 [강]네v어 뉴 [강]에니원 콰이트 소우 어[강]라이v.",
+     "그렇게 생생하게 살아 있던 사람은 처음 봤어요."
+    ],
+    [
+     "I know this must be incredibly difficult for you, but we are going to have to build a clear picture of your wife's last moments.",
+     "아이 노우 디스 머스트 비 인[강]크레더블리 [강]디f피컬트 f포 유, 벗 위 아 [강]고잉 투 해v 투 빌드 어 클리어 [강]픽처 어v 유어 와이v즈 라스트 [강]모우먼츠.",
+     "얼마나 힘드실지 알지만, 부인의 마지막 순간을 선명하게 정리해 봐야 해요."
+    ],
+    [
+     "I see.",
+     "아이 시.",
+     "그렇군요."
+    ],
+    [
+     "Is it right that she was a smoker? Yeah, well, only one a day.",
+     "이즈 잇 라이트 댓 쉬 워즈 어 [강]스모우커? 예아, 웰, [강]오운리 원 어 데이.",
+     "부인이 담배를 피우셨다는 게 맞나요? 네, 뭐, 하루에 한 개비만요."
+    ],
+    [
+     "She'd go out, just before lunch, round the back where no-one could see her.",
+     "쉬드 고우 아웃, 저스트 비[강]f포 런[강]치, 라운드 더 백 웨어 노우-원 쿠드 시 허.",
+     "점심 직전에 나가서, 아무도 못 보는 뒤쪽에서 피웠죠."
+    ],
+    [
+     "And, erm, do you remember the last conversation that you had with your wife today? Well, I, er Don't you have a recording of it? Yeah, Sebastian accidentally wiped it.",
+     "앤, 엄, 두 유 리[강]멤버 더 라스트 컨v버[강]세이션 댓 유 해드 위드 유어 와이f 투[강]데이? 웰, 아이, 어 도운트 유 해v 어 리[강]코-딩 어v 잇? 예아, 세[강]바스천 액시[강]덴틀리 와이f트 잇.",
+     "그리고, 음, 오늘 부인과 나눈 마지막 대화 기억하세요? 뭐, 저는, 어… 녹음된 거 있지 않나요? 네, 세바스천이 실수로 지워 버렸어요."
+    ],
+    [
+     "Oh Oh, I-I think I just said we'd get through this.",
+     "오우 오우, 아이-아이 씽크 아이 저스트 세드 위드 겟 쓰루 디스.",
+     "아, 아, 제가 그냥 이 일을 이겨 내자고 말한 것 같아요."
+    ],
+    [
+     "Together.",
+     "투[강]게더.",
+     "함께."
+    ],
+    [
+     "And I told her that I loved her.",
+     "앤 아이 토울드 허 댓 아이 러v드 허.",
+     "그리고 사랑한다고 말했어요."
+    ],
+    [
+     "KNOCK AT DOOR KNOCK AT DOOR Hello! - YOU'RE not Mr Pincott.",
+     "노크 앳 [강]도어 노크 앳 [강]도어 헬[강]로우! - 유어 낫 [강]미스터 [강]핑콧.",
+     "[문 두드리는 소리] 안녕하세요! - 핀콧 씨가 아니시네요."
+    ],
+    [
+     "- That's very perceptive of you.",
+     "- 댓츠 [강]v베리 퍼[강]셉티v 어v 유.",
+     "- 눈썰미가 좋으시네요."
+    ],
+    [
+     "- Where is he? Mrs Bentley?! Well, how could she have gone missing? Well, she is one of our more active ones.",
+     "- 웨어 이즈 히? [강]미시즈 [강]벤틀리?! 웰, 하우 쿠드 쉬 해v 곤 [강]미싱? 웰, 쉬 이즈 원 어v 아워 모어 [강]액티v 원즈.",
+     "- 어디 계시죠? 벤틀리 부인? 어? 어떻게 실종될 수가? 뭐, 우리 중에 더 활동적인 분이시죠."
+    ],
+    [
+     "When she gets on her mobility scooter, she's like Lewis Hamilton.",
+     "웬 쉬 겟츠 온 허 모우[강]빌리티 [강]스쿠-터, 쉬즈 라이크 [강]루-이스 [강]해밀턴.",
+     "이동형 전동 스쿠터를 타면 루이스 해밀턴 같아요."
+    ],
+    [
+     "Did she say where she was going? Apparently, she told Mr Woodham she was going to find some peas.",
+     "디드 쉬 세이 웨어 쉬 워즈 [강]고잉? 어[강]패런틀리, 쉬 토울드 [강]미스터 [강]우드험 쉬 워즈 [강]고잉 투 f파인드 섬 피-즈.",
+     "어디 간다고 하셨어요? 우드햄 씨한테 완두콩 좀 찾으러 간다고 했다고요."
+    ],
+    [
+     "Find some peas? Well, we've got a kitchen full of the bloody things.",
+     "f파인드 섬 피-즈? 웰, 위v 갓 어 [강]키친 f풀 어v 더 [강]블러디 씽즈.",
+     "완두콩을 찾아요? 뭐, 주방에 그 빌어먹을 게 가득한데요."
+    ],
+    [
+     "This Mr Woodham Is he hard of hearing? - He is a bit.",
+     "디스 [강]미스터 [강]우드험 이즈 히 하-드 어v [강]히어링? - 히 이즈 어 빗.",
+     "이 우드햄 씨, 귀가 잘 안 들리시나요? - 좀 그러세요."
+    ],
+    [
+     "- Could she have said she wanted to find some PEACE? Ah, that makes sense.",
+     "- 쿠드 쉬 해v 세드 쉬 [강]원티드 투 f파인드 섬 [강]피-스? 아, 댓 메익스 센스.",
+     "- 혹시 '평화(peace)'를 찾겠다고 한 걸 수도 있겠네요? 아, 그게 말이 되네요."
+    ],
+    [
+     "Does Mrs Bentley have a church she goes to? I'm, er, guessing she probably came this way.",
+     "더즈 [강]미시즈 [강]벤틀리 해v 어 처치 쉬 고우즈 투? 아임, 어, [강]게싱 쉬 [강]프로버블리 케임 디스 웨이.",
+     "벤틀리 부인이 다니는 교회가 있나요? 제가, 어, 짐작컨대 이쪽으로 온 것 같아요."
+    ],
+    [
+     "- How do you know? - A few telltale signs.",
+     "- 하우 두 유 노우? - 어 f퓨 [강]텔테일 사인즈.",
+     "- 어떻게 아세요? - 몇 가지 단서가 있죠."
+    ],
+    [
+     "Look.",
+     "룩.",
+     "보세요."
+    ],
+    [
+     "Excuse me! Excuse me! Hello! You go that way, I'll go round the back! Go on.",
+     "익스[강]큐-즈 미! 익스[강]큐-즈 미! 헬[강]로우! 유 고우 댓 웨이, 아일 고우 라운드 더 백! 고우 온.",
+     "실례합니다! 실례합니다! 여보세요! 당신은 저쪽으로, 전 뒤쪽으로 돌게요! 가요."
+    ],
+    [
+     "Yeah.",
+     "예아.",
+     "네."
+    ]
+   ]
+  },
+  {
+   "part": 9,
+   "title": "재닛 제프슨 · 발렌타인 카드",
+   "tab": "⑨ 재닛",
+   "sents": [
+    [
+     "No.",
+     "노우.",
+     "아니요."
+    ],
+    [
+     "Go, go, go! Yeah.",
+     "고우, 고우, 고우! 예아.",
+     "가, 가, 가! 그래."
+    ],
+    [
+     "Go on! Agh! Agh! Agh! Agh! Who are you? What do you want? My name's Frank Hathaway.",
+     "고우 온! 아! 아! 아! 아! 후 아 유? 왓 두 유 원트? 마이 네임즈 f프랭크 [강]해서웨이.",
+     "가요! 으악! 으악! 으악! 으악! 누구세요? 뭐 원하세요? 제 이름은 프랭크 해서웨이입니다."
+    ],
+    [
+     "I'm a private investigator.",
+     "아임 어 [강]프라이v벳 인[강]베스티게이터.",
+     "사설 탐정이죠."
+    ],
+    [
+     "I was just wondering why you came here.",
+     "아이 워즈 저스트 [강]원더링 와이 유 케임 히어.",
+     "여기 왜 오셨는지 궁금해서요."
+    ],
+    [
+     "Everyone's worried sick about you.",
+     "[강]에v리원즈 [강]워리드 식 어[강]바웃 유.",
+     "다들 걱정이 태산이에요."
+    ],
+    [
+     "I came here to to make my peace .",
+     "아이 케임 히어 투 투 메이크 마이 [강]피-스 .",
+     "저는 여기 와서 그분과 화해하려고요."
+    ],
+    [
+     "with Him.",
+     "위드 힘.",
+     "그분(하느님)과요."
+    ],
+    [
+     "Is there a reason you have to make your peace with Him? It was me.",
+     "이즈 데어 어 [강]리-즌 유 해v 투 메이크 유어 [강]피-스 위드 힘? 잇 워즈 미.",
+     "그분과 화해해야 할 이유라도 있으신가요? 제가 그랬어요."
+    ],
+    [
+     "I brought death to Shady Nook.",
+     "아이 브로트 [강]데쓰 투 [강]셰이디 눅.",
+     "제가 셰이디 누크에 죽음을 불러들였어요."
+    ],
+    [
+     "What, you actually pushed Mrs Pincott off the roof? No, but I made it happen.",
+     "왓, 유 [강]액추얼리 푸쉬트 [강]미시즈 [강]핑콧 오f 더 [강]루-f? 노우, 벗 아이 메이드 잇 [강]해픈.",
+     "뭐라고요, 정말로 핀콧 부인을 지붕에서 밀었어요? 아니요, 하지만 그렇게 만들었어요."
+    ],
+    [
+     "I invited her here.",
+     "아이 인[강]v바이티드 허 히어.",
+     "제가 그녀를 여기 초대했어요."
+    ],
+    [
+     "Me and my big mouth.",
+     "미 앤 마이 빅 마우스.",
+     "이 주둥이 때문에요."
+    ],
+    [
+     "- Who are you talking about? - She k*lled Mrs Pincott.",
+     "- 후 아 유 [강]토-킹 어[강]바웃? - 쉬 킬드 [강]미시즈 [강]핑콧.",
+     "- 누구 얘기예요? - 그녀가 핀콧 부인을 죽였어요."
+    ],
+    [
+     "And she'll k*ll us all.",
+     "앤 쉴 킬 어스 올.",
+     "그리고 우리 모두를 죽일 거예요."
+    ],
+    [
+     "She wants her revenge.",
+     "쉬 원츠 허 리[강]v엔지.",
+     "복수하려고요."
+    ],
+    [
+     "Who does? Janet.",
+     "후 더즈? [강]재닛.",
+     "누가요? 재닛."
+    ],
+    [
+     "Janet Jeffson.",
+     "[강]재닛 [강]제f프슨.",
+     "재닛 제프슨."
+    ],
+    [
+     "Hello! Agh! Argh! No, she's She's not, she's not, she's - Janet Jeffson? - That's what she said.",
+     "헬[강]로우! 아! 아! 노우, 쉬즈 쉬즈 낫, 쉬즈 낫, 쉬즈 - [강]재닛 [강]제f프슨? - 댓츠 왓 쉬 세드.",
+     "안녕! 으악! 으아! 아니, 그녀는, 그녀는 아니에요, 그녀는 - 재닛 제프슨이요? - 그렇게 말했어요."
+    ],
+    [
+     "Doesn't ring any bells.",
+     "[강]더즌트 링 [강]에니 벨즈.",
+     "어디서 들어 본 이름인데요."
+    ],
+    [
+     "She was saying, \"Janet did it, Janet's going to k*ll everyone.",
+     "쉬 워즈 [강]세잉, \"[강]재닛 디드 잇, [강]재닛츠 [강]고잉 투 킬 [강]에v리원.",
+     "그녀가 말하길 \"재닛이 한 거야, 재닛이 모두를 죽일 거야.\""
+    ],
+    [
+     "\" - And then she had her accident.",
+     "\" - 앤 덴 쉬 해드 허 [강]액시던트.",
+     "- 그러다 그 사고를 당한 거죠."
+    ],
+    [
+     "- Was she compos mentis? It's hard to say - she was scared out of her wits.",
+     "- 워즈 쉬 [강]콤포스 [강]멘티스? 잇츠 하-드 투 세이 - 쉬 워즈 스케어드 아웃 어v 허 윗츠.",
+     "- 정신이 온전했나요? 뭐라 하기 어렵죠 - 넋이 빠질 만큼 겁에 질려 있었어요."
+    ],
+    [
+     "There must be SOMEBODY called Jeffson connected with this place.",
+     "데어 머스트 비 [강]섬바디 콜드 [강]제f프슨 커[강]넥티드 위드 디스 [강]플레이스.",
+     "이곳과 연결된 제프슨이라는 사람이 분명히 있을 거예요."
+    ],
+    [
+     "Tell you what, we'll talk to Mr Pincott, - why don't you run the name through the PNC? - Fine.",
+     "텔 유 왓, 윌 토-크 투 [강]미스터 [강]핑콧, - 와이 도운트 유 런 더 네임 쓰루 더 피-엔-[강]씨-? - f파인.",
+     "좋아요, 핀콧 씨와 얘기해 보죠, - 이름을 PNC(전과기록 전산망)에 조회해 볼래요? - 좋아요."
+    ],
+    [
+     "Any other little jobs you'd like me to do? Er, did you find anything on the roof? Our forensics are looking in to it, thanks.",
+     "[강]에니 [강]아더 [강]리틀 잡즈 유드 라이크 미 투 두? 어, 디드 유 f파인드 [강]에니씽 온 더 [강]루-f? 아워 f포[강]렌식스 아 [강]루킹 인 투 잇, 쌩크스.",
+     "또 다른 잔일 있으세요? 어, 지붕에서 뭐 찾았어요? 감식팀이 보고 있죠, 고마워요."
+    ],
+    [
+     "Well, we've never had anyone here called Jeffson I can think of.",
+     "웰, 위v [강]네v어 해드 [강]에니원 히어 콜드 [강]제f프슨 아이 캔 씽크 어v.",
+     "뭐, 우리가 아는 한 여기 제프슨이라는 사람은 없었는데요."
+    ],
+    [
+     "Perhaps she was just confused, then.",
+     "퍼[강]햅스 쉬 워즈 저스트 컨[강]f퓨-즈드, 덴.",
+     "그럼 그냥 혼란스러웠던 걸 수도 있겠네요."
+    ],
+    [
+     "Perhaps.",
+     "퍼[강]햅스.",
+     "아마도요."
+    ],
+    [
+     "Regarding your wife's m*rder, there is one line of inquiry we need to pursue.",
+     "리[강]가-딩 유어 와이v즈 [강]머더, 데어 이즈 원 [강]라인 어v 인[강]콰이어리 위 니-드 투 퍼[강]슈.",
+     "부인의 살인과 관련해, 추궁해야 할 가능성이 하나 있어요."
+    ],
+    [
+     "Oh, yes? What if the m*rder*r k*lled your wife in order to get close to you? Sorry, er, why? Well, supposing somebody had feelings for you - romantic feelings.",
+     "오우, 예스? 왓 이f 더 [강]머더*아-르 킬드 유어 와이f 인 [강]오-더 투 겟 클로우스 투 유? [강]소리, 어, 와이? 웰, 서[강]포우징 [강]섬바디 해드 [강]f피-링즈 f포 유 - 로우[강]맨틱 [강]f피-링즈.",
+     "아, 그래요? 살인자가 당신 가까이 가려고 부인을 죽였을 가능성이요? 죄송합니다, 어, 왜요? 뭐, 누군가 당신에게 호감을 가졌다고 칩시다 - 연애 감정이요."
+    ],
+    [
+     "Oh, that's ridiculous.",
+     "오우, 댓츠 리[강]디큘러스.",
+     "오, 말도 안 되죠."
+    ],
+    [
+     "I know I'm no Tom Cruise.",
+     "아이 노우 아임 노우 톰 크루-즈.",
+     "전 톰 크루즈가 아니라는 건 알지만요."
+    ],
+    [
+     "- It's a long time since.",
+     "- 잇츠 어 롱 타임 신스.",
+     "- 오래된 일이에요."
+    ],
+    [
+     "- I - made anyone weak at the knees.",
+     "- 아이 - 메이드 [강]에니원 위-크 앳 더 니-즈.",
+     "- 제가 누군가를 무릎 꿇게 만든 건."
+    ],
+    [
+     "Well, then Yes, erm, we'll, er, continue with our enquiries.",
+     "웰, 덴 예스, 엄, 윌, 어, 컨[강]티뉴- 위드 아워 인[강]콰이어리즈.",
+     "뭐, 그럼 네, 음, 그러면, 어, 조사를 계속하죠."
+    ],
+    [
+     "- Fine.",
+     "- f파인.",
+     "- 좋아요."
+    ],
+    [
+     "- Thank you.",
+     "- 쌩크 유.",
+     "- 고맙습니다."
+    ],
+    [
+     "- Thank you.",
+     "- 쌩크 유.",
+     "- 고맙습니다."
+    ],
+    [
+     "And I'm really sorry if we said anything upsetting at all.",
+     "앤 아임 [강]리얼리 [강]소리 이f 위 세드 [강]에니씽 업[강]세팅 앳 올.",
+     "그리고 불쾌한 말씀 드렸다면 정말 죄송해요."
+    ],
+    [
+     "No, no.",
+     "노우, 노우.",
+     "아니요, 괜찮아요."
+    ],
+    [
+     "You're just doing your job.",
+     "유어 저스트 [강]두잉 유어 잡.",
+     "그냥 하셔야 할 일을 하신 거죠."
+    ],
+    [
+     "Thank you.",
+     "쌩크 유.",
+     "감사합니다."
+    ],
+    [
+     "So there are three Valentine's cards, so it's been going on for some time.",
+     "소우 데어 아 쓰리 [강]v밸런타인즈 카-드즈, 소우 잇츠 빈 [강]고잉 온 f포 섬 타임.",
+     "발렌타인 카드가 세 장이나 나왔으니, 꽤 오래전부터 있었던 일이네요."
+    ],
+    [
+     "Oh! And it's the same writing there as the condolence card.",
+     "오우! 앤 잇츠 더 세임 [강]라이팅 데어 애즈 더 컨[강]도울런스 카드.",
+     "오! 그리고 애도 카드와 필체가 같아요."
+    ],
+    [
+     "- Really?! - Yeah.",
+     "- [강]리얼리?! - 예아.",
+     "- 정말요?! - 네."
+    ],
+    [
+     "It's got the same slanty Ls and then the Ts that aren't quite crossed.",
+     "잇츠 갓 더 세임 [강]슬랜티 엘즈 앤 덴 더 티-즈 댓 [강]안트 콰이트 크로스트.",
+     "기울어진 L자와, 꼬리가 제대로 안 그어진 T자까지 똑같아요."
+    ],
+    [
+     "- Ah, yeah.",
+     "- 아, 예아.",
+     "- 아, 그래요."
+    ],
+    [
+     "- Yeah.",
+     "- 예아.",
+     "- 네."
+    ],
+    [
+     "- So Mr P has a psychotic secret admirer.",
+     "- 소우 [강]미스터 피- 해즈 어 사이[강]코틱 [강]시-크릿 애드[강]마이어러.",
+     "- 그래서 핀콧 씨에게 정신 나간 비밀 애인이 있다는 거네요."
+    ],
+    [
+     "Only question is, are they working together? PHONE RINGS Oh.",
+     "[강]오운리 [강]퀘스천 이즈, 아 데이 [강]워-킹 투[강]게더? f포운 링즈 오우.",
+     "문제는, 둘이 공모하는 걸까요? [전화 벨] 오."
+    ],
+    [
+     "Sebastian! I know who k*lled Mrs Pincott.",
+     "세[강]바스천! 아이 노우 후 킬드 [강]미시즈 [강]핑콧.",
+     "세바스천! 누가 핀콧 부인을 죽였는지 알아냈어요."
+    ],
+    [
+     "Go on.",
+     "고우 온.",
+     "그래요?"
+    ],
+    [
+     "It was Mr Falstaff.",
+     "잇 워즈 [강]미스터 [강]f팔스태f.",
+     "팔스태프 씨예요."
+    ],
+    [
+     "He's behind the sabotage and everything.",
+     "히즈 비[강]하인드 더 [강]새버타-즈 앤 [강]에v리씽.",
+     "방해 공작이든 뭐든 다 그의 짓이에요."
+    ],
+    [
+     "He's doing it so his son will come and rescue him.",
+     "히즈 [강]두잉 잇 소우 히즈 [강]선 윌 컴 앤 [강]레스큐- 힘.",
+     "아들이 와서 자기를 구해 가게 하려고 그러는 거예요."
+    ],
+    [
+     "Wow! That's a really interesting theory.",
+     "와우! 댓츠 어 [강]리얼리 [강]인트러스팅 [강]씨어리.",
+     "와! 참 흥미로운 추리네요."
+    ],
+    [
+     "- Completely wrong, but - No, I promise you, it's - Oh, got to go! MR PINCOTT: - I need to talk to you.",
+     "- 컴[강]플리-틀리 롱, 벗 - 노우, 아이 [강]프로미스 유, 잇츠 - 오우, 갓 투 고우! [강]미스터 [강]핑콧: - 아이 니-드 투 토-크 투 유.",
+     "- 완전히 틀렸지만 - 아니, 장담컨대 그게 - 아, 가봐야 해요! [핀콧 씨] 얘기 좀 해요."
+    ],
+    [
+     "No, somewhere we won't be observed.",
+     "노우, [강]섬웨어 위 원트 비 어브[강]저-v드.",
+     "아니, 사람들이 보지 않는 곳에서요."
+    ],
+    [
+     "OK, then, the butterfly farm.",
+     "오우[강]케이, 덴, 더 [강]버터f플라이 [강]f파-암.",
+     "좋아요, 그럼 나비 농장."
+    ],
+    [
+     "About ten minutes.",
+     "어[강]바웃 텐 [강]미닛츠.",
+     "십 분쯤 걸릴 거예요."
+    ]
+   ]
+  },
+  {
+   "part": 10,
+   "title": "나비 농장 데이트 · 팔스태프의 고백",
+   "tab": "⑩ 나비 농장",
+   "sents": [
+    [
+     "Oh, here he is! Right, let's pump up the volume.",
+     "오우, 히어 히 이즈! 라이트, 렛츠 펌 업 더 [강]v볼륨.",
+     "오, 나왔네! 자, 볼륨 좀 올려 볼까요."
+    ],
+    [
+     "Oh! He's not wearing the jacket! - What? - Well, I suppose it is a climate-controlled, subtropical environment, isn't it? Oh, thank you, David Attenborough! Stay there.",
+     "오우! 히즈 낫 [강]웨어링 더 [강]재킷,”! - 왓? - 웰, 아이 서[강]포우즈 잇 이즈 어 [강]클라이밋 컨[강]트로울드, 서브[강]트러피컬 인[강]v아이런먼트, [강]이즌트 잇? 오우, 쌩크 유, [강]데이v이드 [강]애튼버러! 스테이 데어.",
+     "오! 재킷을 안 입었네요! - 뭐요? - 뭐, 온도 조절되는 아열대 환경이잖아요, 그렇죠? 오, 고마워요, 데이비드 애튼버러! 거기 있어요."
+    ],
+    [
+     "I'm going in.",
+     "아임 [강]고잉 인.",
+     "제가 들어가죠."
+    ],
+    [
+     "Hello! Oh, Soozie! - Well I I'm glad you came.",
+     "헬[강]로우! 오우, [강]수-지! - 웰 아이 아임 글래드 유 케임.",
+     "안녕하세요! 오, 수지! - 와 주셔서 기뻐요."
+    ],
+    [
+     "- Oh, of course I came! You know I'll always bend over backwards for you, Mr Pincott.",
+     "- 오우, 어v 코-스 아이 케임! 유 노우 아일 [강]올웨이즈 벤드 [강]오v어 [강]백워즈 f포 유, [강]미스터 [강]핑콧.",
+     "- 오, 물론 왔죠! 언제든 당신 위해 온갖 고생을 마다 않는다는 거 알잖아요, 핀콧 씨."
+    ],
+    [
+     "Oh, well, this is all a bit er, hard.",
+     "오우, 웰, 디스 이즈 올 어 빗 어, 하-드.",
+     "오, 음, 이건 좀 어, 어렵네요."
+    ],
+    [
+     "I have some rather awkward questions to ask you.",
+     "아이 해v 섬 [강]라-더 [강]오-크워드 [강]퀘스천즈 투 아-스크 유.",
+     "좀 곤란한 질문을 해야겠어요."
+    ],
+    [
+     "Well, fire away.",
+     "웰, [강]f파이어 어[강]웨이.",
+     "뭐, 어서 하세요."
+    ],
+    [
+     "There is literally no part of me that's off limits.",
+     "데어 이즈 [강]리터럴리 노우 파-트 어v 미 댓츠 오f [강]리밋츠.",
+     "제 안에서 금지된 부분은 하나도 없어요."
+    ],
+    [
+     "Well For the past three years, I've been receiving Valentine's cards.",
+     "웰 f포 더 파-스트 쓰리 이어즈, 아이v 빈 리[강]시v잉 [강]v밸런타인즈 카-드즈.",
+     "뭐, 지난 3년 동안 저는 발렌타인 카드를 받아 왔어요."
+    ],
+    [
+     "- Have you? - I've always thought, \"Oh, how sweet, that's nice!\" But now I need to know .",
+     "- 해v 유? - 아이v [강]올웨이즈 쏫, \"오우, 하우 스위-트, 댓츠 나이스!\" 벗 나우 아이 니-드 투 노우 .",
+     "- 그래요? - 늘 생각했죠, \"오, 참 다정하네, 좋은 일이야!\" 하고요. 하지만 이제 알아야겠어요."
+    ],
+    [
+     "did you send them to me? I might have done.",
+     "디드 유 센드 뎀 투 미? 아이 마이트 해v 던.",
+     "당신이 보냈나요? 그랬을지도 몰라요."
+    ],
+    [
+     "Of course, I was always very discreet.",
+     "어v 코-스, 아이 워즈 [강]올웨이즈 [강]v베리 디[강]스크리-트.",
+     "물론 전 늘 아주 신중했죠."
+    ],
+    [
+     "No-one could call me a marriage wrecker.",
+     "노우-원 쿠드 콜 미 어 [강]매리지 [강]레커.",
+     "누구도 절 파혼녀라고 부를 수 없었어요."
+    ],
+    [
+     "But now, well, there's nothing left to wreck, is there? Soozie, w-what are you saying? What I'm saying is, your wife is dead.",
+     "벗 나우, 웰, 데어즈 [강]너씽 레f트 투 렉, 이즈 데어? [강]수-지, 와-왓 아 유 [강]세잉? 왓 아임 [강]세잉 이즈, 유어 와이f 이즈 데드.",
+     "하지만 이제, 뭐, 망가뜨릴 것도 없잖아요, 그렇죠? 수지, 무, 무슨 소리예요? 제 말은, 당신 아내는 죽었어요."
+    ],
+    [
+     "She's in a box.",
+     "쉬즈 인 어 박스.",
+     "상자 안에 있죠."
+    ],
+    [
+     "And now it's time for you to think outside the box.",
+     "앤 나우 잇츠 타임 f포 유 투 씽크 아웃[강]사이드 더 박스.",
+     "이제 상자 밖에서 생각할 때예요."
+    ],
+    [
+     "Mr Falstaff! Oh, hello there, son! You on some secret mission? I'm just here to check on the jams and preserves.",
+     "[강]미스터 [강]f팔스태f! 오우, 헬[강]로우 데어, [강]선! 유 온 섬 [강]시-크릿 [강]미션? 아임 저스트 히어 투 첵 온 더 잼즈 앤 f프리[강]저-v즈.",
+     "팔스태프 씨! 오, 안녕, 총각! 비밀 임무 중이니? 난 잼이랑 절임 거치러 왔지."
+    ],
+    [
+     "And, of course, the sugar bowl.",
+     "앤, 어v 코-스, 더 [강]슈거 보울.",
+     "그리고, 물론, 설탕 그릇도."
+    ],
+    [
+     "- Sugar bowl? - Hmm.",
+     "- [강]슈거 보울? - 흠.",
+     "- 설탕 그릇? - 흠."
+    ],
+    [
+     "Not everyone likes these wriggly little beasties squirming in their cornflakes.",
+     "낫 [강]에v리원 라이크스 디-즈 [강]리글리 [강]리틀 [강]비-스티즈 [강]스쿼-밍 인 데어 [강]코-은f플레이크스.",
+     "모든 사람이 시리얼 속에서 꿈틀거리는 이 작은 벌레들을 좋아하는 건 아니죠."
+    ],
+    [
+     "- How did you? - I'm very perceptive.",
+     "- 하우 디드 유? - 아임 [강]v베리 퍼[강]셉티v.",
+     "- 어떻게 아셨어요? - 전 눈썰미가 좋아요."
+    ],
+    [
+     "You've been behind a whole load of the horrors here.",
+     "유v 빈 비[강]하인드 어 호울 [강]로우드 어v 더 [강]호러즈 히어.",
+     "여기서 벌어진 온갖 끔찍한 일 뒤에 당신이 있었군요."
+    ],
+    [
+     "Blood-sucking bugs in the bedroom.",
+     "[강]블러드 [강]서킹 버그즈 인 더 [강]베드룸.",
+     "침실의 흡혈 벌레들."
+    ],
+    [
+     "That sinister smile on the stairlift.",
+     "댓 [강]시니스터 스마일 온 더 [강]스테어리f트.",
+     "계단 리프트의 그 음산한 미소."
+    ],
+    [
+     "So what if I have? What are you going to do about it? Not a whole lot I CAN do.",
+     "소우 왓 이f 아이 해v? 왓 아 유 [강]고잉 투 두 어[강]바웃 잇? 낫 어 호울 랏 아이 캔 두.",
+     "그래, 내가 그랬다면 어쩔래? 어떻게 할 건데? 내가 할 수 있는 건 별로 없지."
+    ],
+    [
+     "Especially when you're trying to bring this place to its knees, so you'll be thrown out on the street, and then, perhaps, your son will come and rescue you.",
+     "이[강]스페셜리 웬 유어 [강]트라이잉 투 브링 디스 [강]플레이스 투 잇츠 니-즈, 소우 율 비 쓰로운 아웃 온 더 [강]스트리-트, 앤 덴, 퍼[강]햅스, 유어 [강]선 윌 컴 앤 [강]레스큐- 유.",
+     "특히 당신이 이곳을 무릎 꿇게 하려는 상황이니, 그러면 거리로 쫓겨나겠고, 그다음엔 어쩌면 아들이 와서 당신을 구해 주겠죠."
+    ],
+    [
+     "And, you know, you've got style.",
+     "앤, 유 노우, 유v 갓 [강]스타일.",
+     "그리고 있잖아요, 스타일이 있으시네요."
+    ],
+    [
+     "A little scatological, but it's hard not to be impressed.",
+     "어 [강]리틀 스캐터[강]로지컬, 벗 잇츠 하-드 낫 투 비 임[강]프레스트.",
+     "약간 저속하긴 하지만, 감탄하지 않기 어렵군요."
+    ],
+    [
+     "Thank you very much.",
+     "쌩크 유 [강]v베리 머치.",
+     "대단히 고맙습니다."
+    ],
+    [
+     "But what you did to Mrs Pincott What exactly happened? Did she catch you in the act? I can't believe you think that I've often wished to wipe the smile off her face, but I didn't make her go splat-io on the patio.",
+     "벗 왓 유 디드 투 [강]미시즈 [강]핑콧 왓 이그[강]잭틀리 [강]해픈드? 디드 쉬 캐치 유 인 더 액트? 아이 칸트 비[강]리-v 유 씽크 댓 아이v [강]오f픈 위쉬트 투 와이f 더 스마일 오f 허 f페이스, 벗 아이 [강]디든트 메이크 허 고우 [강]스f플랫티오우 온 더 [강]패티오우.",
+     "하지만 핀콧 부인에게 한 짓은… 정확히 무슨 일이 있었죠? 현장에서 붙잡혔나요? 당신이 그렇게 생각했다니 믿을 수 없군요. 가끔 그 웃음기를 지우고 싶었지만, 그녀를 파티오에 철푸덕하게 만든 건 아니에요."
+    ],
+    [
+     "- Really? - Well, I couldn't! I was having lunch.",
+     "- [강]리얼리? - 웰, 아이 [강]쿠든트! 아이 워즈 [강]해v잉 런[강]치.",
+     "- 정말요? - 뭐, 그럴 수 없었죠! 점심 먹고 있었으니까요."
+    ],
+    [
+     "Fair dos.",
+     "[강]f페어 도스.",
+     "공평하네요."
+    ],
+    [
+     "I'm really rather hurt that you think like that.",
+     "아임 [강]리얼리 [강]라-더 허-트 댓 유 씽크 라이크 댓.",
+     "그렇게 생각하신다니 정말 상처받네요."
+    ],
+    [
+     "I'm no angel, but I'm not Norman Bates.",
+     "아임 노우 [강]에인절, 벗 아임 낫 [강]노-먼 베이츠.",
+     "천사는 아니지만, 노먼 베이츠는 아니에요."
+    ],
+    [
+     "All right, I did play around a bit because I wanted to close the place down so that my son would come and fetch me.",
+     "올 라이트, 아이 디드 플레이 어[강]라운드 어 빗 비[강]코즈 아이 [강]원티드 투 클로우스 더 [강]플레이스 다운 소우 댓 마이 [강]선 우드 컴 앤 f페[강]치 미.",
+     "좋아요, 좀 장난을 치긴 했어요. 아들이 와서 데려가게 하려고 이곳을 닫으려고 했거든요."
+    ],
+    [
+     "I know it's wrong, but .",
+     "아이 노우 잇츠 롱, 벗 .",
+     "잘못된 건 알아요, 하지만 ."
+    ],
+    [
+     "I do get awfully lonely.",
+     "아이 두 겟 [강]오f플리 [강]로운리.",
+     "전 정말 외로워지곤 해요."
+    ],
+    [
+     "Please, Mr Pincott.",
+     "플리-즈, [강]미스터 [강]핑콧.",
+     "부탁이에요, 핀콧 씨."
+    ],
+    [
+     "I've had six years of watching your wife t*rture you, like a cruel child pulling the wings off a tragic insect! But now we're here in the butterfly house.",
+     "아이v 해드 식스 이어즈 어v [강]워칭 유어 와이f [강]토-처 유, 라이크 어 [강]크루-얼 차일드 [강]풀링 더 윙즈 오f 어 [강]트래직 [강]인섹트! 벗 나우 위어 히어 인 더 [강]버터f플라이 하우스.",
+     "6년 동안 부인이 당신을 괴롭히는 걸 지켜봤어요, 비정한 아이가 불쌍한 곤충의 날개를 뽑는 것처럼! 하지만 지금 우린 나비 온실에 있잖아요."
+    ],
+    [
+     "And maybe, from the cocoon of your grief, you'll learn to fly away.",
+     "앤 [강]메이비, f프롬 더 커[강]쿠-은 어v 유어 그리-f, 율 런 투 f플라이 어[강]웨이.",
+     "어쩌면 당신의 슬픔이라는 고치에서, 날아가는 법을 배울지도 몰라요."
+    ],
+    [
+     "Into the sunset.",
+     "[강]인투 더 [강]선셋.",
+     "노을 속으로."
+    ],
+    [
+     "- With me! - I don't want to fly with you.",
+     "- 위드 미! - 아이 도운트 원트 투 f플라이 위드 유.",
+     "- 나와 함께! - 당신과 날고 싶지 않아요."
+    ],
+    [
+     "- What?! - Soozie, did you m*rder my wife? No! Though I may have sent her the odd a*usive card.",
+     "- 왓?! - [강]수-지, 디드 유 [강]머더 마이 와이f? 노우! 도우 아이 메이 해v 센트 허 더 [강]오드 어[강]뷰-시v 카드.",
+     "- 뭐라고?! - 수지, 내 아내를 죽였어요? 아니요! 다만 몇 장의 모욕적인 카드를 보냈을 순 있죠."
+    ],
+    [
+     "Sorry.",
+     "[강]소리.",
+     "죄송해요."
+    ],
+    [
+     "- HE GRUMBLES.",
+     "- 히 [강]그럼블즈.",
+     "- [투덜거림]"
+    ],
+    [
+     "- Oh, Soozie, will you just leave me alone? I thought I paid you to solve my wife's m*rder, not to spy on me.",
+     "- 오우, [강]수-지, 윌 유 저스트 리-v 미 어[강]로운? 아이 쏫 아이 페이드 유 투 솔v 마이 와이v즈 [강]머더, 낫 투 스파이 온 미.",
+     "- 오, 수지, 그냥 날 좀 내버려 둬요? 아내 살인을 해결하라고 돈을 줬지, 내 감시를 하라고 준 게 아니에요."
+    ],
+    [
+     "Er, well, actually, your wife paid us to find out the truth and you haven't been entirely honest with us.",
+     "어, 웰, [강]액추얼리, 유어 와이f 페이드 어스 투 f파인드 아웃 더 트루-쓰 앤 유 [강]해v언트 빈 인[강]타이어리 [강]오니스트 위드 어스.",
+     "어, 글쎄, 실은, 부인께서 저희에게 진실을 알아내라고 돈을 주셨고, 당신은 저희에게 전부 솔직하지 않았어요."
+    ],
+    [
+     "- What do you mean? - Well, you told me that the last thing you said to your wife was, \"We'll get through this, I love you,\" when actually, what you said was, \"Goodbye, I'm leaving you.",
+     "- 왓 두 유 민? - 웰, 유 토울드 미 댓 더 라스트 씽 유 세드 투 유어 와이f 워즈, \"윌 겟 쓰루 디스, 아이 러v 유,\" 웬 [강]액추얼리, 왓 유 세드 워즈, \"굿[강]바이, 아임 [강]리-v잉 유.",
+     "- 무슨 소리예요? - 글쎄, 당신은 아내에게 마지막으로 \"우리 이겨 낼 거야, 사랑해\"라고 했다고 했는데, 실제로는 \"잘 가, 난 떠나\"라고 했잖아요."
+    ],
+    [
+     "\" OK, I know I said it.",
+     "\" 오우[강]케이, 아이 노우 아이 세드 잇.",
+     "좋아요, 말한 건 알아요."
+    ],
+    [
+     "- Well And? - Well, when you've been married 25 years, you say that sort of thing all the time.",
+     "- 웰 앤? - 웰, 웬 유v 빈 [강]매리드 [강]트웬티-f파이v 이어즈, 유 세이 댓 소-트 어v 씽 올 더 타임.",
+     "- 뭐, 그리고? - 뭐, 25년을 결혼 생활하면 그런 말은 늘 하는 거죠."
+    ],
+    [
+     "It won't be like that for us, though.",
+     "잇 원트 비 라이크 댓 f포 어스, 도우.",
+     "하지만 우린 다를 거야."
+    ],
+    [
+     "Every day will be like birthdays and Christmas time put together.",
+     "[강]에v리 데이 윌 비 라이크 [강]버-쓰데이즈 앤 [강]크리스머스 타임 풋 투[강]게더.",
+     "매일이 생일과 크리스마스를 합쳐 놓은 것 같을 거야."
+    ],
+    [
+     "Shut up, Soozie.",
+     "셧 업, [강]수-지.",
+     "입 닥쳐요, 수지."
+    ]
+   ]
+  },
+  {
+   "part": 11,
+   "title": "엘레나 제프슨의 진실 · 편지",
+   "tab": "⑪ 진실",
+   "sents": [
+    [
+     "I've just been on the phone to DI Marlowe.",
+     "아이v 저스트 빈 온 더 f포운 투 디아이 [강]마를로.",
+     "방금 말로 형사(DI Marlowe)와 통화했어요."
+    ],
+    [
+     "She's exposed a few more lies.",
+     "쉬즈 익[강]스포우즈드 어 f퓨 모어 라이즈.",
+     "그녀가 거짓말 몇 가지를 더 들춰냈죠."
+    ],
+    [
+     "According to your own records, you did have a resident called Jeffson.",
+     "어[강]코-딩 투 유어 오운 [강]레커-즈, 유 디드 해v 어 [강]레지던트 콜드 [강]제f프슨.",
+     "당신의 기록에 따르면, 제프슨이라는 주민이 실제로 있었어요."
+    ],
+    [
+     "Ellena Jeffson.",
+     "[강]엘레나 [강]제f프슨.",
+     "엘레나 제프슨."
+    ],
+    [
+     "I remember.",
+     "아이 리[강]멤버.",
+     "기억나요."
+    ],
+    [
+     "She was a very confused woman.",
+     "쉬 워즈 어 [강]v베리 컨[강]f퓨-즈드 [강]우먼.",
+     "아주 혼란스러운 여성이었죠."
+    ],
+    [
+     "Lived a Lived in her own little dream world.",
+     "리v드 어 리v드 인 허 오운 [강]리틀 드림 월드.",
+     "자기만의 작은 꿈의 세계에 살았어요."
+    ],
+    [
+     "Until a year ago, when she died of a cardiac arrest.",
+     "언[강]틸 어 이어 어[강]고우, 웬 쉬 다이드 어v 어 [강]카-디액 어[강]레스트.",
+     "1년 전 심장마비로 죽을 때까지요."
+    ],
+    [
+     "And your wife was m*rder*d on the first anniversary of her death.",
+     "앤 유어 와이f 워즈 [강]머더*디- 온 더 f퍼-스트 애니[강]v버서리 어v 허 [강]데쓰.",
+     "그리고 부인이 그녀가 죽은 지 정확히 1주년에 살해됐어요."
+    ],
+    [
+     "Did you know that? You must have realised that the two things were connected.",
+     "디드 유 노우 댓? 유 머스트 해v [강]리얼라이즈드 댓 더 투 씽즈 워 커[강]넥티드.",
+     "그거 아셨어요? 두 일이 연결돼 있다는 걸 깨달았어야죠."
+    ],
+    [
+     "Well, to tell you the truth, I've always been haunted by what happened.",
+     "웰, 투 텔 유 더 트루-쓰, 아이v [강]올웨이즈 빈 [강]호-은티드 바이 왓 [강]해픈드.",
+     "뭐, 솔직히 말하면, 전 늘 그 일에 시달려 왔어요."
+    ],
+    [
+     "Ellena could be difficult and, er, cantankerous and she had hallucinations.",
+     "[강]엘레나 쿠드 비 [강]디f피컬트 앤, 어, 캔[강]탱커러스 앤 쉬 해드 해루-시[강]네이션즈.",
+     "엘레나는 까다롭고, 어, 걸핏하면 화내고, 환각도 있었죠."
+    ],
+    [
+     "And once I got so fed up with her pushing the alarm to complain about giant spiders, I just turned the thing off.",
+     "앤 원스 아이 갓 소우 f펟 업 위드 허 [강]푸싱 더 어[강]람 투 컴[강]플레인 어[강]바웃 [강]자이언트 [강]스파이더즈, 아이 저스트 턴드 더 씽 오f.",
+     "한 번은 그녀가 거대한 거미가 있다고 경보기를 눌러대서 너무 지겨워서, 그냥 그 기계를 꺼 버렸어요."
+    ],
+    [
+     "- What?! - An hour later, she had a heart attack.",
+     "- 왓?! - 언 [강]아워 [강]레이-터, 쉬 해드 어 하-트 어[강]택.",
+     "- 뭐라고요?! - 한 시간 뒤에 그녀가 심장마비를 일으켰죠."
+    ],
+    [
+     "Was there an investigation? A couple of residents asked some questions.",
+     "워즈 데어 언 인v베스[강]티게이션? 어 [강]커플 어v [강]레지던츠 아-스크트 섬 [강]퀘스천즈.",
+     "조사가 있었나요? 주민 몇 명이 질문을 좀 했어요."
+    ],
+    [
+     "But my wife decided to save the day.",
+     "벗 마이 와이f 디[강]사이디드 투 [강]세이v 더 데이.",
+     "하지만 제 아내가 나서서 수습했죠."
+    ],
+    [
+     "She said there must have been a problem with the alarm and that she was sorry for not checking but it wouldn't happen again.",
+     "쉬 세드 데어 머스트 해v 빈 어 [강]프로블럼 위드 더 어[강]람 앤 댓 쉬 워즈 [강]소리 f포 낫 [강]체킹 벗 잇 [강]우든트 [강]해픈 어[강]겐.",
+     "경보기에 문제가 있었던 것 같고 확인하지 않아 미안하지만 다시는 없을 거라고 했어요."
+    ],
+    [
+     "So you committed an act of gross negligence and your wife took the blame and covered it up.",
+     "소우 유 커[강]미티드 언 액트 어v 그로우스 [강]네글리전스 앤 유어 와이f 툭 더 [강]블레임 앤 [강]커버드 잇 업.",
+     "그러니까 당신은 중대한 과실을 저질렀고, 부인이 책임을 뒤집어쓰고 덮어 준 거군요."
+    ],
+    [
+     "And then exactly a year later, someone took her life.",
+     "앤 덴 이그[강]잭틀리 어 이어 [강]레이-터, [강]섬원 툭 허 라이f.",
+     "그리고 정확히 1년 뒤, 누군가 그녀의 목숨을 앗아 갔어요."
+    ],
+    [
+     "Was there anyone who was particularly close to this Ellena Jeffson? OK, so I haven't found the m*rder*r, but I have solved the mystery of the soiled stairlift.",
+     "워즈 데어 [강]에니원 후 워즈 퍼[강]티큘럴리 클로우스 투 디스 [강]엘레나 [강]제f프슨? 오우[강]케이, 소우 아이 [강]해v언트 f파운드 더 [강]머더*아-르, 벗 아이 해v 솔v드 더 [강]미스터리 어v 더 소일드 [강]스테어리f트.",
+     "이 엘레나 제프슨과 특히 가까웠던 사람이 있었나요? 좋아요, 살인자는 못 찾았지만, 더러워진 계단 리프트의 미스터리는 풀었어요."
+    ],
+    [
+     "Oh, well, you've got to start somewhere, haven't you? Is Marlowe still around? She went back to the station.",
+     "오우, 웰, 유v 갓 투 스타-트 [강]섬웨어, [강]해v언트 유? 이즈 [강]마를로 스틸 어[강]라운드? 쉬 웬트 백 투 더 [강]스테이션.",
+     "오, 뭐, 어디서든 시작은 해야죠, 그렇죠? 말로는 아직 있나요? 경찰서로 돌아갔어요."
+    ],
+    [
+     "Oh, great! I can go on the roof.",
+     "오우, 그레이트! 아이 캔 고우 온 더 [강]루-f.",
+     "오, 좋아요! 지붕에 올라갈 수 있겠네요."
+    ],
+    [
+     "Er, hang on! We do have a suspect to talk to, you know.",
+     "어, 행 온! 위 두 해v 어 [강]서스펙트 투 토-크 투, 유 노우.",
+     "어, 잠깐! 우리 만나야 할 용의자가 있다고요, 알죠."
+    ],
+    [
+     "You talk to them.",
+     "유 토-크 투 뎀.",
+     "당신이 만나요."
+    ],
+    [
+     "I need to find out how she fell.",
+     "아이 니-드 투 f파인드 아웃 하우 쉬 f펠.",
+     "전 어떻게 떨어졌는지 알아내야 해요."
+    ],
+    [
+     "KNOCK AT DOOR - Who are you?! - It's OK.",
+     "노크 앳 [강]도어 - 후 아 유?! - 잇츠 오우[강]케이.",
+     "[문 두드리는 소리] - 누구세요?! - 괜찮아요."
+    ],
+    [
+     "I'm with Frank.",
+     "아임 위드 f프랭크.",
+     "프랭크와 함께왔어요."
+    ],
+    [
+     "I'm investigating the m*rder.",
+     "아임 인[강]v베스티게이팅 더 [강]머더.",
+     "살인을 조사하고 있죠."
+    ],
+    [
+     "Well, I didn't do it.",
+     "웰, 아이 [강]디든트 두 잇.",
+     "뭐, 전 안 했어요."
+    ],
+    [
+     "Huh! How could I? I just wanted to talk to you about your old roommate.",
+     "허! 하우 쿠드 아이? 아이 저스트 [강]원티드 투 토-크 투 유 어[강]바웃 유어 오울드 [강]루-음메이트.",
+     "흥! 어떻게 내가? 전 그냥 예전 룸메이트 얘기 좀 하려고요."
+    ],
+    [
+     "The woman that lived with you just over a year ago.",
+     "더 [강]우먼 댓 리v드 위드 유 저스트 [강]오v어 어 이어 어[강]고우.",
+     "1년 조금 넘게 전에 당신과 함께 살았던 여자요."
+    ],
+    [
+     "Is it Ellena Jeffson? She was a lost soul, really.",
+     "이즈 잇 [강]엘레나 [강]제f프슨? 쉬 워즈 어 로스트 소울, [강]리얼리.",
+     "엘레나 제프슨인가요? 정말 길 잃은 영혼이었죠."
+    ],
+    [
+     "Didn't know who she was, or where she was, but, well, it was nice having someone in the room with me, and when I was in bed, I could listen to her breathing.",
+     "[강]디든트 노우 후 쉬 워즈, 오어 웨어 쉬 워즈, 벗, 웰, 잇 워즈 나이스 [강]해v잉 [강]섬원 인 더 룸 위드 미, 앤 웬 아이 워즈 인 베드, 아이 쿠드 [강]리슨 투 허 [강]브리-딩.",
+     "자기가 누구인지 어디 있는지도 모르지만, 뭐, 방에 누군가 함께 있는 게 좋았고, 침대에 있으면 그녀의 숨소리를 들을 수 있었어요."
+    ],
+    [
+     "Until one night Yes.",
+     "언[강]틸 원 나이트 예스.",
+     "어느 날 밤까지… 네."
+    ],
+    [
+     "It was a cardiac arrest.",
+     "잇 워즈 어 [강]카-디액 어[강]레스트.",
+     "심장마비였어요."
+    ],
+    [
+     "I pressed the buzzer, no-one came.",
+     "아이 프레스트 더 [강]버저, 노우-원 케임.",
+     "버저를 눌렀는데 아무도 안 왔어요."
+    ],
+    [
+     "I screamed, no-one no-one heard me and then by the time I got help, it was too late to save her.",
+     "아이 [강]스크림드, 노우-원 노우-원 허-드 미 앤 덴 바이 더 타임 아이 갓 헬프, 잇 워즈 투 레이트 투 [강]세이v 허.",
+     "소리쳤는데 아무도, 아무도 듣지 못했고, 도움을 받았을 땐 이미 그녀를 살리기엔 너무 늦었어요."
+    ],
+    [
+     "And you blamed Mrs Pincott.",
+     "앤 유 블레임드 [강]미시즈 [강]핑콧.",
+     "그리고 핀콧 부인을 원망했군요."
+    ],
+    [
+     "Well, she was in charge.",
+     "웰, 쉬 워즈 인 [강]차-지.",
+     "뭐, 책임자였으니까요."
+    ],
+    [
+     "It's a difficult job, but, oh, I was I was very angry.",
+     "잇츠 어 [강]디f피컬트 잡, 벗, 오우, 아이 워즈 아이 워즈 [강]v베리 [강]앵그리.",
+     "힘든 일이지만, 오, 전 정말 화가 났었어요."
+    ],
+    [
+     "Of course you were.",
+     "어v 코-스 유 워.",
+     "그럴 만했죠."
+    ],
+    [
+     "Did you do anything about it? Right, Sebastian.",
+     "디드 유 두 [강]에니씽 어[강]바웃 잇? 라이트, 세[강]바스천.",
+     "뭐라도 했어요? 그래, 세바스천."
+    ],
+    [
+     "What do you see? The roof the sky.",
+     "왓 두 유 시? 더 [강]루-f 더 스카이.",
+     "뭐가 보이니? 지붕… 하늘."
+    ],
+    [
+     "And on the wall in front of you? Erm Some indentations, maybe? - SEBASTIAN CLICKS TONGUE.",
+     "앤 온 더 월 인 f프런트 어v 유? 엄 섬 인덴[강]테이션즈, [강]메이비? - 세[강]바스천 클릭스 텅.",
+     "그리고 앞 벽에는? 음… 뭔가 눌린 자국 같은 게? [혀 차는 소리]"
+    ],
+    [
+     "- Yeah.",
+     "- 예아.",
+     "- 네."
+    ],
+    [
+     "Ah.",
+     "아.",
+     "아."
+    ],
+    [
+     "Hmm.",
+     "흠.",
+     "흠."
+    ],
+    [
+     "What's done that, then? HE PUFFS Sorry, what are you doing? I'm building a k*lling machine.",
+     "왓츠 던 댓, 덴? 히 퍼f스 [강]소리, 왓 아 유 [강]두잉? 아임 [강]빌딩 어 [강]킬링 머[강]쉰.",
+     "그건 뭐가 그런 거지? [숨을 내쉼] 죄송합니다, 뭐 하는 거예요? 난 죽이는 기계를 만드는 중이에요."
+    ],
+    [
+     "When they took her body away, I went through her belongings.",
+     "웬 데이 툭 허 [강]보디 어[강]웨이, 아이 웬트 쓰루 허 비[강]롱잉즈.",
+     "그들이 시신을 데려갔을 때, 유품을 살펴봤죠."
+    ],
+    [
+     "I found this big bundle of letters.",
+     "아이 f파운드 디스 빅 [강]번들 어v [강]레터즈.",
+     "편지 한 다발을 발견했어요."
+    ],
+    [
+     "It seems that she had a daughter, overseas.",
+     "잇 심즈 댓 쉬 해드 어 [강]도-터, 오우v버[강]시-즈.",
+     "해외에 딸이 있는 것 같더군요."
+    ],
+    [
+     "So I wrote to the daughter and I told her everything.",
+     "소우 아이 로우트 투 더 [강]도-터 앤 아이 토울드 허 [강]에v리씽.",
+     "그래서 딸에게 편지를 써서 모든 걸 알렸어요."
+    ],
+    [
+     "And that was Janet Jeffson? Oh, her name was Jan.",
+     "앤 댓 워즈 [강]재닛 [강]제f프슨? 오우, 허 네임 워즈 잰.",
+     "그게 재닛 제프슨인가요? 오, 그 이름은 잰이었어요."
+    ],
+    [
+     "I don't know about the Jeffson.",
+     "아이 도운트 노우 어[강]바웃 더 [강]제f프슨.",
+     "제프슨인지는 모르겠고요."
+    ],
+    [
+     "I think Ellena had remarried.",
+     "아이 씽크 [강]엘레나 해드 리-[강]매리드.",
+     "엘레나가 재혼했던 것 같아요."
+    ],
+    [
+     "Do you remember the address? Er, one minute.",
+     "두 유 리[강]멤버 더 어[강]드레스? 어, 원 [강]미닛.",
+     "주소 기억해요? 어, 잠깐만요."
+    ],
+    [
+     "There's only one thing we need now.",
+     "데어즈 [강]오운리 원 씽 위 니-드 나우.",
+     "이제 필요한 건 하나뿐이에요."
+    ],
+    [
+     "- What? - Gravity.",
+     "- 왓? - [강]그래v버티.",
+     "- 뭔데요? - 중력이요."
+    ],
+    [
+     "Goodbye, cruel world.",
+     "굿[강]바이, [강]크루-얼 월드.",
+     "잘 있어라, 잔인한 세상아."
+    ],
+    [
+     "There we are.",
+     "데어 위 아.",
+     "됐다."
+    ],
+    [
+     "\"Arkshire Regiment\".",
+     "\"[강]아-크셔 [강]레지먼트\".",
+     "\"아크셔 연대\"."
+    ],
+    [
+     "This is the woman that you've been writing to? Yes.",
+     "디스 이즈 더 [강]우먼 댓 유v 빈 [강]라이팅 투? 예스.",
+     "이게 당신이 편지를 보내 온 여자인가요? 네."
+    ],
+    [
+     "Yes, it is.",
+     "예스, 잇 이즈.",
+     "맞아요."
+    ],
+    [
+     "- PHONE RINGS Hello? - I've just found our m*rder*r.",
+     "- f포운 링즈 헬[강]로우? - 아이v 저스트 f파운드 아워 [강]머더*아-르.",
+     "- [전화 벨] 여보세요? - 방금 우리 살인자를 찾았어요."
+    ],
+    [
+     "Yeah, and we've just found the method.",
+     "예아, 앤 위v 저스트 f파운드 더 [강]메써드.",
+     "그래요, 그리고 우린 방금 수법도 찾았고요."
+    ],
+    [
+     "Oh, no.",
+     "오우, 노우.",
+     "오, 안 돼."
+    ],
+    [
+     "Hi.",
+     "하이.",
+     "안녕하세요."
+    ],
+    [
+     "Ian McClurgy? Hello.",
+     "[강]이언 맥[강]클러기? 헬[강]로우.",
+     "이안 맥러기? 안녕하세요."
+    ]
+   ]
+  },
+  {
+   "part": 12,
+   "title": "요리사 이안의 정체 · 체포",
+   "tab": "⑫ 체포",
+   "sents": [
+    [
+     "We've got something that belongs to you.",
+     "위v 갓 [강]섬씽 댓 빌[강]롱즈 투 유.",
+     "당신 물건이 하나 있어요."
+    ],
+    [
+     "It's the letters to your mum from when you were in Helmand Province.",
+     "잇츠 더 [강]레터즈 투 유어 [강]멈 f프롬 웬 유 워 인 [강]헬먼드 [강]f프로v빈스.",
+     "헬먼드 주에 있을 때 어머니께 보낸 편지들이에요."
+    ],
+    [
+     "She kept every one.",
+     "쉬 켑트 [강]에v리 원.",
+     "어머니가 전부 간직하셨어요."
+    ],
+    [
+     "We weren't sure who they were from to begin with, cos you'd signed them \"love, Ian\" and Mrs Bentley misread it as \"Jan\".",
+     "위 [강]워-언트 슈어 후 데이 워 f프롬 투 비[강]긴 위드, 코즈 유드 사인드 뎀 \"러v, [강]이언\" 앤 [강]미시즈 [강]벤틀리 미스[강]리-드 잇 애즈 \"잰\".",
+     "처음엔 누가 보낸 건지 몰랐어요, \"사랑을 담아, 이안\"이라고 서명해서 벤틀리 부인이 '잰'으로 잘못 읽었거든요."
+    ],
+    [
+     "Thank you.",
+     "쌩크 유.",
+     "고맙습니다."
+    ],
+    [
+     "Must've been hard for you, being so far away from her.",
+     "[강]머스트v 빈 하-드 f포 유, [강]비잉 소우 f파 어[강]웨이 f프롬 허.",
+     "그렇게 멀리 떨어져 있느라 힘드셨겠어요."
+    ],
+    [
+     "I knew she was on the way out.",
+     "아이 뉴 쉬 워즈 온 더 웨이 아웃.",
+     "돌아가실 때가 가까운 걸 알고 있었어요."
+    ],
+    [
+     "She was getting confused, but I had no idea she was so close to the end.",
+     "쉬 워즈 [강]게팅 컨[강]f퓨-즈드, 벗 아이 해드 노우 아이[강]디어 쉬 워즈 소우 클로우스 투 더 엔드.",
+     "혼란스러워하셨지만, 그렇게 임종이 가까운 줄은 몰랐어요."
+    ],
+    [
+     "When she died, Mrs Bentley wrote to you and told you what happened.",
+     "웬 쉬 다이드, [강]미시즈 [강]벤틀리 로우트 투 유 앤 토울드 유 왓 [강]해픈드.",
+     "돌아가셨을 때, 벤틀리 부인이 편지를 보내 무슨 일이 있었는지 알려 줬어요."
+    ],
+    [
+     "Then you came to work here.",
+     "덴 유 케임 투 워-크 히어.",
+     "그리고 여기 일하러 오셨죠."
+    ],
+    [
+     "Only you weren't working.",
+     "[강]오운리 유 [강]워-언트 [강]워-킹.",
+     "다만 일하러 온 게 아니라."
+    ],
+    [
+     "You were observing.",
+     "유 워 업[강]저-v빙.",
+     "관찰하고 있었던 거예요."
+    ],
+    [
+     "Like for instance, you knew that every day at 12, Mrs Pincott went out for a cigarette.",
+     "라이크 f포 [강]인스턴스, 유 뉴 댓 [강]에v리 데이 앳 트웰v, [강]미시즈 [강]핑콧 웬트 아웃 f포 어 시거[강]렛.",
+     "예를 들어, 매일 12시에 핀콧 부인이 담배를 피우러 나가는 걸 알고 있었죠."
+    ],
+    [
+     "But today wasn't just any day.",
+     "벗 투[강]데이 [강]워즌트 저스트 [강]에니 데이.",
+     "하지만 오늘은 그냥 다른 날이 아니었어요."
+    ],
+    [
+     "Mrs Pincott.",
+     "[강]미시즈 [강]핑콧.",
+     "핀콧 부인."
+    ],
+    [
+     "Yes? - Do you know what day it is? - What do you mean? I mean what day and what happened a year ago.",
+     "예스? - 두 유 노우 왓 데이 잇 이즈? - 왓 두 유 민? 아이 민 왓 데이 앤 왓 [강]해픈드 어 이어 어[강]고우.",
+     "네? - 오늘이 무슨 날인지 아세요? - 무슨 소리예요? 무슨 날이고 1년 전에 무슨 일이 있었는지를요."
+    ],
+    [
+     "- Erm - You should know.",
+     "- 엄 - 유 슈드 노우.",
+     "- 음 - 아셔야죠."
+    ],
+    [
+     "It should haunt you at every waking moment.",
+     "잇 슈드 호-은트 유 앳 [강]에v리 [강]웨이킹 [강]모우먼트.",
+     "깨어 있는 모든 순간 당신을 괴롭혀야 해요."
+    ],
+    [
+     "You k*lled a resident.",
+     "유 킬드 어 [강]레지던트.",
+     "당신은 주민을 죽였어요."
+    ],
+    [
+     "Oh, for God's sake, we did nothing wrong.",
+     "오우, f포 갓 세이크, 위 디드 [강]너씽 롱.",
+     "오, 세상에, 우린 잘못한 게 없어요."
+    ],
+    [
+     "And anyway, the woman was a vegetable.",
+     "앤 [강]에니웨이, 더 [강]우먼 워즈 어 [강]v베지터블.",
+     "어쨌든 그 여자는 식물인간이었어요."
+    ],
+    [
+     "It was meant to be quiche for lunch, but you made an omelette.",
+     "잇 워즈 멘트 투 비 키-시 f포 런[강]치, 벗 유 메이드 언 [강]오믈렛.",
+     "점심으로 키시를 내려고 했는데, 오믈렛을 만들었죠."
+    ],
+    [
+     "What is this muck? Because, presumably, you couldn't roll pastry with a blood-spattered rolling pin.",
+     "왓 이즈 디스 먹? 비[강]코즈, 프리[강]주머블리, 유 [강]쿠든트 로울 [강]페이스트리 위드 어 [강]블러드 [강]스패터드 [강]로울링 핀.",
+     "이 괴물 같은 게 뭐예요? 아마 피 투성이 밀대로 반죽을 못 밀었기 때문이겠죠."
+    ],
+    [
+     "You hit her on the head.",
+     "유 힛 허 온 더 헤드.",
+     "당신은 그녀의 머리를 때렸어요."
+    ],
+    [
+     "I mean, I imagine you just meant to knock her unconscious so that when she fell off the roof it would look like suicide.",
+     "아이 민, 아이 이[강]매진 유 저스트 멘트 투 노크 허 언[강]콘셔스 소우 댓 웬 쉬 f펠 오f 더 [강]루-f 잇 우드 룩 라이크 [강]수-이사이드.",
+     "그러니까, 기절시키려고 한 것 같아요, 지붕에서 떨어지면 자살처럼 보이게 하려고요."
+    ],
+    [
+     "But what happened? Did things get out of hand? And then, of course, the final flourish.",
+     "벗 왓 [강]해픈드? 디드 씽즈 겟 아웃 어v 핸드? 앤 덴, 어v 코-스, 더 [강]f파이널 [강]f플러리쉬.",
+     "하지만 무슨 일이 있었죠? 일이 통제를 벗어났나요? 그리고, 물론, 마지막 장식."
+    ],
+    [
+     "You took her body and put her on a wheelchair at the top of a ramp .",
+     "유 툭 허 [강]보디 앤 풋 허 온 어 [강]v휠체어 앳 더 [강]탑 어v 어 램프 .",
+     "시신을 들어 경사로 꼭대기의 휠체어에 앉혔죠 ."
+    ],
+    [
+     "and used some kind of timing device.",
+     "앤 유-즈드 섬 카인드 어v [강]타이밍 디[강]v바이스.",
+     "그리고 어떤 시한 장치를 썼고요."
+    ],
+    [
+     "There were burn marks on the floor.",
+     "데어 워 번 마-크스 온 더 f플로어.",
+     "바닥에 타는 자국이 있었어요."
+    ],
+    [
+     "What was it? Corrosive acid? And then when you were downstairs serving lunch .",
+     "왓 워즈 잇? 커[강]로우시v [강]애시드? 앤 덴 웬 유 워 다운[강]스테어즈 [강]서-v잉 런[강]치 .",
+     "뭐였죠? 부식성 산? 그리고 당신이 아래층에서 점심을 서빙할 때 ."
+    ],
+    [
+     "she fell from the roof.",
+     "쉬 f펠 f프롬 더 [강]루-f.",
+     "그녀가 지붕에서 떨어졌죠."
+    ],
+    [
+     "So what if I did? It was divine justice.",
+     "소우 왓 이f 아이 디드? 잇 워즈 디[강]v바인 [강]저스티스.",
+     "내가 그랬다면 어쩔래? 신의 심판이었어요."
+    ],
+    [
+     "And at least no-one else will suffer like my mother did.",
+     "앤 앳 리-스트 노우-원 엘스 윌 [강]서f퍼 라이크 마이 [강]마더 디드.",
+     "적어도 다른 누구도 우리 엄마처럼 고통받진 않을 거예요."
+    ],
+    [
+     "What would you say if I told you that Mrs Pincott was innocent? No! She did it.",
+     "왓 우드 유 세이 이f 아이 토울드 유 댓 [강]미시즈 [강]핑콧 워즈 [강]이노센트? 노우! 쉬 디드 잇.",
+     "핀콧 부인이 결백하다고 하면 뭐라고 할래요? 아니요! 그녀가 한 거예요."
+    ],
+    [
+     "- She admitted it.",
+     "- 쉬 애드[강]미티드 잇.",
+     "- 본인이 인정했어요."
+    ],
+    [
+     "- No.",
+     "- 노우.",
+     "- 아니요."
+    ],
+    [
+     "It was Mr Pincott - that turned off the alarm.",
+     "잇 워즈 [강]미스터 [강]핑콧 - 댓 턴드 오f 더 어[강]람.",
+     "경보기를 끈 건 핀콧 씨였어요."
+    ],
+    [
+     "- SIRENS WAIL.",
+     "- [강]사이런즈 웨일.",
+     "- [사이렌 소리]"
+    ],
+    [
+     "And his wife was so keen to protect him that she took the blame.",
+     "앤 히즈 와이f 워즈 소우 킨 투 f프러[강]텍트 힘 댓 쉬 툭 더 [강]블레임.",
+     "그리고 부인은 남편을 감싸고 싶어서 책임을 뒤집어쓴 거예요."
+    ],
+    [
+     "You just m*rder*d an innocent woman.",
+     "유 저스트 [강]머더*디- 언 [강]이노센트 [강]우먼.",
+     "당신은 결백한 여자를 살해했어요."
+    ],
+    [
+     "No! - No! - Ian Ian! - Stop there.",
+     "노우! - 노우! - [강]이언 [강]이언! - 스톱 데어.",
+     "아니요! - 아니요! - 이안, 이안! - 거기 서."
+    ],
+    [
+     "- Oi.",
+     "- 오이.",
+     "- 야."
+    ],
+    [
+     "- Take it easy.",
+     "- 테이크 잇 [강]이-지.",
+     "- 진정해."
+    ],
+    [
+     "Stay there, stay there.",
+     "스테이 데어, 스테이 데어.",
+     "거기 있어, 거기 있어."
+    ],
+    [
+     "Right, calm down.",
+     "라이트, [강]캄 다운.",
+     "좋아, 진정해."
+    ],
+    [
+     "Ian McClurgy, I'm arresting you on suspicion of m*rder.",
+     "[강]이언 맥[강]클러기, 아임 어[강]레스팅 유 온 서스[강]f피션 어v [강]머더.",
+     "이안 맥러기, 살인 혐의로 체포합니다."
+    ],
+    [
+     "You do not have to say anything but it may harm your defence if you do not mention when questioned something you later rely on in court.",
+     "유 두 낫 해v 투 세이 [강]에니씽 벗 잇 메이 하-암 유어 디[강]f펜스 이f 유 두 낫 [강]멘션 웬 [강]퀘스천드 [강]섬씽 유 [강]레이-터 리[강]라이 온 인 코-트.",
+     "묵비권이 있지만, 심문 시 나중에 법정에서 의지할 말을 하지 않으면 변호에 불리할 수 있습니다."
+    ],
+    [
+     "Anything you do say may be given in evidence.",
+     "[강]에니씽 유 두 세이 메이 비 [강]기v은 인 [강]에v이던스.",
+     "한 말은 모두 증거로 쓰일 수 있습니다."
+    ]
+   ]
+  },
+  {
+   "part": 13,
+   "title": "에필로그 · 새로운 시작",
+   "tab": "⑬ 에필로그",
+   "sents": [
+    [
+     "Do you understand? Well, thank you for coming in this hour of our need.",
+     "두 유 언더[강]스탠드? 웰, 쌩크 유 f포 [강]커밍 인 디스 [강]아워 어v 아워 니-드.",
+     "이해했나요? 뭐, 이런 어려운 시기에 와 주셔서 고맙습니다."
+    ],
+    [
+     "You're welcome.",
+     "유어 [강]웰컴.",
+     "천만에요."
+    ],
+    [
+     "Mr Pincott's speaking to the police and Soozie's clearing out her locker.",
+     "[강]미스터 [강]핑콧츠 [강]스피-킹 투 더 포[강]리-스 앤 [강]수-지즈 [강]클리어링 아웃 허 [강]로커.",
+     "핀콧 씨는 경찰과 조사 중이고 수지는 사물함을 비우고 있어요."
+    ],
+    [
+     "I don't think you're going to see either of them again.",
+     "아이 도운트 씽크 유어 [강]고잉 투 시 [강]아이더 어v 뎀 어[강]겐.",
+     "두 사람 다 다시는 못 볼 것 같네요."
+    ],
+    [
+     "Well, God knows what'll happen to us.",
+     "웰, 갓 노우즈 [강]왓을 [강]해픈 투 어스.",
+     "뭐, 우리에게 무슨 일이 일어날지 신만 알겠죠."
+    ],
+    [
+     "We'll probably be out on the street.",
+     "윌 [강]프로버블리 비 아웃 온 더 [강]스트리-트.",
+     "아마 거리로 나앉겠죠."
+    ],
+    [
+     "- I'm sure they'll find you somewhere.",
+     "- 아임 슈어 데일 f파인드 유 [강]섬웨어.",
+     "- 어딘가 자리를 찾아 주겠죠."
+    ],
+    [
+     "- Oh, I know.",
+     "- 오우, 아이 노우.",
+     "- 오, 나도 알아요."
+    ],
+    [
+     "I got through the w*r and an ill-advised marriage, I dare say I can cope with this.",
+     "아이 갓 쓰루 더 워 앤 언 [강]일 어드[강]v바이즈드 [강]매리지, 아이 데어 세이 아이 캔 코우프 위드 디스.",
+     "전쟁도, 현명하지 못한 결혼도 견뎌 냈으니, 이 정도는 감당할 수 있겠죠."
+    ],
+    [
+     "Any sign of Sebastian? Yes, he went off with Mr Falstaff.",
+     "[강]에니 사인 어v 세[강]바스천? 예스, 히 웬트 오f 위드 [강]미스터 [강]f팔스태f.",
+     "세바스천 못 봤어요? 네, 팔스태프 씨랑 어디론가 갔어요."
+    ],
+    [
+     "- Really? - Yes.",
+     "- [강]리얼리? - 예스.",
+     "- 정말요? - 네."
+    ],
+    [
+     "It's wonderful to see him happy just this once.",
+     "잇츠 [강]원더f풀 투 시 힘 [강]해피 저스트 디스 원스.",
+     "이번 한 번만이라도 그가 행복해하는 걸 보니 참 좋네요."
+    ],
+    [
+     "- Come on, Johnny! - Come on, Johnny! - Come on, Johnny! - There we are.",
+     "- 컴 온, [강]조니! - 컴 온, [강]조니! - 컴 온, [강]조니! - 데어 위 아.",
+     "- 가자, 조니! - 가자, 조니! - 가자, 조니! - 저기 있다."
+    ],
+    [
+     "- HE LAUGHS.",
+     "- 히 래f스.",
+     "- [웃음]"
+    ],
+    [
+     "THEY CHUCKLE Come on, Sebastian.",
+     "데이 [강]처클 컴 온, 세[강]바스천.",
+     "[낄낄] 가자, 세바스천."
+    ],
+    [
+     "Come on! Come on.",
+     "컴 온! 컴 온.",
+     "가자! 어서."
+    ],
+    [
+     "Come on.",
+     "컴 온.",
+     "어서."
+    ],
+    [
+     "Yes! Another win for the Leicestershire Legend! A win!? I could hardly see you for dust.",
+     "예스! 어[강]나더 원 f포 더 [강]레스터셔 [강]레전드! 어 원!? 아이 쿠드 [강]하들리 시 유 f포 더스트.",
+     "예스! 레스터셔의 전설이 또 이겼다! 이겼다고!? 먼지 때문에 당신 얼굴도 제대로 못 봤는데."
+    ],
+    [
+     "Oh, you're such a loser! A loser? You're such a liar! - Oh! - Here you go.",
+     "오우, 유어 서치 어 [강]루-저! 어 [강]루-저? 유어 서치 어 [강]라이어! - 오우! - 히어 유 고우.",
+     "오, 넌 정말 패배자야! 패배자? 넌 정말 거짓말쟁이야! - 오! - 여기요."
+    ],
+    [
+     "- APPLAUSE I feel like Elizabeth Taylor in National Velvet.",
+     "- 어[강]f플로-즈 아이 f필 라이크 엘[강]리자버쓰 [강]테일러 인 [강]내셔널 [강]v벨v벳.",
+     "- [박수] 난 《국가의 명마》의 엘리자베스 테일러 같아."
+    ],
+    [
+     "Aw, you look like her.",
+     "오, 유 룩 라이크 허.",
+     "어, 그렇게 생겼어요."
+    ],
+    [
+     "Smell like her.",
+     "[강]스멜 라이크 허.",
+     "냄새도 나고요."
+    ],
+    [
+     "Are you ready to go? Can I come back tomorrow? Behave yourself.",
+     "아 유 [강]레디 투 고우? 캔 아이 컴 백 투[강]모로우? 비[강]헤이v 유어[강]셀f.",
+     "갈 준비됐어요? 내일 또 와도 돼요? 얌전히 굴어요."
+    ],
+    [
+     "THEY CHEER",
+     "데이 치어",
+     "[환호]"
+    ]
+   ]
+  }
+ ],
+ "script_title": "2화 대본 · The Chimes at Midnight",
+ "vc": "26"
+}
